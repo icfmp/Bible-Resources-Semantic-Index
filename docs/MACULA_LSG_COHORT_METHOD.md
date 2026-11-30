@@ -210,6 +210,18 @@ ran unless it actually ran. The CLI must be executed in an environment with
 the checkout before relying on its output. Connector limitations are
 technical subdivision limits, not editorial progress.
 
+For connector-only reconstruction, bound each orchestration request to a
+small technical group (normally 3–4 chapters; keep any shared target
+boundary together). Resolve immutable draft/source/review blobs once per
+group, cache repeated draft blobs within that request, and produce final
+ledger blobs directly. Collect the resulting path/SHA and recomputed
+inventory receipts before creating the single cohort tree and commit.
+Do not repeat a successful reconstruction because a later group fails.
+A connector request must never attempt to fetch every source and upload
+every ledger for a large cohort in one call. This is a fallback for
+connector execution limits, not a replacement for the maintained Python
+CLI or a claim of end-to-end equivalence.
+
 ## Throughput and continuous improvement
 
 Measure actual work, separately for both passes: native verses read,

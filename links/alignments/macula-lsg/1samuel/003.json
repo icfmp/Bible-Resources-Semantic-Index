@@ -1,0 +1,7025 @@
+{
+  "schema_version": 1,
+  "status": "two same-editor passes complete against pinned projections; publication validation pending",
+  "scope": "1Sam.3.1–21",
+  "attribution": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/ © 2022–2024 Biblica, Inc., CC BY 4.0; Westminster Leningrad Codex text unrestricted; OpenScriptures Hebrew Bible and Groves Center morphology/syntax CC BY 4.0. See pinned LICENSE.md. LSG: Louis Segond 1910 reading text, public domain; Bible Resources / eBible.org.",
+  "sources": {
+    "macula": {
+      "commit": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "path": "WLC/lowfat/09-1Sa-003-lowfat.xml",
+      "blob": "0fa5752a4259385e903d0a41f900d0554ae52f7e",
+      "segments": [
+        {
+          "blob": "0fa5752a4259385e903d0a41f900d0554ae52f7e",
+          "native_chapter": 3,
+          "native_first": 1,
+          "native_last": 21,
+          "lsg_first": 1,
+          "lsg_last": 21
+        }
+      ]
+    },
+    "lsg": {
+      "snapshot": "Pinned LSG working corpus",
+      "chapter_prose_sha256": "5b4b9aed6fff26a73de72b0706c73e04e5d26addc2a776d53811390d05d02f33",
+      "expected_current_blob": "b1ac2146fb7517e5e08a25f5ca321670f5dcefb5",
+      "expected_commit": "11a869427991297addc27ed42728fa213e55e720",
+      "expected_current_size": 30527333,
+      "verification": "Committed projection only; exact upstream OSIS validation pending."
+    }
+  },
+  "french_tuple": "[verse, 1-based token ordinal, Unicode code-point start, exclusive end]",
+  "relation_kinds": {
+    "translation": "translation correspondence, not a certified dictionary sense",
+    "contextual": "grammatical/discourse attachment only"
+  },
+  "statistics": {
+    "relations": 448,
+    "hebrew_units": 443,
+    "french_units": 473,
+    "lexical_content_units": 226,
+    "lexical_content_translation": 220,
+    "translation": {
+      "relations": 353,
+      "hebrew_units": 361,
+      "french_units": 455,
+      "single_original_relations": 347
+    },
+    "contextual": {
+      "relations": 95,
+      "hebrew_units": 94,
+      "french_units": 87,
+      "single_original_relations": 95
+    }
+  },
+  "relations": [
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030010011"
+      ],
+      "french": [
+        [
+          1,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010012"
+      ],
+      "french": [
+        [
+          1,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010013"
+      ],
+      "french": [
+        [
+          1,
+          2,
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010021"
+      ],
+      "french": [
+        [
+          1,
+          3,
+          9,
+          15
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010031"
+      ],
+      "french": [
+        [
+          1,
+          4,
+          16,
+          21
+        ],
+        [
+          1,
+          5,
+          22,
+          24
+        ],
+        [
+          1,
+          6,
+          25,
+          32
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030010041"
+      ],
+      "french": [
+        [
+          1,
+          8,
+          36,
+          45
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010051"
+      ],
+      "french": [
+        [
+          1,
+          7,
+          33,
+          35
+        ],
+        [
+          1,
+          8,
+          36,
+          45
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010061",
+        "o090030010062"
+      ],
+      "french": [
+        [
+          1,
+          9,
+          46,
+          52
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010071"
+      ],
+      "french": [
+        [
+          1,
+          10,
+          53,
+          56
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030010081"
+      ],
+      "french": [
+        [
+          1,
+          11,
+          58,
+          60
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010082"
+      ],
+      "french": [
+        [
+          1,
+          11,
+          58,
+          60
+        ],
+        [
+          1,
+          12,
+          61,
+          67
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010091"
+      ],
+      "french": [
+        [
+          1,
+          13,
+          68,
+          70
+        ],
+        [
+          1,
+          14,
+          71,
+          80
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010101"
+      ],
+      "french": [
+        [
+          1,
+          15,
+          81,
+          86
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010111"
+      ],
+      "french": [
+        [
+          1,
+          16,
+          87,
+          91
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010121"
+      ],
+      "french": [
+        [
+          1,
+          17,
+          92,
+          94
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030010121ה"
+      ],
+      "french": [
+        [
+          1,
+          18,
+          95,
+          97
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010122"
+      ],
+      "french": [
+        [
+          1,
+          19,
+          98,
+          106
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030010131"
+      ],
+      "french": [
+        [
+          1,
+          18,
+          95,
+          97
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010132"
+      ],
+      "french": [
+        [
+          1,
+          18,
+          95,
+          97
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010141"
+      ],
+      "french": [
+        [
+          1,
+          22,
+          120,
+          129
+        ],
+        [
+          1,
+          23,
+          130,
+          133
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010151"
+      ],
+      "french": [
+        [
+          1,
+          20,
+          108,
+          111
+        ],
+        [
+          1,
+          21,
+          112,
+          119
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030010161"
+      ],
+      "french": [
+        [
+          1,
+          24,
+          134,
+          144
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020011"
+      ],
+      "french": [
+        [
+          2,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020012"
+      ],
+      "french": [
+        [
+          2,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020021"
+      ],
+      "french": [
+        [
+          2,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020021ה"
+      ],
+      "french": [
+        [
+          2,
+          2,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020022"
+      ],
+      "french": [
+        [
+          2,
+          4,
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020031"
+      ],
+      "french": [
+        [
+          2,
+          2,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020032"
+      ],
+      "french": [
+        [
+          2,
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6,
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020041"
+      ],
+      "french": [
+        [
+          2,
+          5,
+          18,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020042"
+      ],
+      "french": [
+        [
+          2,
+          5,
+          18,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020051"
+      ],
+      "french": [
+        [
+          2,
+          18,
+          89,
+          94
+        ],
+        [
+          2,
+          19,
+          95,
+          101
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020061"
+      ],
+      "french": [
+        [
+          2,
+          20,
+          102,
+          103
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020062"
+      ],
+      "french": [
+        [
+          2,
+          22,
+          107,
+          112
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020063"
+      ],
+      "french": [
+        [
+          2,
+          21,
+          104,
+          106
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020081"
+      ],
+      "french": [
+        [
+          2,
+          6,
+          23,
+          26
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020082"
+      ],
+      "french": [
+        [
+          2,
+          10,
+          46,
+          49
+        ],
+        [
+          2,
+          11,
+          50,
+          54
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020083"
+      ],
+      "french": [
+        [
+          2,
+          10,
+          46,
+          49
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020091"
+      ],
+      "french": [
+        [
+          2,
+          7,
+          27,
+          37
+        ],
+        [
+          2,
+          8,
+          38,
+          39
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020101"
+      ],
+      "french": [
+        [
+          2,
+          9,
+          40,
+          45
+        ],
+        [
+          2,
+          12,
+          55,
+          63
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020111"
+      ],
+      "french": [
+        [
+          2,
+          14,
+          67,
+          69
+        ],
+        [
+          2,
+          16,
+          78,
+          82
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020121"
+      ],
+      "french": [
+        [
+          2,
+          15,
+          70,
+          77
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020131"
+      ],
+      "french": [
+        [
+          2,
+          17,
+          83,
+          87
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030020132"
+      ],
+      "french": [
+        [
+          2,
+          17,
+          83,
+          87
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020091"
+      ],
+      "french": [
+        [
+          2,
+          6,
+          23,
+          26
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030020081"
+      ],
+      "french": [
+        [
+          2,
+          13,
+          64,
+          66
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030030011"
+      ],
+      "french": [
+        [
+          3,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030012"
+      ],
+      "french": [
+        [
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          2,
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030021"
+      ],
+      "french": [
+        [
+          3,
+          3,
+          9,
+          11
+        ],
+        [
+          3,
+          4,
+          12,
+          16
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030031"
+      ],
+      "french": [
+        [
+          3,
+          5,
+          17,
+          24
+        ],
+        [
+          3,
+          6,
+          25,
+          28
+        ],
+        [
+          3,
+          7,
+          29,
+          35
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030041"
+      ],
+      "french": [
+        [
+          3,
+          8,
+          36,
+          43
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030051"
+      ],
+      "french": [
+        [
+          3,
+          9,
+          45,
+          47
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030052"
+      ],
+      "french": [
+        [
+          3,
+          10,
+          48,
+          54
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030061"
+      ],
+      "french": [
+        [
+          3,
+          11,
+          55,
+          60
+        ],
+        [
+          3,
+          12,
+          61,
+          67
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030071"
+      ],
+      "french": [
+        [
+          3,
+          13,
+          68,
+          72
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030072"
+      ],
+      "french": [
+        [
+          3,
+          14,
+          73,
+          75
+        ],
+        [
+          3,
+          15,
+          76,
+          82
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030081"
+      ],
+      "french": [
+        [
+          3,
+          16,
+          83,
+          85
+        ],
+        [
+          3,
+          17,
+          86,
+          95
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030091"
+      ],
+      "french": [
+        [
+          3,
+          18,
+          97,
+          99
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030030101"
+      ],
+      "french": [
+        [
+          3,
+          19,
+          100,
+          105
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030111"
+      ],
+      "french": [
+        [
+          3,
+          20,
+          106,
+          113
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030030121"
+      ],
+      "french": [
+        [
+          3,
+          21,
+          114,
+          116
+        ],
+        [
+          3,
+          22,
+          117,
+          121
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030040011"
+      ],
+      "french": [
+        [
+          4,
+          1,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030040012"
+      ],
+      "french": [
+        [
+          4,
+          3,
+          16,
+          22
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030040021"
+      ],
+      "french": [
+        [
+          4,
+          2,
+          6,
+          15
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030040031"
+      ],
+      "french": [
+        [
+          4,
+          4,
+          23,
+          29
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030040041"
+      ],
+      "french": [
+        [
+          4,
+          4,
+          23,
+          29
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030040051"
+      ],
+      "french": [
+        [
+          4,
+          5,
+          31,
+          33
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030040052"
+      ],
+      "french": [
+        [
+          4,
+          5,
+          31,
+          33
+        ],
+        [
+          4,
+          6,
+          34,
+          42
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030040061"
+      ],
+      "french": [
+        [
+          4,
+          8,
+          47,
+          52
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030040062"
+      ],
+      "french": [
+        [
+          4,
+          7,
+          44,
+          46
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050011"
+      ],
+      "french": [
+        [
+          5,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050012"
+      ],
+      "french": [
+        [
+          5,
+          2,
+          3,
+          5
+        ],
+        [
+          5,
+          3,
+          6,
+          12
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050021"
+      ],
+      "french": [
+        [
+          5,
+          4,
+          13,
+          17
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050031"
+      ],
+      "french": [
+        [
+          5,
+          5,
+          18,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050041"
+      ],
+      "french": [
+        [
+          5,
+          6,
+          23,
+          25
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050042"
+      ],
+      "french": [
+        [
+          5,
+          7,
+          26,
+          29
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050051"
+      ],
+      "french": [
+        [
+          5,
+          9,
+          34,
+          39
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050052"
+      ],
+      "french": [
+        [
+          5,
+          8,
+          31,
+          33
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050061"
+      ],
+      "french": [
+        [
+          5,
+          10,
+          41,
+          44
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050071"
+      ],
+      "french": [
+        [
+          5,
+          11,
+          45,
+          47
+        ],
+        [
+          5,
+          12,
+          48,
+          52
+        ],
+        [
+          5,
+          13,
+          53,
+          59
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030050081"
+      ],
+      "french": [
+        [
+          5,
+          12,
+          48,
+          52
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050082"
+      ],
+      "french": [
+        [
+          5,
+          12,
+          48,
+          52
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030050091"
+      ],
+      "french": [
+        [
+          5,
+          14,
+          61,
+          64
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050092"
+      ],
+      "french": [
+        [
+          5,
+          15,
+          65,
+          73
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030050092"
+      ],
+      "french": [
+        [
+          5,
+          14,
+          61,
+          64
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050101"
+      ],
+      "french": [
+        [
+          5,
+          17,
+          78,
+          82
+        ],
+        [
+          5,
+          18,
+          83,
+          88
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050111"
+      ],
+      "french": [
+        [
+          5,
+          16,
+          75,
+          77
+        ],
+        [
+          5,
+          19,
+          89,
+          95
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050121"
+      ],
+      "french": [
+        [
+          5,
+          20,
+          97,
+          105
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050131"
+      ],
+      "french": [
+        [
+          5,
+          21,
+          106,
+          108
+        ],
+        [
+          5,
+          22,
+          109,
+          116
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050141"
+      ],
+      "french": [
+        [
+          5,
+          23,
+          118,
+          120
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050142"
+      ],
+      "french": [
+        [
+          5,
+          24,
+          121,
+          123
+        ],
+        [
+          5,
+          25,
+          124,
+          128
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030050151"
+      ],
+      "french": [
+        [
+          5,
+          26,
+          129,
+          131
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030050152"
+      ],
+      "french": [
+        [
+          5,
+          26,
+          129,
+          131
+        ],
+        [
+          5,
+          27,
+          132,
+          139
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030060011"
+      ],
+      "french": [
+        [
+          6,
+          1,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060012"
+      ],
+      "french": [
+        [
+          6,
+          3,
+          17,
+          19
+        ],
+        [
+          6,
+          4,
+          20,
+          27
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060021"
+      ],
+      "french": [
+        [
+          6,
+          1,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060031"
+      ],
+      "french": [
+        [
+          6,
+          2,
+          10,
+          16
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030060041"
+      ],
+      "french": [
+        [
+          6,
+          3,
+          17,
+          19
+        ],
+        [
+          6,
+          4,
+          20,
+          27
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060051"
+      ],
+      "french": [
+        [
+          6,
+          5,
+          28,
+          34
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060061"
+      ],
+      "french": [
+        [
+          6,
+          6,
+          36,
+          38
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060062"
+      ],
+      "french": [
+        [
+          6,
+          8,
+          46,
+          48
+        ],
+        [
+          6,
+          9,
+          49,
+          53
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060071"
+      ],
+      "french": [
+        [
+          6,
+          7,
+          39,
+          45
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030060081"
+      ],
+      "french": [
+        [
+          6,
+          10,
+          55,
+          59
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060082"
+      ],
+      "french": [
+        [
+          6,
+          10,
+          55,
+          59
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060091"
+      ],
+      "french": [
+        [
+          6,
+          11,
+          60,
+          64
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060101"
+      ],
+      "french": [
+        [
+          6,
+          12,
+          65,
+          68
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060111"
+      ],
+      "french": [
+        [
+          6,
+          13,
+          70,
+          72
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060112"
+      ],
+      "french": [
+        [
+          6,
+          14,
+          73,
+          76
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060121"
+      ],
+      "french": [
+        [
+          6,
+          16,
+          81,
+          86
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060122"
+      ],
+      "french": [
+        [
+          6,
+          15,
+          78,
+          80
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060131"
+      ],
+      "french": [
+        [
+          6,
+          17,
+          88,
+          91
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060141"
+      ],
+      "french": [
+        [
+          6,
+          18,
+          92,
+          94
+        ],
+        [
+          6,
+          19,
+          95,
+          99
+        ],
+        [
+          6,
+          20,
+          100,
+          106
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030060151"
+      ],
+      "french": [
+        [
+          6,
+          19,
+          95,
+          99
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060152"
+      ],
+      "french": [
+        [
+          6,
+          19,
+          95,
+          99
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030060161"
+      ],
+      "french": [
+        [
+          6,
+          21,
+          108,
+          111
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060162"
+      ],
+      "french": [
+        [
+          6,
+          22,
+          112,
+          120
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030060162"
+      ],
+      "french": [
+        [
+          6,
+          21,
+          108,
+          111
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060171"
+      ],
+      "french": [
+        [
+          6,
+          24,
+          125,
+          129
+        ],
+        [
+          6,
+          25,
+          130,
+          135
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060181"
+      ],
+      "french": [
+        [
+          6,
+          23,
+          122,
+          124
+        ],
+        [
+          6,
+          26,
+          136,
+          142
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060191"
+      ],
+      "french": [
+        [
+          6,
+          28,
+          148,
+          152
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060192"
+      ],
+      "french": [
+        [
+          6,
+          27,
+          144,
+          147
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060201"
+      ],
+      "french": [
+        [
+          6,
+          29,
+          154,
+          162
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030060211"
+      ],
+      "french": [
+        [
+          6,
+          30,
+          163,
+          165
+        ],
+        [
+          6,
+          31,
+          166,
+          173
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030070011"
+      ],
+      "french": [
+        [
+          7,
+          1,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070012"
+      ],
+      "french": [
+        [
+          7,
+          1,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070021"
+      ],
+      "french": [
+        [
+          7,
+          2,
+          7,
+          9
+        ],
+        [
+          7,
+          4,
+          22,
+          25
+        ],
+        [
+          7,
+          5,
+          26,
+          32
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070031"
+      ],
+      "french": [
+        [
+          7,
+          3,
+          10,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030070041"
+      ],
+      "french": [
+        [
+          7,
+          6,
+          33,
+          42
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070051"
+      ],
+      "french": [
+        [
+          7,
+          6,
+          33,
+          42
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070061"
+      ],
+      "french": [
+        [
+          7,
+          7,
+          44,
+          46
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070062"
+      ],
+      "french": [
+        [
+          7,
+          12,
+          70,
+          72
+        ],
+        [
+          7,
+          15,
+          83,
+          86
+        ],
+        [
+          7,
+          16,
+          87,
+          93
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070071"
+      ],
+      "french": [
+        [
+          7,
+          14,
+          77,
+          82
+        ],
+        [
+          7,
+          17,
+          94,
+          97
+        ],
+        [
+          7,
+          18,
+          98,
+          105
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030070081"
+      ],
+      "french": [
+        [
+          7,
+          13,
+          73,
+          76
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070082"
+      ],
+      "french": [
+        [
+          7,
+          13,
+          73,
+          76
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070091"
+      ],
+      "french": [
+        [
+          7,
+          8,
+          47,
+          49
+        ],
+        [
+          7,
+          9,
+          50,
+          56
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030070101"
+      ],
+      "french": [
+        [
+          7,
+          10,
+          57,
+          59
+        ],
+        [
+          7,
+          11,
+          60,
+          69
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030080011"
+      ],
+      "french": [
+        [
+          8,
+          1,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080012"
+      ],
+      "french": [
+        [
+          8,
+          3,
+          17,
+          19
+        ],
+        [
+          8,
+          4,
+          20,
+          27
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080021"
+      ],
+      "french": [
+        [
+          8,
+          1,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080031"
+      ],
+      "french": [
+        [
+          8,
+          2,
+          10,
+          16
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080041"
+      ],
+      "french": [
+        [
+          8,
+          5,
+          28,
+          34
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080051"
+      ],
+      "french": [
+        [
+          8,
+          6,
+          36,
+          40
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080051ה"
+      ],
+      "french": [
+        [
+          8,
+          7,
+          41,
+          43
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080052"
+      ],
+      "french": [
+        [
+          8,
+          8,
+          44,
+          53
+        ],
+        [
+          8,
+          9,
+          54,
+          58
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080061"
+      ],
+      "french": [
+        [
+          8,
+          10,
+          60,
+          62
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080062"
+      ],
+      "french": [
+        [
+          8,
+          12,
+          70,
+          72
+        ],
+        [
+          8,
+          13,
+          73,
+          77
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030080062"
+      ],
+      "french": [
+        [
+          8,
+          11,
+          63,
+          69
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030080071"
+      ],
+      "french": [
+        [
+          8,
+          14,
+          79,
+          83
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080072"
+      ],
+      "french": [
+        [
+          8,
+          14,
+          79,
+          83
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080081"
+      ],
+      "french": [
+        [
+          8,
+          15,
+          84,
+          88
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080091"
+      ],
+      "french": [
+        [
+          8,
+          16,
+          89,
+          92
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080101"
+      ],
+      "french": [
+        [
+          8,
+          17,
+          94,
+          96
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080102"
+      ],
+      "french": [
+        [
+          8,
+          18,
+          97,
+          100
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080111"
+      ],
+      "french": [
+        [
+          8,
+          20,
+          105,
+          110
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080112"
+      ],
+      "french": [
+        [
+          8,
+          19,
+          102,
+          104
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080121"
+      ],
+      "french": [
+        [
+          8,
+          21,
+          112,
+          115
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080131"
+      ],
+      "french": [
+        [
+          8,
+          22,
+          116,
+          118
+        ],
+        [
+          8,
+          23,
+          119,
+          123
+        ],
+        [
+          8,
+          24,
+          124,
+          130
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030080141"
+      ],
+      "french": [
+        [
+          8,
+          23,
+          119,
+          123
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080142"
+      ],
+      "french": [
+        [
+          8,
+          23,
+          119,
+          123
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030080151"
+      ],
+      "french": [
+        [
+          8,
+          25,
+          132,
+          135
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080152"
+      ],
+      "french": [
+        [
+          8,
+          26,
+          136,
+          143
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080161"
+      ],
+      "french": [
+        [
+          8,
+          25,
+          132,
+          135
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080171"
+      ],
+      "french": [
+        [
+          8,
+          27,
+          144,
+          147
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080181"
+      ],
+      "french": [
+        [
+          8,
+          29,
+          156,
+          165
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080191"
+      ],
+      "french": [
+        [
+          8,
+          31,
+          170,
+          178
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030080201"
+      ],
+      "french": [
+        [
+          8,
+          32,
+          179,
+          187
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030080201ה"
+      ],
+      "french": [
+        [
+          8,
+          32,
+          179,
+          187
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030080202"
+      ],
+      "french": [
+        [
+          8,
+          32,
+          179,
+          187
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030080181"
+      ],
+      "french": [
+        [
+          8,
+          28,
+          148,
+          155
+        ],
+        [
+          8,
+          30,
+          166,
+          169
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090011"
+      ],
+      "french": [
+        [
+          9,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090012"
+      ],
+      "french": [
+        [
+          9,
+          2,
+          3,
+          5
+        ],
+        [
+          9,
+          3,
+          6,
+          9
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030090021"
+      ],
+      "french": [
+        [
+          9,
+          2,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090031"
+      ],
+      "french": [
+        [
+          9,
+          4,
+          10,
+          11
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090032"
+      ],
+      "french": [
+        [
+          9,
+          5,
+          12,
+          18
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090041"
+      ],
+      "french": [
+        [
+          9,
+          6,
+          20,
+          22
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090051"
+      ],
+      "french": [
+        [
+          9,
+          7,
+          24,
+          34
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090061"
+      ],
+      "french": [
+        [
+          9,
+          8,
+          36,
+          38
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030090062"
+      ],
+      "french": [
+        [
+          9,
+          9,
+          39,
+          41
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090071"
+      ],
+      "french": [
+        [
+          9,
+          9,
+          39,
+          41
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090081"
+      ],
+      "french": [
+        [
+          9,
+          10,
+          42,
+          46
+        ],
+        [
+          9,
+          11,
+          47,
+          56
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030090091"
+      ],
+      "french": [
+        [
+          9,
+          11,
+          47,
+          56
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090092"
+      ],
+      "french": [
+        [
+          9,
+          11,
+          47,
+          56
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030090101"
+      ],
+      "french": [
+        [
+          9,
+          12,
+          58,
+          60
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090102"
+      ],
+      "french": [
+        [
+          9,
+          12,
+          58,
+          60
+        ],
+        [
+          9,
+          13,
+          61,
+          66
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090111"
+      ],
+      "french": [
+        [
+          9,
+          14,
+          68,
+          73
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090121"
+      ],
+      "french": [
+        [
+          9,
+          15,
+          75,
+          82
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090131"
+      ],
+      "french": [
+        [
+          9,
+          16,
+          84,
+          87
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090141"
+      ],
+      "french": [
+        [
+          9,
+          19,
+          102,
+          108
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090151"
+      ],
+      "french": [
+        [
+          9,
+          18,
+          92,
+          101
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090152"
+      ],
+      "french": [
+        [
+          9,
+          17,
+          88,
+          91
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090161"
+      ],
+      "french": [
+        [
+          9,
+          20,
+          110,
+          112
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090162"
+      ],
+      "french": [
+        [
+          9,
+          22,
+          120,
+          124
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090171"
+      ],
+      "french": [
+        [
+          9,
+          21,
+          113,
+          119
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030090181"
+      ],
+      "french": [
+        [
+          9,
+          23,
+          125,
+          127
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090182"
+      ],
+      "french": [
+        [
+          9,
+          23,
+          125,
+          127
+        ],
+        [
+          9,
+          24,
+          128,
+          135
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090191"
+      ],
+      "french": [
+        [
+          9,
+          25,
+          136,
+          137
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090192"
+      ],
+      "french": [
+        [
+          9,
+          27,
+          141,
+          146
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030090193"
+      ],
+      "french": [
+        [
+          9,
+          26,
+          138,
+          140
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030100011"
+      ],
+      "french": [
+        [
+          10,
+          1,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100012"
+      ],
+      "french": [
+        [
+          10,
+          2,
+          10,
+          14
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100021"
+      ],
+      "french": [
+        [
+          10,
+          1,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100031"
+      ],
+      "french": [
+        [
+          10,
+          3,
+          15,
+          17
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100032"
+      ],
+      "french": [
+        [
+          10,
+          4,
+          18,
+          20
+        ],
+        [
+          10,
+          5,
+          21,
+          29
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100041"
+      ],
+      "french": [
+        [
+          10,
+          6,
+          31,
+          33
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100042"
+      ],
+      "french": [
+        [
+          10,
+          7,
+          34,
+          36
+        ],
+        [
+          10,
+          8,
+          37,
+          43
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100051"
+      ],
+      "french": [
+        [
+          10,
+          9,
+          44,
+          49
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100052"
+      ],
+      "french": [
+        [
+          10,
+          12,
+          61,
+          65
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030100061"
+      ],
+      "french": [
+        [
+          10,
+          10,
+          50,
+          53
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100062"
+      ],
+      "french": [
+        [
+          10,
+          11,
+          54,
+          60
+        ],
+        [
+          10,
+          12,
+          61,
+          65
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100071"
+      ],
+      "french": [
+        [
+          10,
+          13,
+          67,
+          73
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100081"
+      ],
+      "french": [
+        [
+          10,
+          14,
+          75,
+          81
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100091"
+      ],
+      "french": [
+        [
+          10,
+          15,
+          83,
+          85
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100092"
+      ],
+      "french": [
+        [
+          10,
+          17,
+          93,
+          101
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100101"
+      ],
+      "french": [
+        [
+          10,
+          16,
+          86,
+          92
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100111"
+      ],
+      "french": [
+        [
+          10,
+          18,
+          103,
+          108
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100121"
+      ],
+      "french": [
+        [
+          10,
+          19,
+          110,
+          113
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100131"
+      ],
+      "french": [
+        [
+          10,
+          22,
+          128,
+          134
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100141"
+      ],
+      "french": [
+        [
+          10,
+          21,
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030100142"
+      ],
+      "french": [
+        [
+          10,
+          20,
+          114,
+          117
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110011"
+      ],
+      "french": [
+        [
+          11,
+          1,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110012"
+      ],
+      "french": [
+        [
+          11,
+          3,
+          16,
+          19
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110021"
+      ],
+      "french": [
+        [
+          11,
+          2,
+          6,
+          15
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110031"
+      ],
+      "french": [
+        [
+          11,
+          4,
+          20,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110041"
+      ],
+      "french": [
+        [
+          11,
+          5,
+          22,
+          28
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110051"
+      ],
+      "french": [
+        [
+          11,
+          6,
+          30,
+          35
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110061"
+      ],
+      "french": [
+        [
+          11,
+          7,
+          37,
+          39
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110071"
+      ],
+      "french": [
+        [
+          11,
+          8,
+          40,
+          44
+        ],
+        [
+          11,
+          9,
+          45,
+          50
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110081"
+      ],
+      "french": [
+        [
+          11,
+          12,
+          61,
+          64
+        ],
+        [
+          11,
+          13,
+          65,
+          70
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110091"
+      ],
+      "french": [
+        [
+          11,
+          10,
+          51,
+          53
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110092"
+      ],
+      "french": [
+        [
+          11,
+          11,
+          54,
+          60
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110101"
+      ],
+      "french": [
+        [
+          11,
+          14,
+          71,
+          74
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110111"
+      ],
+      "french": [
+        [
+          11,
+          19,
+          101,
+          110
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110121"
+      ],
+      "french": [
+        [
+          11,
+          20,
+          111,
+          121
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030110122"
+      ],
+      "french": [
+        [
+          11,
+          20,
+          111,
+          121
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110131"
+      ],
+      "french": [
+        [
+          11,
+          15,
+          75,
+          84
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030110141"
+      ],
+      "french": [
+        [
+          11,
+          16,
+          85,
+          88
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110151"
+      ],
+      "french": [
+        [
+          11,
+          16,
+          85,
+          88
+        ],
+        [
+          11,
+          17,
+          89,
+          97
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030110152"
+      ],
+      "french": [
+        [
+          11,
+          18,
+          98,
+          100
+        ],
+        [
+          11,
+          19,
+          101,
+          110
+        ],
+        [
+          11,
+          20,
+          111,
+          121
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120011"
+      ],
+      "french": [
+        [
+          12,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030120011ה"
+      ],
+      "french": [
+        [
+          12,
+          2,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120012"
+      ],
+      "french": [
+        [
+          12,
+          3,
+          6,
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030120021"
+      ],
+      "french": [
+        [
+          12,
+          2,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120022"
+      ],
+      "french": [
+        [
+          12,
+          2,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120031"
+      ],
+      "french": [
+        [
+          12,
+          4,
+          11,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120041"
+      ],
+      "french": [
+        [
+          12,
+          5,
+          25,
+          28
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120051"
+      ],
+      "french": [
+        [
+          12,
+          6,
+          29,
+          32
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030120061"
+      ],
+      "french": [
+        [
+          12,
+          7,
+          33,
+          37
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120071"
+      ],
+      "french": [
+        [
+          12,
+          7,
+          33,
+          37
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120081"
+      ],
+      "french": [
+        [
+          12,
+          8,
+          38,
+          40
+        ],
+        [
+          12,
+          9,
+          41,
+          44
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120091"
+      ],
+      "french": [
+        [
+          12,
+          10,
+          45,
+          49
+        ],
+        [
+          12,
+          11,
+          50,
+          58
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120101"
+      ],
+      "french": [
+        [
+          12,
+          12,
+          59,
+          65
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120111"
+      ],
+      "french": [
+        [
+          12,
+          14,
+          69,
+          75
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120112"
+      ],
+      "french": [
+        [
+          12,
+          13,
+          66,
+          68
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120121"
+      ],
+      "french": [
+        [
+          12,
+          15,
+          77,
+          79
+        ],
+        [
+          12,
+          16,
+          80,
+          91
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120131"
+      ],
+      "french": [
+        [
+          12,
+          17,
+          92,
+          94
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030120132"
+      ],
+      "french": [
+        [
+          12,
+          18,
+          95,
+          106
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030130011"
+      ],
+      "french": [
+        [
+          13,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130012"
+      ],
+      "french": [
+        [
+          13,
+          1,
+          0,
+          2
+        ],
+        [
+          13,
+          3,
+          7,
+          9
+        ],
+        [
+          13,
+          4,
+          10,
+          17
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030130021"
+      ],
+      "french": [
+        [
+          13,
+          2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130022"
+      ],
+      "french": [
+        [
+          13,
+          2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130031"
+      ],
+      "french": [
+        [
+          13,
+          5,
+          18,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130041"
+      ],
+      "french": [
+        [
+          13,
+          7,
+          25,
+          29
+        ],
+        [
+          13,
+          8,
+          30,
+          35
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130051"
+      ],
+      "french": [
+        [
+          13,
+          6,
+          22,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030130061"
+      ],
+      "french": [
+        [
+          13,
+          10,
+          39,
+          45
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130071"
+      ],
+      "french": [
+        [
+          13,
+          10,
+          39,
+          45
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130072"
+      ],
+      "french": [
+        [
+          13,
+          9,
+          36,
+          38
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130081"
+      ],
+      "french": [
+        [
+          13,
+          11,
+          46,
+          47
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130091"
+      ],
+      "french": [
+        [
+          13,
+          12,
+          48,
+          58
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130101"
+      ],
+      "french": [
+        [
+          13,
+          13,
+          60,
+          61
+        ],
+        [
+          13,
+          14,
+          62,
+          67
+        ],
+        [
+          13,
+          15,
+          68,
+          70
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130102"
+      ],
+      "french": [
+        [
+          13,
+          16,
+          71,
+          76
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130111"
+      ],
+      "french": [
+        [
+          13,
+          17,
+          77,
+          81
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130121"
+      ],
+      "french": [
+        [
+          13,
+          18,
+          82,
+          84
+        ],
+        [
+          13,
+          19,
+          85,
+          86
+        ],
+        [
+          13,
+          20,
+          87,
+          99
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130131"
+      ],
+      "french": [
+        [
+          13,
+          21,
+          101,
+          103
+        ],
+        [
+          13,
+          22,
+          104,
+          107
+        ],
+        [
+          13,
+          23,
+          108,
+          114
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130141"
+      ],
+      "french": [
+        [
+          13,
+          26,
+          124,
+          126
+        ],
+        [
+          13,
+          27,
+          127,
+          131
+        ],
+        [
+          13,
+          28,
+          132,
+          138
+        ],
+        [
+          13,
+          29,
+          139,
+          150
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030130151"
+      ],
+      "french": [
+        [
+          13,
+          26,
+          124,
+          126
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030130152"
+      ],
+      "french": [
+        [
+          13,
+          26,
+          124,
+          126
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130161"
+      ],
+      "french": [
+        [
+          13,
+          25,
+          119,
+          123
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130162"
+      ],
+      "french": [
+        [
+          13,
+          24,
+          115,
+          118
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030130171"
+      ],
+      "french": [
+        [
+          13,
+          30,
+          152,
+          156
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130172"
+      ],
+      "french": [
+        [
+          13,
+          30,
+          152,
+          156
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130181"
+      ],
+      "french": [
+        [
+          13,
+          33,
+          167,
+          170
+        ],
+        [
+          13,
+          34,
+          171,
+          179
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030130191"
+      ],
+      "french": [
+        [
+          13,
+          32,
+          163,
+          166
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030130192"
+      ],
+      "french": [
+        [
+          13,
+          32,
+          163,
+          166
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030130181"
+      ],
+      "french": [
+        [
+          13,
+          31,
+          157,
+          162
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030140011"
+      ],
+      "french": [
+        [
+          14,
+          1,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140012",
+        "o090030140013"
+      ],
+      "french": [
+        [
+          14,
+          1,
+          0,
+          5
+        ],
+        [
+          14,
+          2,
+          6,
+          14
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140021"
+      ],
+      "french": [
+        [
+          14,
+          3,
+          15,
+          17
+        ],
+        [
+          14,
+          4,
+          18,
+          22
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140031"
+      ],
+      "french": [
+        [
+          14,
+          5,
+          23,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140032"
+      ],
+      "french": [
+        [
+          14,
+          6,
+          25,
+          27
+        ],
+        [
+          14,
+          7,
+          28,
+          34
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140041"
+      ],
+      "french": [
+        [
+          14,
+          8,
+          35,
+          40
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140051"
+      ],
+      "french": [
+        [
+          14,
+          9,
+          41,
+          44
+        ],
+        [
+          14,
+          17,
+          80,
+          82
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140061"
+      ],
+      "french": [
+        [
+          14,
+          18,
+          83,
+          87
+        ],
+        [
+          14,
+          19,
+          88,
+          93
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140071"
+      ],
+      "french": [
+        [
+          14,
+          11,
+          52,
+          54
+        ],
+        [
+          14,
+          12,
+          55,
+          60
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140081"
+      ],
+      "french": [
+        [
+          14,
+          13,
+          61,
+          63
+        ],
+        [
+          14,
+          14,
+          64,
+          66
+        ],
+        [
+          14,
+          15,
+          67,
+          73
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140091"
+      ],
+      "french": [
+        [
+          14,
+          16,
+          74,
+          79
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140101"
+      ],
+      "french": [
+        [
+          14,
+          21,
+          98,
+          101
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140102"
+      ],
+      "french": [
+        [
+          14,
+          22,
+          102,
+          105
+        ],
+        [
+          14,
+          23,
+          106,
+          116
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140111"
+      ],
+      "french": [
+        [
+          14,
+          24,
+          117,
+          119
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140112"
+      ],
+      "french": [
+        [
+          14,
+          25,
+          120,
+          123
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140113"
+      ],
+      "french": [
+        [
+          14,
+          26,
+          124,
+          127
+        ],
+        [
+          14,
+          27,
+          128,
+          137
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030140121",
+        "o090030140131"
+      ],
+      "french": [
+        [
+          14,
+          10,
+          45,
+          51
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030140111"
+      ],
+      "french": [
+        [
+          14,
+          20,
+          95,
+          97
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030150011"
+      ],
+      "french": [
+        [
+          15,
+          1,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150012"
+      ],
+      "french": [
+        [
+          15,
+          2,
+          7,
+          12
+        ],
+        [
+          15,
+          3,
+          13,
+          19
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150021"
+      ],
+      "french": [
+        [
+          15,
+          1,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150031"
+      ],
+      "french": [
+        [
+          15,
+          4,
+          20,
+          28
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030150041"
+      ],
+      "french": [
+        [
+          15,
+          5,
+          29,
+          34
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150042"
+      ],
+      "french": [
+        [
+          15,
+          5,
+          29,
+          34
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150051"
+      ],
+      "french": [
+        [
+          15,
+          6,
+          36,
+          40
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150052"
+      ],
+      "french": [
+        [
+          15,
+          7,
+          41,
+          43
+        ],
+        [
+          15,
+          8,
+          44,
+          50
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030150061"
+      ],
+      "french": [
+        [
+          15,
+          10,
+          55,
+          61
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150071"
+      ],
+      "french": [
+        [
+          15,
+          9,
+          51,
+          54
+        ],
+        [
+          15,
+          10,
+          55,
+          61
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150081"
+      ],
+      "french": [
+        [
+          15,
+          11,
+          62,
+          64
+        ],
+        [
+          15,
+          12,
+          65,
+          67
+        ],
+        [
+          15,
+          13,
+          68,
+          74
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150091"
+      ],
+      "french": [
+        [
+          15,
+          14,
+          75,
+          77
+        ],
+        [
+          15,
+          15,
+          78,
+          87
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030150101"
+      ],
+      "french": [
+        [
+          15,
+          16,
+          89,
+          95
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150102"
+      ],
+      "french": [
+        [
+          15,
+          16,
+          89,
+          95
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150111"
+      ],
+      "french": [
+        [
+          15,
+          17,
+          96,
+          105
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150121"
+      ],
+      "french": [
+        [
+          15,
+          18,
+          106,
+          108
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150122"
+      ],
+      "french": [
+        [
+          15,
+          19,
+          109,
+          117
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030150131"
+      ],
+      "french": [
+        [
+          15,
+          21,
+          121,
+          127
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150141"
+      ],
+      "french": [
+        [
+          15,
+          20,
+          118,
+          120
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150142"
+      ],
+      "french": [
+        [
+          15,
+          21,
+          121,
+          127
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150151"
+      ],
+      "french": [
+        [
+          15,
+          22,
+          128,
+          129
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030150161"
+      ],
+      "french": [
+        [
+          15,
+          23,
+          130,
+          133
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160011"
+      ],
+      "french": [
+        [
+          16,
+          1,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160012"
+      ],
+      "french": [
+        [
+          16,
+          3,
+          9,
+          15
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160021"
+      ],
+      "french": [
+        [
+          16,
+          2,
+          5,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030160031"
+      ],
+      "french": [
+        [
+          16,
+          4,
+          16,
+          22
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160041"
+      ],
+      "french": [
+        [
+          16,
+          4,
+          16,
+          22
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160051"
+      ],
+      "french": [
+        [
+          16,
+          5,
+          24,
+          26
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160052"
+      ],
+      "french": [
+        [
+          16,
+          6,
+          27,
+          30
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160061"
+      ],
+      "french": [
+        [
+          16,
+          7,
+          32,
+          38
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160071"
+      ],
+      "french": [
+        [
+          16,
+          9,
+          44,
+          48
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160072"
+      ],
+      "french": [
+        [
+          16,
+          8,
+          40,
+          43
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030160081"
+      ],
+      "french": [
+        [
+          16,
+          10,
+          50,
+          52
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160082"
+      ],
+      "french": [
+        [
+          16,
+          10,
+          50,
+          52
+        ],
+        [
+          16,
+          11,
+          53,
+          61
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160091"
+      ],
+      "french": [
+        [
+          16,
+          13,
+          66,
+          71
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030160092"
+      ],
+      "french": [
+        [
+          16,
+          12,
+          63,
+          65
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170011"
+      ],
+      "french": [
+        [
+          17,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170012"
+      ],
+      "french": [
+        [
+          17,
+          3,
+          7,
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170012"
+      ],
+      "french": [
+        [
+          17,
+          2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170021"
+      ],
+      "french": [
+        [
+          17,
+          4,
+          12,
+          18
+        ],
+        [
+          17,
+          5,
+          19,
+          22
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170031"
+      ],
+      "french": [
+        [
+          17,
+          6,
+          23,
+          25
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170032"
+      ],
+      "french": [
+        [
+          17,
+          7,
+          26,
+          32
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170041"
+      ],
+      "french": [
+        [
+          17,
+          8,
+          33,
+          36
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170051"
+      ],
+      "french": [
+        [
+          17,
+          10,
+          41,
+          49
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170051"
+      ],
+      "french": [
+        [
+          17,
+          11,
+          50,
+          59
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170061"
+      ],
+      "french": [
+        [
+          17,
+          9,
+          37,
+          40
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170062"
+      ],
+      "french": [
+        [
+          17,
+          9,
+          37,
+          40
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170071"
+      ],
+      "french": [
+        [
+          17,
+          12,
+          61,
+          63
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170081"
+      ],
+      "french": [
+        [
+          17,
+          15,
+          73,
+          77
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170091"
+      ],
+      "french": [
+        [
+          17,
+          14,
+          67,
+          72
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170101"
+      ],
+      "french": [
+        [
+          17,
+          13,
+          64,
+          66
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170102"
+      ],
+      "french": [
+        [
+          17,
+          13,
+          64,
+          66
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170111",
+        "o090030170151",
+        "o090030170152",
+        "o090030170161"
+      ],
+      "french": [
+        [
+          17,
+          20,
+          98,
+          102
+        ],
+        [
+          17,
+          21,
+          103,
+          108
+        ],
+        [
+          17,
+          22,
+          109,
+          111
+        ],
+        [
+          17,
+          23,
+          112,
+          119
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170121"
+      ],
+      "french": [
+        [
+          17,
+          19,
+          91,
+          97
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170121"
+      ],
+      "french": [
+        [
+          17,
+          16,
+          79,
+          82
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170131"
+      ],
+      "french": [
+        [
+          17,
+          18,
+          88,
+          90
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170132"
+      ],
+      "french": [
+        [
+          17,
+          18,
+          88,
+          90
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170141"
+      ],
+      "french": [
+        [
+          17,
+          17,
+          83,
+          87
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170171"
+      ],
+      "french": [
+        [
+          17,
+          24,
+          121,
+          123
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170181"
+      ],
+      "french": [
+        [
+          17,
+          25,
+          124,
+          126
+        ],
+        [
+          17,
+          27,
+          130,
+          136
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170191"
+      ],
+      "french": [
+        [
+          17,
+          26,
+          127,
+          129
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170192"
+      ],
+      "french": [
+        [
+          17,
+          26,
+          127,
+          129
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170201"
+      ],
+      "french": [
+        [
+          17,
+          28,
+          137,
+          144
+        ],
+        [
+          17,
+          29,
+          145,
+          150
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170211"
+      ],
+      "french": [
+        [
+          17,
+          30,
+          151,
+          153
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170212"
+      ],
+      "french": [
+        [
+          17,
+          31,
+          154,
+          158
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170221"
+      ],
+      "french": [
+        [
+          17,
+          32,
+          159,
+          161
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170222"
+      ],
+      "french": [
+        [
+          17,
+          32,
+          159,
+          161
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170231"
+      ],
+      "french": [
+        [
+          17,
+          33,
+          162,
+          167
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170241"
+      ],
+      "french": [
+        [
+          17,
+          35,
+          172,
+          175
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030170251"
+      ],
+      "french": [
+        [
+          17,
+          34,
+          168,
+          171
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030170252"
+      ],
+      "french": [
+        [
+          17,
+          34,
+          168,
+          171
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030180011"
+      ],
+      "french": [
+        [
+          18,
+          1,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180012"
+      ],
+      "french": [
+        [
+          18,
+          3,
+          11,
+          18
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030180021"
+      ],
+      "french": [
+        [
+          18,
+          2,
+          7,
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180022"
+      ],
+      "french": [
+        [
+          18,
+          2,
+          7,
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180031"
+      ],
+      "french": [
+        [
+          18,
+          1,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030180041"
+      ],
+      "french": [
+        [
+          18,
+          4,
+          19,
+          23
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180051",
+        "o090030180062"
+      ],
+      "french": [
+        [
+          18,
+          4,
+          19,
+          23
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030180061"
+      ],
+      "french": [
+        [
+          18,
+          4,
+          19,
+          23
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030180071"
+      ],
+      "french": [
+        [
+          18,
+          5,
+          25,
+          29
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180072"
+      ],
+      "french": [
+        [
+          18,
+          5,
+          25,
+          29
+        ],
+        [
+          18,
+          7,
+          34,
+          38
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180081"
+      ],
+      "french": [
+        [
+          18,
+          8,
+          39,
+          45
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030180091"
+      ],
+      "french": [
+        [
+          18,
+          6,
+          30,
+          33
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180092"
+      ],
+      "french": [
+        [
+          18,
+          6,
+          30,
+          33
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180101"
+      ],
+      "french": [
+        [
+          18,
+          9,
+          47,
+          49
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180102"
+      ],
+      "french": [
+        [
+          18,
+          11,
+          54,
+          57
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030180102"
+      ],
+      "french": [
+        [
+          18,
+          10,
+          50,
+          53
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180111"
+      ],
+      "french": [
+        [
+          18,
+          13,
+          65,
+          74
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180121"
+      ],
+      "french": [
+        [
+          18,
+          12,
+          59,
+          64
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030180131"
+      ],
+      "french": [
+        [
+          18,
+          16,
+          88,
+          90
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180132"
+      ],
+      "french": [
+        [
+          18,
+          20,
+          108,
+          111
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180141"
+      ],
+      "french": [
+        [
+          18,
+          19,
+          99,
+          107
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180142"
+      ],
+      "french": [
+        [
+          18,
+          19,
+          99,
+          107
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180143"
+      ],
+      "french": [
+        [
+          18,
+          18,
+          95,
+          98
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030180151"
+      ],
+      "french": [
+        [
+          18,
+          14,
+          76,
+          81
+        ],
+        [
+          18,
+          15,
+          82,
+          87
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030180132"
+      ],
+      "french": [
+        [
+          18,
+          17,
+          91,
+          94
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030190011"
+      ],
+      "french": [
+        [
+          19,
+          1,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190012"
+      ],
+      "french": [
+        [
+          19,
+          2,
+          7,
+          18
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190021"
+      ],
+      "french": [
+        [
+          19,
+          1,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030190031"
+      ],
+      "french": [
+        [
+          19,
+          3,
+          20,
+          29
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190032"
+      ],
+      "french": [
+        [
+          19,
+          3,
+          20,
+          29
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190041"
+      ],
+      "french": [
+        [
+          19,
+          4,
+          30,
+          35
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190051"
+      ],
+      "french": [
+        [
+          19,
+          5,
+          36,
+          40
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190052"
+      ],
+      "french": [
+        [
+          19,
+          6,
+          41,
+          44
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190061"
+      ],
+      "french": [
+        [
+          19,
+          7,
+          46,
+          48
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190062"
+      ],
+      "french": [
+        [
+          19,
+          9,
+          52,
+          54
+        ],
+        [
+          19,
+          14,
+          77,
+          83
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190071"
+      ],
+      "french": [
+        [
+          19,
+          8,
+          49,
+          51
+        ],
+        [
+          19,
+          10,
+          55,
+          61
+        ],
+        [
+          19,
+          11,
+          62,
+          68
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190081"
+      ],
+      "french": [
+        [
+          19,
+          15,
+          84,
+          86
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190082"
+      ],
+      "french": [
+        [
+          19,
+          14,
+          77,
+          83
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190091"
+      ],
+      "french": [
+        [
+          19,
+          17,
+          91,
+          98
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190092"
+      ],
+      "french": [
+        [
+          19,
+          16,
+          87,
+          90
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030190101"
+      ],
+      "french": [
+        [
+          19,
+          12,
+          69,
+          70
+        ],
+        [
+          19,
+          13,
+          71,
+          76
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030190102"
+      ],
+      "french": [
+        [
+          19,
+          12,
+          69,
+          70
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030200011"
+      ],
+      "french": [
+        [
+          20,
+          1,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200012"
+      ],
+      "french": [
+        [
+          20,
+          7,
+          45,
+          53
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200021"
+      ],
+      "french": [
+        [
+          20,
+          1,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200031"
+      ],
+      "french": [
+        [
+          20,
+          2,
+          5,
+          11
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200041"
+      ],
+      "french": [
+        [
+          20,
+          3,
+          13,
+          19
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200042"
+      ],
+      "french": [
+        [
+          20,
+          4,
+          20,
+          23
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030200051"
+      ],
+      "french": [
+        [
+          20,
+          5,
+          24,
+          31
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200052"
+      ],
+      "french": [
+        [
+          20,
+          5,
+          24,
+          31
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200061",
+        "o090030200071"
+      ],
+      "french": [
+        [
+          20,
+          6,
+          32,
+          43
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200081"
+      ],
+      "french": [
+        [
+          20,
+          8,
+          54,
+          57
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200091"
+      ],
+      "french": [
+        [
+          20,
+          10,
+          65,
+          70
+        ],
+        [
+          20,
+          11,
+          71,
+          77
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200101"
+      ],
+      "french": [
+        [
+          20,
+          9,
+          58,
+          64
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030200111"
+      ],
+      "french": [
+        [
+          20,
+          12,
+          78,
+          86
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200112"
+      ],
+      "french": [
+        [
+          20,
+          12,
+          78,
+          86
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200121"
+      ],
+      "french": [
+        [
+          20,
+          13,
+          87,
+          89
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030200122"
+      ],
+      "french": [
+        [
+          20,
+          14,
+          90,
+          99
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
+        "o090030210011"
+      ],
+      "french": [
+        [
+          21,
+          1,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210012"
+      ],
+      "french": [
+        [
+          21,
+          2,
+          10,
+          20
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210021"
+      ],
+      "french": [
+        [
+          21,
+          1,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210031"
+      ],
+      "french": [
+        [
+          21,
+          3,
+          21,
+          22
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210032"
+      ],
+      "french": [
+        [
+          21,
+          4,
+          23,
+          33
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210041"
+      ],
+      "french": [
+        [
+          21,
+          5,
+          34,
+          38
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210042"
+      ],
+      "french": [
+        [
+          21,
+          6,
+          39,
+          43
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210051"
+      ],
+      "french": [
+        [
+          21,
+          7,
+          45,
+          48
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210061"
+      ],
+      "french": [
+        [
+          21,
+          9,
+          59,
+          61
+        ],
+        [
+          21,
+          10,
+          62,
+          70
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210071"
+      ],
+      "french": [
+        [
+          21,
+          8,
+          49,
+          58
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210081"
+      ],
+      "french": [
+        [
+          21,
+          11,
+          71,
+          72
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210091"
+      ],
+      "french": [
+        [
+          21,
+          12,
+          73,
+          79
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210101"
+      ],
+      "french": [
+        [
+          21,
+          13,
+          81,
+          85
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210102"
+      ],
+      "french": [
+        [
+          21,
+          14,
+          86,
+          90
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210111"
+      ],
+      "french": [
+        [
+          21,
+          15,
+          92,
+          95
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210112"
+      ],
+      "french": [
+        [
+          21,
+          16,
+          96,
+          98
+        ],
+        [
+          21,
+          17,
+          99,
+          105
+        ]
+      ]
+    },
+    {
+      "kind": "translation",
+      "hebrew": [
+        "o090030210121"
+      ],
+      "french": [
+        [
+          21,
+          18,
+          106,
+          108
+        ],
+        [
+          21,
+          19,
+          109,
+          118
+        ]
+      ]
+    }
+  ],
+  "editorial_review": {
+    "passes": 2,
+    "scope": "21 native verse entries",
+    "review_records": "work/macula-lsg-1samuel-002-021-cohort-04.json",
+    "lexical_coverage": 0.9734513274336283,
+    "notes": [
+      "1Sam.3.13: LSG renders the reflexive cursing expression as se sont rendus méprisables; retain the edition's interpretation, without supplying another textual reading."
+    ],
+    "limitations": "Same-editor review and connector projection checks only; CLI and publication tests not run, no individual UBS-sense certification or independent audit."
+  }
+}
