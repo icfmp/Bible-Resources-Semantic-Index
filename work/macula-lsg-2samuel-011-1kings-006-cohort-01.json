@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "first_pass_partial_cohort",
+  "status": "first_pass_complete_pending_second_pass",
   "scope": "2 Samuel 11–24; 1 Kings 1–6",
   "base_commit": "15b92eccbc27b7f4f54dfc903e040347a84ba328",
   "source_plan_blob": "c7fb89d82a35e61b60bf4c22ca5e85226dfbf9ea",
@@ -251,7 +251,14 @@
       "macula_path": "links/alignments/macula-lsg/sources/macula-hebrew/1Ki/003.json",
       "lsg_projection_blob": "32308166c6343747213a67716c6bf78438e3b9d0",
       "macula_projection_blob": "ce408831ed1faadadfff172f9b0ffbb572a15dda",
-      "routing_status": "pending_read"
+      "routing_status": "first_pass_verse_pairs_read",
+      "draft_blob": "b7026ab4658668043d682eb76bbcb2a1ccf8d705",
+      "native_verses": 28,
+      "hebrew_units": 758,
+      "french_units": 821,
+      "manual_relations": 762,
+      "uncovered_hebrew_ordinals": 0,
+      "uncovered_french_ordinals": 1
     },
     {
       "scope": "1Kgs.4",
@@ -259,7 +266,14 @@
       "macula_path": "links/alignments/macula-lsg/sources/macula-hebrew/1Ki/004.json",
       "lsg_projection_blob": "8c84a4a275af8093ac4bdd9a4808965508253a4b",
       "macula_projection_blob": "e7a99a523e639ed8dc6aa6d3afa468f2b4284df8",
-      "routing_status": "pending_read"
+      "routing_status": "first_pass_verse_pairs_read",
+      "draft_blob": "df9069199629a234ab8ab53342c813ef5df86425",
+      "native_verses": 20,
+      "hebrew_units": 281,
+      "french_units": 665,
+      "manual_relations": 285,
+      "uncovered_hebrew_ordinals": 0,
+      "uncovered_french_ordinals": 1
     },
     {
       "scope": "1Kgs.5",
@@ -267,7 +281,14 @@
       "macula_path": "links/alignments/macula-lsg/sources/macula-hebrew/1Ki/005.json",
       "lsg_projection_blob": "06d0e9c5ed3c72dddf982058146221359d889187",
       "macula_projection_blob": "0bf77754a773efe2d8309c33baa73c6fa91a9606",
-      "routing_status": "pending_read"
+      "routing_status": "first_pass_verse_pairs_read",
+      "draft_blob": "b3799c09342b932553c8ecddd6bbf9ef0f3e07c5",
+      "native_verses": 32,
+      "hebrew_units": 766,
+      "french_units": 849,
+      "manual_relations": 770,
+      "uncovered_hebrew_ordinals": 0,
+      "uncovered_french_ordinals": 1
     },
     {
       "scope": "1Kgs.6",
@@ -275,18 +296,26 @@
       "macula_path": "links/alignments/macula-lsg/sources/macula-hebrew/1Ki/006.json",
       "lsg_projection_blob": "0af004a1912e7c482a064c08c64c1f19f8b77365",
       "macula_projection_blob": "2070b4a62af77046e27394039539c92aee677e56",
-      "routing_status": "pending_read"
+      "routing_status": "first_pass_verse_pairs_read",
+      "draft_blob": "3c5959f26acea185490e7b587437e99fc711d75d",
+      "native_verses": 38,
+      "hebrew_units": 820,
+      "french_units": 902,
+      "manual_relations": 844,
+      "uncovered_hebrew_ordinals": 0,
+      "uncovered_french_ordinals": 0
     }
   ],
   "notes": [
-    "Native 2Sam.19.1 maps to LSG 2Sam.18.33. Native 2Sam.19.2–44 maps to LSG 2Sam.19.1–43; no second pass yet. The 2Sam.18 draft covers only native verses 1–32."
+    "Native 2Sam.19.1 maps to LSG 2Sam.18.33. Native 2Sam.19.2–44 maps to LSG 2Sam.19.1–43; no second pass yet. The 2Sam.18 draft covers only native verses 1–32.",
+    "Native 1Kgs.5.1–14 maps to LSG 1Kgs.4.21–34; native 1Kgs.5.15–32 maps to LSG 1Kgs.5.1–18. Native 1Kgs.6.12 and 6.34 also contain cross-verse links. Draft French totals for cross-chapter scopes overlap and must be recomputed by canonical target; pending ordinal counts are preliminary."
   ],
   "totals": {
-    "drafted_chapters": 16,
+    "drafted_chapters": 20,
     "reviewed_chapters": 0,
-    "native_verses": 557,
-    "manual_relations": 13848,
-    "uncovered_french_ordinals": 16,
+    "native_verses": 675,
+    "manual_relations": 16509,
+    "uncovered_french_ordinals": 19,
     "uncovered_hebrew_ordinals": 3
   }
 }
