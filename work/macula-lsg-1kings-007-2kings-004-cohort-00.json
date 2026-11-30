@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "first_pass_drafts_complete_second_pass_pending",
+  "status": "second_pass_partial_cohort",
   "scope": "1 Kings 7–22; 2 Kings 1–4",
   "base_commit": "c869eadb780613fc459ee992157148dd80fc663d",
   "planned_chapters": [
@@ -347,7 +347,40 @@
       }
     }
   ],
-  "second_pass_chapters": [],
-  "next": "Second-pass editorial review across all 20 chapters, starting with 1Kgs.7. 1Kgs.21 provisional lexical coverage below 95%; do not force or certify.",
+  "second_pass_chapters": [
+    {
+      "scope": "1Kgs.7",
+      "review_path": "work/macula-lsg-1kings-007-021-compact-review-01.json",
+      "review_blob": "54af7e7df0cd1d65ac7dfe1d901c847da0a833b5",
+      "report": {
+        "scope": "1Kgs.7",
+        "reviewed": 51,
+        "changed": 11,
+        "relations": 1426,
+        "missing": [],
+        "lexical": 658,
+        "translated": 632,
+        "omitted": 3,
+        "coverage": 0.9604863221884499
+      }
+    },
+    {
+      "scope": "1Kgs.21",
+      "review_path": "work/macula-lsg-1kings-007-021-compact-review-01.json",
+      "review_blob": "54af7e7df0cd1d65ac7dfe1d901c847da0a833b5",
+      "report": {
+        "scope": "1Kgs.21",
+        "reviewed": 29,
+        "changed": 10,
+        "relations": 811,
+        "missing": [],
+        "lexical": 356,
+        "translated": 339,
+        "omitted": 4,
+        "coverage": 0.952247191011236
+      }
+    }
+  ],
+  "next": "Second-pass editorial review of remaining 18 chapters; 1Kgs.7 and 1Kgs.21 reviewed; no canonical reconstruction yet.",
   "limitations": "Connector ordinal inventory and uniqueness checks only. Full cohort source routing not yet established. No CLI, canonical ledger integration, independent audit, or publication validation. Coverage provisional until editorial review."
 }
