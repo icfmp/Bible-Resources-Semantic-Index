@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "partial_first_pass_no_checklist_changes",
+  "status": "first_pass_drafts_complete_second_pass_pending",
   "scope": "1 Kings 7–22; 2 Kings 1–4",
   "base_commit": "c869eadb780613fc459ee992157148dd80fc663d",
   "planned_chapters": [
@@ -267,6 +267,22 @@
       }
     },
     {
+      "scope": "1Kgs.22",
+      "draft_path": "work/macula-lsg-1kings-022-compact-manual-01.json",
+      "draft_blob": "565f8672f9e21040122253ae52d3d1bdbe4249fd",
+      "totals": {
+        "native_verses": 54,
+        "hebrew_units": 1198,
+        "french_units": 1318,
+        "manual_relations": 1327,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 623,
+        "translated": 612,
+        "duplicate_relations": 0
+      }
+    },
+    {
       "scope": "2Kgs.1",
       "draft_path": "work/macula-lsg-2kings-001-002-compact-manual-01.json",
       "draft_blob": "1ff141fb3eb04106b84ba12d4dfb653bf7ff25ea",
@@ -297,9 +313,41 @@
         "translated": 313,
         "duplicate_relations": 0
       }
+    },
+    {
+      "scope": "2Kgs.3",
+      "draft_path": "work/macula-lsg-2kings-003-compact-manual-01.json",
+      "draft_blob": "5d6a262ae893438b3977073d0a8d2b4115715611",
+      "totals": {
+        "native_verses": 27,
+        "hebrew_units": 661,
+        "french_units": 739,
+        "manual_relations": 746,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 347,
+        "translated": 342,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "2Kgs.4",
+      "draft_path": "work/macula-lsg-2kings-004-compact-manual-01.json",
+      "draft_blob": "a8df89bb182f94e69dab4fa9f2461f85ad21fd5b",
+      "totals": {
+        "native_verses": 44,
+        "hebrew_units": 1122,
+        "french_units": 1168,
+        "manual_relations": 1205,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 500,
+        "translated": 481,
+        "duplicate_relations": 0
+      }
     }
   ],
   "second_pass_chapters": [],
-  "next": "1Kgs.22 and 2Kgs.3–4 first pass; finish first pass across entire cohort before second pass",
+  "next": "Second-pass editorial review across all 20 chapters, starting with 1Kgs.7. 1Kgs.21 provisional lexical coverage below 95%; do not force or certify.",
   "limitations": "Connector ordinal inventory and uniqueness checks only. Full cohort source routing not yet established. No CLI, canonical ledger integration, independent audit, or publication validation. Coverage provisional until editorial review."
 }
