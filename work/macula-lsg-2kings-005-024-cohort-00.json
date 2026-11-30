@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "first_pass_partial_cohort",
+  "status": "first_pass_complete_pending_second_pass",
   "base_commit": "297aa76c2661fc634e32486ad96a3d32c811df7c",
   "planned_chapters": [
     "2Kgs.5",
@@ -280,9 +280,84 @@
         "translated": 264,
         "duplicate_relations": 0
       }
+    },
+    {
+      "scope": "2Kgs.21",
+      "draft_path": "work/macula-lsg-2kings-021-022-compact-manual-01.json",
+      "draft_blob": "4f19f850103733970961776611cce149773ff3d3",
+      "totals": {
+        "native_verses": 26,
+        "hebrew_units": 602,
+        "french_units": 705,
+        "manual_relations": 629,
+        "uncovered_hebrew_ordinals": 27,
+        "uncovered_french_ordinals": 2,
+        "lexical": 311,
+        "translated": 308,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "2Kgs.22",
+      "draft_path": "work/macula-lsg-2kings-021-022-compact-manual-01.json",
+      "draft_blob": "4f19f850103733970961776611cce149773ff3d3",
+      "totals": {
+        "native_verses": 20,
+        "hebrew_units": 576,
+        "french_units": 636,
+        "manual_relations": 603,
+        "uncovered_hebrew_ordinals": 25,
+        "uncovered_french_ordinals": 5,
+        "lexical": 284,
+        "translated": 279,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "2Kgs.23",
+      "draft_path": "work/macula-lsg-2kings-023-compact-manual-01.json",
+      "draft_blob": "fa30abe345b337605be8c55182d66d3d766dbc93",
+      "totals": {
+        "native_verses": 37,
+        "hebrew_units": 1190,
+        "french_units": 1321,
+        "manual_relations": 1252,
+        "uncovered_hebrew_ordinals": 62,
+        "uncovered_french_ordinals": 10,
+        "lexical": 589,
+        "translated": 583,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "2Kgs.24",
+      "draft_path": "work/macula-lsg-2kings-024-compact-manual-01.json",
+      "draft_blob": "b6f5d5103c456ee79a1d399b093b1826656f6e39",
+      "totals": {
+        "native_verses": 20,
+        "hebrew_units": 464,
+        "french_units": 524,
+        "manual_relations": 476,
+        "uncovered_hebrew_ordinals": 23,
+        "uncovered_french_ordinals": 1,
+        "lexical": 254,
+        "translated": 252,
+        "duplicate_relations": 0
+      }
     }
   ],
   "second_pass_chapters": [],
-  "next": "First-pass 2Kgs.21–24 before beginning any second-pass review.",
-  "limitations": "Provisional manual alignments against pinned source projections; no second pass, canonical reconstruction, Python execution or publication. 2Kgs.6.26 native Israel omission pending explicit second-pass evidence. Additional source differences pending review: 2Kgs.8.16 native Jehoshaphat clause and 2Kgs.9.26 initial oath formula. Explicit versification routing: native 2Kgs.12.1 maps to LSG 11.21; native 12.2–22 map to LSG 12.1–21. Reconstruct the two target chapters together."
+  "next": "Second-pass verse-level review of the entire 2Kgs.5–24 cohort; resolve or explicitly document remaining occurrences and verify semantic relations before canonical reconstruction.",
+  "limitations": "Provisional manual alignments against pinned source projections; no second pass, canonical reconstruction, Python execution or publication. 2Kgs.6.26 native Israel omission pending explicit second-pass evidence. Additional source differences pending review: 2Kgs.8.16 native Jehoshaphat clause and 2Kgs.9.26 initial oath formula. Explicit versification routing: native 2Kgs.12.1 maps to LSG 11.21; native 12.2–22 map to LSG 12.1–21. Reconstruct the two target chapters together. Additional cross-verse links in native 2Kgs.22.3 and 22.14 to LSG 22.4 and 22.15 respectively. Review all lexical/contextual links, including compressed idioms and implicit subjects. No independent audit or canonical validation yet.",
+  "totals": {
+    "native_verses": 575,
+    "hebrew_units": 15052,
+    "french_units": 16882,
+    "manual_relations": 15751,
+    "uncovered_hebrew_ordinals": 421,
+    "uncovered_french_ordinals": 80,
+    "lexical": 7693,
+    "translated": 7571,
+    "duplicate_relations": 0
+  }
 }
