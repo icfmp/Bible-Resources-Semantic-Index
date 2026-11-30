@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "second_pass_partial_cohort",
+  "status": "second_pass_complete_pending_canonical_reconstruction",
   "base_commit": "297aa76c2661fc634e32486ad96a3d32c811df7c",
   "planned_chapters": [
     "2Kgs.5",
@@ -602,10 +602,76 @@
         "missing": [],
         "coverage": 0.9850746268656716
       }
+    },
+    {
+      "scope": "2Kgs.21",
+      "review_path": "work/macula-lsg-2kings-021-024-compact-review-01.json",
+      "review_blob": "0e22f501ff89619fbe0caa877925ede31af09b54",
+      "report": {
+        "scope": "2Kgs.21",
+        "reviewed": 26,
+        "changed": 23,
+        "relations": 627,
+        "lexical": 311,
+        "translated": 309,
+        "omitted": 27,
+        "missing": [],
+        "coverage": 0.9935691318327974
+      }
+    },
+    {
+      "scope": "2Kgs.22",
+      "review_path": "work/macula-lsg-2kings-021-024-compact-review-01.json",
+      "review_blob": "0e22f501ff89619fbe0caa877925ede31af09b54",
+      "report": {
+        "scope": "2Kgs.22",
+        "reviewed": 20,
+        "changed": 16,
+        "relations": 607,
+        "lexical": 284,
+        "translated": 279,
+        "omitted": 27,
+        "missing": [],
+        "coverage": 0.9823943661971831
+      }
+    },
+    {
+      "scope": "2Kgs.23",
+      "review_path": "work/macula-lsg-2kings-021-024-compact-review-01.json",
+      "review_blob": "0e22f501ff89619fbe0caa877925ede31af09b54",
+      "report": {
+        "scope": "2Kgs.23",
+        "reviewed": 37,
+        "changed": 33,
+        "relations": 1266,
+        "lexical": 589,
+        "translated": 583,
+        "omitted": 53,
+        "missing": [],
+        "coverage": 0.9898132427843803
+      }
+    },
+    {
+      "scope": "2Kgs.24",
+      "review_path": "work/macula-lsg-2kings-021-024-compact-review-01.json",
+      "review_blob": "0e22f501ff89619fbe0caa877925ede31af09b54",
+      "report": {
+        "scope": "2Kgs.24",
+        "reviewed": 20,
+        "changed": 16,
+        "relations": 478,
+        "lexical": 254,
+        "translated": 252,
+        "omitted": 22,
+        "missing": [],
+        "coverage": 0.9921259842519685
+      }
     }
   ],
-  "next": "Review 2Kgs.21–24; retain the twenty-chapter cohort and reconstruct only after all chapters have been reviewed.",
-  "limitations": "Provisional manual alignments against pinned source projections; no second pass, canonical reconstruction, Python execution or publication. 2Kgs.6.26 native Israel omission pending explicit second-pass evidence. Additional source differences pending review: 2Kgs.8.16 native Jehoshaphat clause and 2Kgs.9.26 initial oath formula. Explicit versification routing: native 2Kgs.12.1 maps to LSG 11.21; native 12.2–22 map to LSG 12.1–21. Reconstruct the two target chapters together. Additional cross-verse links in native 2Kgs.22.3 and 22.14 to LSG 22.4 and 22.15 respectively. Review all lexical/contextual links, including compressed idioms and implicit subjects. No independent audit or canonical validation yet. Second-pass reviews are same-editor rereads, not independent certification; canonical CLI not executed.",
+  "next": "Reconstruct canonical ledgers for the entire cohort 2Kgs.5–24; preserve shared target boundary and cross-verse links, run canonical verification separately.",
+  "limitations": [
+    "Both editorial passes completed on the frozen draft, with ordinal, inventory, duplicate and lexical-coverage checks performed in connector scripts. Canonical reconstruction and Python CLI tests have not run. Second pass by same editor is not independent certification. No publication or source edits."
+  ],
   "totals": {
     "native_verses": 575,
     "hebrew_units": 15052,
