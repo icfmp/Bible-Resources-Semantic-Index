@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "second_pass_complete_pending_canonical_reconstruction",
+  "status": "canonical_ledgers_reconstructed_pending_publication_validation",
   "base_commit": "297aa76c2661fc634e32486ad96a3d32c811df7c",
   "planned_chapters": [
     "2Kgs.5",
@@ -668,7 +668,7 @@
       }
     }
   ],
-  "next": "Reconstruct canonical ledgers for the entire cohort 2Kgs.5–24; preserve shared target boundary and cross-verse links, run canonical verification separately.",
+  "next": "Start next cohort: 2Kgs.25 and 1Chr.1–19; inspect native/LSG versification before drafting.",
   "limitations": [
     "Both editorial passes completed on the frozen draft, with ordinal, inventory, duplicate and lexical-coverage checks performed in connector scripts. Canonical reconstruction and Python CLI tests have not run. Second pass by same editor is not independent certification. No publication or source edits."
   ],
@@ -704,5 +704,24 @@
       "chapter relation and lexical coverage totals"
     ],
     "errors": 0
+  },
+  "canonical_receipt": {
+    "path": "work/macula-lsg-2kings-005-024-cohort-03.json",
+    "blob": "77efc495e919cc0448e2b74f7189031e98a8811d",
+    "totals": {
+      "verses": 575,
+      "corrected": 492,
+      "relations": 15571,
+      "hebrew_units": 15052,
+      "french_units": 16882,
+      "lexical": 7693,
+      "translated": 7574,
+      "explicit_omissions": 813,
+      "unaccounted_hebrew": 0,
+      "unaccounted_french": 0,
+      "duplicate_relations": 0,
+      "lexical_coverage": 0.9845313921747043,
+      "minimum_chapter_coverage": 0.9631067961165048
+    }
   }
 }
