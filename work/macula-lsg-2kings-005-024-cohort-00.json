@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "first_pass_complete_pending_second_pass",
+  "status": "second_pass_partial_cohort",
   "base_commit": "297aa76c2661fc634e32486ad96a3d32c811df7c",
   "planned_chapters": [
     "2Kgs.5",
@@ -346,9 +346,90 @@
       }
     }
   ],
-  "second_pass_chapters": [],
-  "next": "Second-pass verse-level review of the entire 2Kgs.5–24 cohort; resolve or explicitly document remaining occurrences and verify semantic relations before canonical reconstruction.",
-  "limitations": "Provisional manual alignments against pinned source projections; no second pass, canonical reconstruction, Python execution or publication. 2Kgs.6.26 native Israel omission pending explicit second-pass evidence. Additional source differences pending review: 2Kgs.8.16 native Jehoshaphat clause and 2Kgs.9.26 initial oath formula. Explicit versification routing: native 2Kgs.12.1 maps to LSG 11.21; native 12.2–22 map to LSG 12.1–21. Reconstruct the two target chapters together. Additional cross-verse links in native 2Kgs.22.3 and 22.14 to LSG 22.4 and 22.15 respectively. Review all lexical/contextual links, including compressed idioms and implicit subjects. No independent audit or canonical validation yet.",
+  "second_pass_chapters": [
+    {
+      "scope": "2Kgs.5",
+      "review_path": "work/macula-lsg-2kings-005-009-compact-review-01.json",
+      "review_blob": "d3b1bd5ad325476a6081b6e80a2194f6154a4f75",
+      "report": {
+        "scope": "2Kgs.5",
+        "reviewed": 27,
+        "changed": 20,
+        "relations": 768,
+        "lexical": 381,
+        "translated": 375,
+        "omitted": 39,
+        "missing": [],
+        "coverage": 0.984251968503937
+      }
+    },
+    {
+      "scope": "2Kgs.6",
+      "review_path": "work/macula-lsg-2kings-005-009-compact-review-01.json",
+      "review_blob": "d3b1bd5ad325476a6081b6e80a2194f6154a4f75",
+      "report": {
+        "scope": "2Kgs.6",
+        "reviewed": 33,
+        "changed": 30,
+        "relations": 847,
+        "lexical": 386,
+        "translated": 373,
+        "omitted": 53,
+        "missing": [],
+        "coverage": 0.966321243523316
+      }
+    },
+    {
+      "scope": "2Kgs.7",
+      "review_path": "work/macula-lsg-2kings-005-009-compact-review-01.json",
+      "review_blob": "d3b1bd5ad325476a6081b6e80a2194f6154a4f75",
+      "report": {
+        "scope": "2Kgs.7",
+        "reviewed": 20,
+        "changed": 20,
+        "relations": 689,
+        "lexical": 312,
+        "translated": 305,
+        "omitted": 52,
+        "missing": [],
+        "coverage": 0.9775641025641025
+      }
+    },
+    {
+      "scope": "2Kgs.8",
+      "review_path": "work/macula-lsg-2kings-005-009-compact-review-01.json",
+      "review_blob": "d3b1bd5ad325476a6081b6e80a2194f6154a4f75",
+      "report": {
+        "scope": "2Kgs.8",
+        "reviewed": 29,
+        "changed": 26,
+        "relations": 773,
+        "lexical": 409,
+        "translated": 401,
+        "omitted": 47,
+        "missing": [],
+        "coverage": 0.980440097799511
+      }
+    },
+    {
+      "scope": "2Kgs.9",
+      "review_path": "work/macula-lsg-2kings-005-009-compact-review-01.json",
+      "review_blob": "d3b1bd5ad325476a6081b6e80a2194f6154a4f75",
+      "report": {
+        "scope": "2Kgs.9",
+        "reviewed": 37,
+        "changed": 33,
+        "relations": 995,
+        "lexical": 487,
+        "translated": 481,
+        "omitted": 69,
+        "missing": [],
+        "coverage": 0.9876796714579056
+      }
+    }
+  ],
+  "next": "Review 2Kgs.10–24, preserving the first-pass freeze and explicit omission evidence. Canonical reconstruction remains pending.",
+  "limitations": "Provisional manual alignments against pinned source projections; no second pass, canonical reconstruction, Python execution or publication. 2Kgs.6.26 native Israel omission pending explicit second-pass evidence. Additional source differences pending review: 2Kgs.8.16 native Jehoshaphat clause and 2Kgs.9.26 initial oath formula. Explicit versification routing: native 2Kgs.12.1 maps to LSG 11.21; native 12.2–22 map to LSG 12.1–21. Reconstruct the two target chapters together. Additional cross-verse links in native 2Kgs.22.3 and 22.14 to LSG 22.4 and 22.15 respectively. Review all lexical/contextual links, including compressed idioms and implicit subjects. No independent audit or canonical validation yet. Second-pass reviews are same-editor rereads, not independent certification; canonical CLI not executed.",
   "totals": {
     "native_verses": 575,
     "hebrew_units": 15052,
