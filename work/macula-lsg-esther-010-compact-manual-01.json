@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "status": "first_pass_partial_cohort",
+  "routing": "Identity checked against pinned verse pairs.",
+  "chapters": [
+    {
+      "scope": "Esth.10",
+      "source_lsg_sha256": "a333dedbef63b71a393df02059c9e26a0e797c2d07d9d4cbab39b9cb893a776c",
+      "source_lsg_projection_blob": "b8b96f6a5d52c015c02886c04d0294da04039f56",
+      "source_macula_blob": "da59dbd45fedc09c21b768903d9d2b9f4921b2cb",
+      "source_macula_projection_blob": "a1e7b0582c71721d894fc6e37b7e883e24313150",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 3,
+        "hebrew_units": 76,
+        "french_units": 90,
+        "manual_relations": 72,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 40,
+        "translated": 40,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Esth.10.1",
+          "manual_map": "1~1;2:4;3~1;4:2;5:3;6:5-6;7:7;8~8;9:8;10:9;11:10-11;12~13;13:12-14",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Esth.10.2",
+          "manual_map": "1~1;2:1;3:2-3;4:4,6;5:5;6:7;7:9;8:8;9:10;10:11-13;11:14-15;12:21;13:16-17;14:20;15~21;16~18;17:18-19;18~23;19:22,24;20:23;21:25;22:26;23:27-28;24-26:29-30;27:31;28:32;29:33-34;30:35;31:36-37",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "3": {
+          "french_target": "Esth.10.3",
+          "manual_map": "1:1;2:4;3~2;4:2-3;5:5-7;6,7:8-9;8:10;9:11;10~12;11:12;12,13:13-14;14:14-15;15:16;16:17;17:18;18:19-20;19:21,23;20:22;21:24-25;22:26-27;23:28;24:30;25:29;26:31;27:32;28:33-35;29:36;30:37;31:39;32:38",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        }
+      }
+    }
+  ]
+}
