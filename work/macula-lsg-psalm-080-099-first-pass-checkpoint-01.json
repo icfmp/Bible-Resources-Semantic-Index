@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "status": "partial_first_pass_checkpoint_pending_full_cohort_and_second_pass",
+  "status": "first_pass_complete_pending_second_pass",
   "source_snapshot_commit": "e67a7445b92d19e8cfe1590b3708e8cb7606b879",
   "cohort": {
     "first": "Ps.80",
     "last": "Ps.99",
     "chapters": 20
   },
-  "first_pass_chapters": 10,
+  "first_pass_chapters": 20,
   "second_pass_chapters": 0,
   "integrated_chapters": 0,
-  "next_scope": "Ps.90",
+  "next_scope": "Ps.80 (second pass)",
   "drafts": [
     {
       "scope": "Ps.80",
@@ -181,17 +181,187 @@
         "duplicate_relations": 0
       },
       "coverage": 0.990506329113924
+    },
+    {
+      "scope": "Ps.90",
+      "path": "work/macula-lsg-psalm-090-compact-manual-01.json",
+      "blob": "a259d964c997ec51a5e824dc34806679c85f5ac8",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 231,
+        "french_units": 295,
+        "manual_relations": 280,
+        "uncovered_hebrew_ordinals": 8,
+        "uncovered_french_ordinals": 4,
+        "lexical": 117,
+        "translated": 117,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.91",
+      "path": "work/macula-lsg-psalm-091-compact-manual-01.json",
+      "blob": "53106f519f049b09f642e0190cda872faa30e2b6",
+      "totals": {
+        "native_verses": 16,
+        "hebrew_units": 182,
+        "french_units": 241,
+        "manual_relations": 232,
+        "uncovered_hebrew_ordinals": 2,
+        "uncovered_french_ordinals": 0,
+        "lexical": 88,
+        "translated": 88,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.92",
+      "path": "work/macula-lsg-psalm-092-compact-manual-01.json",
+      "blob": "41b5caa9887717a6f7567fcefa24d09bd778378d",
+      "totals": {
+        "native_verses": 16,
+        "hebrew_units": 174,
+        "french_units": 226,
+        "manual_relations": 215,
+        "uncovered_hebrew_ordinals": 2,
+        "uncovered_french_ordinals": 2,
+        "lexical": 93,
+        "translated": 92,
+        "duplicate_relations": 0
+      },
+      "coverage": 0.989247311827957
+    },
+    {
+      "scope": "Ps.93",
+      "path": "work/macula-lsg-psalm-093-compact-manual-01.json",
+      "blob": "4576404c55cdb4346d8f2b0baa3259ba11cd4b4b",
+      "totals": {
+        "native_verses": 5,
+        "hebrew_units": 57,
+        "french_units": 94,
+        "manual_relations": 84,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 42,
+        "translated": 42,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.94",
+      "path": "work/macula-lsg-psalm-094-compact-manual-01.json",
+      "blob": "e5e296ced310d39ad4599c65b9b4be2facdc0c34",
+      "totals": {
+        "native_verses": 23,
+        "hebrew_units": 236,
+        "french_units": 312,
+        "manual_relations": 290,
+        "uncovered_hebrew_ordinals": 8,
+        "uncovered_french_ordinals": 0,
+        "lexical": 132,
+        "translated": 132,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.95",
+      "path": "work/macula-lsg-psalm-095-compact-manual-01.json",
+      "blob": "57db0653ff90f03d2fdc2f4775ec2ec68e7e7437",
+      "totals": {
+        "native_verses": 11,
+        "hebrew_units": 135,
+        "french_units": 183,
+        "manual_relations": 170,
+        "uncovered_hebrew_ordinals": 2,
+        "uncovered_french_ordinals": 1,
+        "lexical": 68,
+        "translated": 68,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.96",
+      "path": "work/macula-lsg-psalm-096-compact-manual-01.json",
+      "blob": "04667dc1b8416b874a21f66e62305582dd9159d4",
+      "totals": {
+        "native_verses": 13,
+        "hebrew_units": 166,
+        "french_units": 218,
+        "manual_relations": 200,
+        "uncovered_hebrew_ordinals": 1,
+        "uncovered_french_ordinals": 0,
+        "lexical": 102,
+        "translated": 101,
+        "duplicate_relations": 0
+      },
+      "coverage": 0.9901960784313726
+    },
+    {
+      "scope": "Ps.97",
+      "path": "work/macula-lsg-psalm-097-compact-manual-01.json",
+      "blob": "1f9e21960f0ab60e8a3f3ec0cf64b41a88a4f789",
+      "totals": {
+        "native_verses": 12,
+        "hebrew_units": 138,
+        "french_units": 190,
+        "manual_relations": 173,
+        "uncovered_hebrew_ordinals": 1,
+        "uncovered_french_ordinals": 0,
+        "lexical": 89,
+        "translated": 88,
+        "duplicate_relations": 0
+      },
+      "coverage": 0.9887640449438202
+    },
+    {
+      "scope": "Ps.98",
+      "path": "work/macula-lsg-psalm-098-compact-manual-01.json",
+      "blob": "e773da8cf98de59abe72847098b8b4dafd3331ab",
+      "totals": {
+        "native_verses": 9,
+        "hebrew_units": 112,
+        "french_units": 166,
+        "manual_relations": 145,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 2,
+        "lexical": 70,
+        "translated": 70,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.99",
+      "path": "work/macula-lsg-psalm-099-compact-manual-01.json",
+      "blob": "6059b22650c59eadc65459a3c764b59c0f0aba06",
+      "totals": {
+        "native_verses": 9,
+        "hebrew_units": 119,
+        "french_units": 148,
+        "manual_relations": 143,
+        "uncovered_hebrew_ordinals": 1,
+        "uncovered_french_ordinals": 0,
+        "lexical": 69,
+        "translated": 69,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
     }
   ],
   "totals": {
-    "native_verses": 187,
-    "hebrew_units": 2186,
-    "french_units": 2787,
-    "manual_relations": 2640,
-    "uncovered_hebrew_ordinals": 58,
-    "uncovered_french_ordinals": 28,
-    "lexical": 1156,
-    "translated": 1148
+    "native_verses": 318,
+    "hebrew_units": 3736,
+    "french_units": 4860,
+    "manual_relations": 4572,
+    "uncovered_hebrew_ordinals": 83,
+    "uncovered_french_ordinals": 37,
+    "lexical": 2026,
+    "translated": 2015
   },
-  "verification": "Manual ordinal proposals checked against pinned projection inventories and bounds; unresolved occurrences remain explicit. No independent review, final ledger integration, Python CLI execution, or release validation."
+  "verification": "Complete first-pass manual ordinal proposals for all twenty chapters, checked against pinned projection inventories and bounds. Unresolved occurrences remain explicit; coverage is provisional. No independent review, final ledger integration, Python CLI execution, or release validation."
 }

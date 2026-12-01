@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "status": "manual_first_pass_pending_audit",
+  "routing": "Verse inventory and full verse pairs checked; local reference identity.",
+  "chapters": [
+    {
+      "scope": "Ps.99",
+      "source_lsg_sha256": "18761435abc8b1de86c3ccc92c575ea6ce06e6aa3fd4afb57a4e7b449723539f",
+      "source_lsg_projection_blob": "a63edfd72315d551e314112638eeb49b8ea40040",
+      "source_macula_blob": "09ea0a569dacfe6054993cca19ea3e4109479eea",
+      "source_macula_projection_blob": "a5eafde52473ea3643e09bed323791bb19c9c9c0",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 9,
+        "hebrew_units": 119,
+        "french_units": 148,
+        "manual_relations": 143,
+        "uncovered_hebrew_ordinals": 1,
+        "uncovered_french_ordinals": 0,
+        "lexical": 69,
+        "translated": 69,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Ps.99.1",
+          "manual_map": "1:1;2:2;3:5;4:4;4~3;5:8;5~6-7,9;6:11;6~10;7:14;8~12;9:13",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Ps.99.2",
+          "manual_map": "1:1;2:4;3:5;4:3;4~2;6:8;6~7;7:6;8:9-10;9:11;10~12;11:13",
+          "unresolved_hebrew": [
+            5
+          ],
+          "unresolved_french": [],
+          "note": "Conjunction implicit."
+        },
+        "3": {
+          "french_target": "Ps.99.3",
+          "manual_map": "1:2;1~1;2:4;3:3;4:5;5:6;6:7;7:10;8:8;8~9",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "4": {
+          "french_target": "Ps.99.4",
+          "manual_map": "1~1-2;2:4;2~3;3:6;3~5;4:10;4~9;5:8;5~7;6:11;7:12;8:14;8~13;9:20;9~19;10:21;11:22;12:17;13:18;14:15;15:16",
+          "unresolved_hebrew": [],
+          "unresolved_french": [],
+          "note": "French repeats celebration instruction from preceding context."
+        },
+        "5": {
+          "french_target": "Ps.99.5",
+          "manual_map": "1:1;2:2;3:4;4:3;5:5;6:6;7:7;8-9:9;10:8;11:12;12:10;12~11",
+          "unresolved_hebrew": [],
+          "unresolved_french": [],
+          "note": "Footstool lexical idiom grouped."
+        },
+        "6": {
+          "french_target": "Ps.99.6",
+          "manual_map": "1:1;2:2;3:3;4:4;5:6;6:5;7:7;8:8;9:9;10:12;10~10-11;11:14;12:13;13:15;14~16;15:16;16:17;17:18;18:20;19:19",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "7": {
+          "french_target": "Ps.99.7",
+          "manual_map": "1:4;2:6;2~5;3:8;3~7;4:3;4~1;5~2;6:2;7:10;7~9;8:12;9:11;10:13;11:15;11~14;12:18;12~16;13~17;14:17",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "8": {
+          "french_target": "Ps.99.8",
+          "manual_map": "1:1;2:3;3:2;4:4;5:6;6:5;7:12;7~11;8:14;8~13;9:8;9~7;10:9;11:10;12:15;13:19;13~16-18;14:20;15:22;16:21",
+          "unresolved_hebrew": [],
+          "unresolved_french": [],
+          "note": "Punishment wording expanded with French pronoun and auxiliary."
+        },
+        "9": {
+          "french_target": "Ps.99.9",
+          "manual_map": "1:1;2:2;3:4;4:3;5:5;6:6;7:7;8:9;9:10;10:8;11:11;12:14;12~12-13;13:15;14:17;15:16",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        }
+      }
+    }
+  ]
+}
