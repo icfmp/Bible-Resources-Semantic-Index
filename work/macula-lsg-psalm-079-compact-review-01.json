@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "1e3d62460ac872596c965d697b58bc86f89d24f3",
+  "draft_blobs": [
+    "b73e7550e7b807bbe24c287d7ea690276e017f1e"
+  ],
+  "reviewed": [
+    "Ps.79.1",
+    "Ps.79.2",
+    "Ps.79.3",
+    "Ps.79.4",
+    "Ps.79.5",
+    "Ps.79.6",
+    "Ps.79.7",
+    "Ps.79.8",
+    "Ps.79.9",
+    "Ps.79.10",
+    "Ps.79.11",
+    "Ps.79.12",
+    "Ps.79.13"
+  ],
+  "corrections": {
+    "Ps.79.5": {
+      "map": "1:1-2;2:3;3:4;4:5;5~6;6:6-7;7:11;8:12;9:14;9~13;10:10;11:9",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "8",
+          "note": "French supplies conjunction between questions."
+        }
+      ]
+    },
+    "Ps.79.9": {
+      "map": "1:2;2:5;2~3;3:4;4:1;5:1;6:6;7~6;8:8;8~7,9;9:11;10:10;12:12;13:12;14:13;15:14;16~16;17:16;18:15;19:17-19;20:21;21:20",
+      "omissions": [
+        {
+          "ordinals": "11",
+          "note": "Conjunction implicit before the deliverance imperative."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.79.12": {
+      "map": "2:1;3:2;4:4;5:3;6:5-6;7:7;8:9;9:8;10:11;10~10;11~12;12:12;13:14;13~12;14:13;15:15;16~15",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial conjunction implicit."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.79.13": {
+      "map": "1:1;2:2;2~10;3:4;4:3;6:6;6~5;7:9;7~7;8:8;9:12;10~11;11:11;12~13;13:13;14:14;15:15;16:16;17:17;18:19;18~18;19:21;20:20",
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Conjunction implicit between the two descriptions of the people."
+        }
+      ],
+      "additions": []
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 13,
+      "hebrew_units": 202,
+      "french_units": 255,
+      "lexical": 104,
+      "translated": 103,
+      "relations": 240,
+      "explicit_omissions": 3,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 4,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "1e3d62460ac872596c965d697b58bc86f89d24f3",
+  "draft_blobs": [
+    "d8625735b60937ace867221c324e8e63ebb0fdce"
+  ],
+  "reviewed": [
+    "Ps.75.1",
+    "Ps.75.2",
+    "Ps.75.3",
+    "Ps.75.4",
+    "Ps.75.5",
+    "Ps.75.6",
+    "Ps.75.7",
+    "Ps.75.8",
+    "Ps.75.9",
+    "Ps.75.10",
+    "Ps.75.11"
+  ],
+  "corrections": {
+    "Ps.75.2": {
+      "map": "1:3;1~1;2~2;3:2;4:5;4~4;5:8;5~6-7;8:10;9:9;10:16;10~15;11:18;12:17",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Conjunction is not expressed."
+        },
+        {
+          "ordinals": "7",
+          "note": "Native nearness predicate differs from the French mouth expression."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "11-14",
+          "note": "The French locative expression est dans nos bouches has no equivalent in the native nearness predicate."
+        }
+      ],
+      "note": "Preserve the different readings without inventing a correspondence."
+    },
+    "Ps.75.3": {
+      "map": "2:5;2~3-4;3:2;3~1;4:6;5:9;5~8;6:7",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial conjunction is implicit in the temporal clause."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.75.6": {
+      "map": "1:1-2,7,9;2:1;3~4;4~4;5:4;5~3;6:6;7:5;8:8;9:10;10~12;11:12;11~11",
+      "omissions": [],
+      "additions": [],
+      "note": "French repeats the negative in the second clause; the stiff-neck expression is interpreted as arrogance."
+    },
+    "Ps.75.7": {
+      "map": "1:1;2:3-4,7,10;2~2;3:5;4:6;5~7;6:8;7:9;8~10;9:10;10:11;11:12;12:15;12~13-14",
+      "omissions": [],
+      "additions": [],
+      "note": "The final native term harim is interpreted as elevation; preserve contextual reading."
+    },
+    "Ps.75.9": {
+      "map": "2:10;2~1-3,9;3:4;4:6;4~5,7;5:8;7:14;7~11,13;8:12;9:15;10:17;10~16;11:18;12:21;12~19;13~20;14:20;15~30;16:32;16~31;17~32;18:28;19:29;20:22;21:24;21~23,25;22:27;22~26",
+      "omissions": [
+        {
+          "ordinals": "1,6",
+          "note": "Initial and internal conjunctions are implicit."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.75.10": {
+      "map": "2:1;3:2;3~3-4;4:5;5:6;6:8;6~7;7:9-11;8:12;9:14;9~13",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial conjunction is implicit."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.75.11": {
+      "map": "1:1;2:3;3:5;3~4;4:7;4~6;5:2;6:13;6~12;7:9;7~8;8:11;8~10",
+      "omissions": [],
+      "additions": [],
+      "note": "Horn metaphor rendered as strength."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 11,
+      "hebrew_units": 121,
+      "french_units": 167,
+      "lexical": 68,
+      "translated": 66,
+      "relations": 151,
+      "explicit_omissions": 6,
+      "explicit_additions": 4,
+      "revised_or_annotated_rows": 7,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

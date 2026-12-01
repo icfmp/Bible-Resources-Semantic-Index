@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "1e3d62460ac872596c965d697b58bc86f89d24f3",
+  "draft_blobs": [
+    "2a70020cfff150ad81b398cfb398b6eef23e23f7"
+  ],
+  "reviewed": [
+    "Ps.60.1",
+    "Ps.60.2",
+    "Ps.60.3",
+    "Ps.60.4",
+    "Ps.60.5",
+    "Ps.60.6",
+    "Ps.60.7",
+    "Ps.60.8",
+    "Ps.60.9",
+    "Ps.60.10",
+    "Ps.60.11",
+    "Ps.60.12",
+    "Ps.60.13",
+    "Ps.60.14"
+  ],
+  "corrections": {
+    "Ps.60.1": {
+      "map": "1:1;2~1;3:2-4;4:5;5:7;5~6;7:9;8:10;9:11;10:12;11:13",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Native edut, testimony, has no established equivalent in this title."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "8",
+          "note": "LSG title uses lyrique instead of testimony."
+        }
+      ]
+    },
+    "Ps.60.2": {
+      "map": "1~1;2:2-4;3:1;4~5;5:6;6:8;6~7;7:9;8~10;9:11;10:13;10~12;11:14;12:17;12~15;13:16;14:18;15:19;16~27;17:27;18-19:25;20:26;21:20;22:22;22~21;23:24;23~23",
+      "omissions": [],
+      "additions": []
+    },
+    "Ps.60.3": {
+      "map": "1:2;1~1;2:6;2~3,5;3:4;4:7;5:4;6:10;6~8-9;7:11;8~11;9:11",
+      "omissions": [],
+      "additions": []
+    },
+    "Ps.60.7": {
+      "map": "1:1-2;2:6;2~5;3~5;4:4;5:3;6:7;7~7;8:10;8~8;9:9;10:11;11:12",
+      "omissions": [
+        {
+          "ordinals": "12",
+          "note": "Native first-person singular suffix differs from the plural object in exauce-nous."
+        }
+      ],
+      "additions": [],
+      "note": "The French fused verb token is aligned with the answer predicate only; the changed object is not certified as a correspondence."
+    },
+    "Ps.60.8": {
+      "map": "1:1;2:3;2~2;3:4;4:6;5:5;6:8;6~7;7:10;7~9;8:11;10:15;10~14;11:17;11~16;12:13;12~12",
+      "omissions": [
+        {
+          "ordinals": "9",
+          "note": "Coordinating conjunction is implicit in the juxtaposed French clauses."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.60.9": {
+      "map": "1:1;2:2;3:3;5:4;6:5;7:6;9:7;10:10;10~8-9;11:13;11~11;12:12;8:14;13:15;14:17;15:16",
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "The first coordinating conjunction is implicit. "
+        }
+      ],
+      "additions": [],
+      "note": "The second conjunction is displaced in LSG to introduce Judah."
+    },
+    "Ps.60.13": {
+      "map": "1:1;2~1;3~1;4:1;5:3;5~2;6:4;7:6;7~5;9:13;9~11-12;10:8;10~7;11:10;11~9",
+      "omissions": [
+        {
+          "ordinals": "8",
+          "note": "Conjunction is not expressed between the petition and the following maxim."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.60.14": {
+      "map": "1:1;2:2;3:4;3~3;4:6;4~5;6:7;7:8;8:10;9:9",
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Conjunction not overt in French."
+        }
+      ],
+      "additions": []
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 14,
+      "hebrew_units": 167,
+      "french_units": 226,
+      "lexical": 93,
+      "translated": 92,
+      "relations": 207,
+      "explicit_omissions": 6,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 8,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
