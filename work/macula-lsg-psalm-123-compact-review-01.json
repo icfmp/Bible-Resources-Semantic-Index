@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "834199a66eeea9b882cc2f2886ec9b823def2a36",
+  "draft_blobs": [
+    "d7ed29e7e00d7bfe7cff5d0211ea160721f54284"
+  ],
+  "reviewed": [
+    "Ps.123.1",
+    "Ps.123.2",
+    "Ps.123.3",
+    "Ps.123.4"
+  ],
+  "corrections": {
+    "Ps.123.2": {
+      "map": "1:1;2:2;3:4;3~3;4:6;4~5;5:9;5~7-8;6:11;6~10;7:14;7~12;8:13;9~15;10:17;10~16;11:20;11~18-19;12:21;13:23;13~22;14:26;14~24;15:25;16:27;17:29;17~30-31;18:28;19:32;20:33;21:35;22:34;23:36;24:37-38;25:39-40;26:42;26~41",
+      "omissions": [],
+      "additions": [],
+      "note": "French coordinates the parallel comparison rather than repeating comme."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 4,
+      "hebrew_units": 63,
+      "french_units": 85,
+      "lexical": 31,
+      "translated": 31,
+      "relations": 80,
+      "explicit_omissions": 0,
+      "explicit_additions": 0,
+      "revised_or_annotated_rows": 1,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

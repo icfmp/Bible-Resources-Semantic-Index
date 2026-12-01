@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "834199a66eeea9b882cc2f2886ec9b823def2a36",
+  "draft_blobs": [
+    "d2379e3ad0ebe5340af01d9b59744a5bbdc9b49f"
+  ],
+  "reviewed": [
+    "Ps.120.1",
+    "Ps.120.2",
+    "Ps.120.3",
+    "Ps.120.4",
+    "Ps.120.5",
+    "Ps.120.6",
+    "Ps.120.7"
+  ],
+  "corrections": {
+    "Ps.120.3": {
+      "map": "1:1;2:3;3~2;4:2;6:4;7:6;8~5;9:5;10:8;10~7;11:9",
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Coordination implicit between the two questions."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.120.6": {
+      "map": "1:1-2;2:6;2~5;3~3;4~3;5:4;6:3;7:7-8;8:11;8~9-10;9:13;9~12",
+      "omissions": [],
+      "additions": [],
+      "note": "The long duration and the emphatic possessive expression are retained in the French formulation."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 7,
+      "hebrew_units": 71,
+      "french_units": 89,
+      "lexical": 35,
+      "translated": 35,
+      "relations": 89,
+      "explicit_omissions": 1,
+      "explicit_additions": 0,
+      "revised_or_annotated_rows": 2,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
