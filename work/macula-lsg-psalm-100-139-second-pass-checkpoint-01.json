@@ -8,10 +8,67 @@
     "chapters": 40
   },
   "first_pass_chapters": 40,
-  "second_pass_chapters": 2,
+  "second_pass_chapters": 5,
   "integrated_chapters": 0,
-  "next_scope": "Ps.100 (second pass); skip reviewed Ps.117 and Ps.126",
+  "next_scope": "Ps.103 (second pass); skip reviewed Ps.117 and Ps.126",
   "reviews": [
+    {
+      "scope": "Ps.100",
+      "path": "work/macula-lsg-psalm-100-compact-review-01.json",
+      "blob": "6975bd4923d71166d5a6503c933b54097dd2a6ec",
+      "totals": {
+        "native_verses": 5,
+        "hebrew_units": 67,
+        "french_units": 83,
+        "lexical": 34,
+        "translated": 34,
+        "relations": 78,
+        "explicit_omissions": 0,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 3,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.101",
+      "path": "work/macula-lsg-psalm-101-compact-review-01.json",
+      "blob": "2f7806fa4f8db384474eb7687a5efe4265144bb5",
+      "totals": {
+        "native_verses": 8,
+        "hebrew_units": 116,
+        "french_units": 165,
+        "lexical": 66,
+        "translated": 65,
+        "relations": 155,
+        "explicit_omissions": 0,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 3,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9848484848484849
+    },
+    {
+      "scope": "Ps.102",
+      "path": "work/macula-lsg-psalm-102-compact-review-01.json",
+      "blob": "30b6356b52d67a7cf22a32b738e656f64783d94b",
+      "totals": {
+        "native_verses": 29,
+        "hebrew_units": 339,
+        "french_units": 429,
+        "lexical": 176,
+        "translated": 175,
+        "relations": 403,
+        "explicit_omissions": 5,
+        "explicit_additions": 3,
+        "revised_or_annotated_rows": 9,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9943181818181818
+    },
     {
       "scope": "Ps.117",
       "path": "work/macula-lsg-psalm-117-compact-review-01.json",
@@ -52,15 +109,15 @@
     }
   ],
   "totals": {
-    "native_verses": 8,
-    "hebrew_units": 96,
-    "french_units": 123,
-    "lexical": 59,
-    "translated": 57,
-    "relations": 115,
-    "explicit_omissions": 1,
-    "explicit_additions": 0,
-    "revised_or_annotated_rows": 3,
+    "native_verses": 50,
+    "hebrew_units": 618,
+    "french_units": 800,
+    "lexical": 335,
+    "translated": 331,
+    "relations": 751,
+    "explicit_omissions": 6,
+    "explicit_additions": 3,
+    "revised_or_annotated_rows": 18,
     "uncovered_hebrew": 0,
     "uncovered_french": 0
   },
@@ -71,5 +128,5 @@
       "reason": "Divine name represented by possessive pronoun, not independent lexical translation."
     }
   ],
-  "verification": "Same-editor reread of eight verses against pinned projections; no independent review, final integration or Python CLI execution."
+  "verification": "Same-editor reread against pinned projections; no independent review, final integration or Python CLI execution."
 }
