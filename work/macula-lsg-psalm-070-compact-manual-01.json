@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "status": "manual_first_pass_pending_audit",
+  "routing": "Verse inventory and full verse pairs checked; local reference identity.",
+  "chapters": [
+    {
+      "scope": "Ps.70",
+      "source_lsg_sha256": "3ba86b007cf389ea03ee9d02f602376678143c0012584a968034644e7d39b7cb",
+      "source_lsg_projection_blob": "20c3b0dd743664f3d20f7f0ffacb70ac980211bf",
+      "source_macula_blob": "4c7566eba621ffe60e631a34d298dc17b9afeaca",
+      "source_macula_projection_blob": "4f2e9b23a6f3de284d3f0b3ea6ae79024ca407f9",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 6,
+        "hebrew_units": 74,
+        "french_units": 103,
+        "manual_relations": 87,
+        "uncovered_hebrew_ordinals": 2,
+        "uncovered_french_ordinals": 1,
+        "lexical": 39,
+        "translated": 38,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Ps.70.1",
+          "manual_map": "1:1;2~1;3:2-4;4:5;5:6;6:7;7:8",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Ps.70.2",
+          "manual_map": "1:2;1~1;2:4;3:6;4:5;5:7;6:9;7:11;8:10;9:8;10~8",
+          "unresolved_hebrew": [],
+          "unresolved_french": [
+            3
+          ],
+          "note": "French repeats the haste imperative from the second clause."
+        },
+        "3": {
+          "french_target": "Ps.70.3",
+          "manual_map": "1:3;1~1-2;2:4;3:5;4:8-9;4~6-7,10;5:12;6:11;7:14;7~13;8~14;9:15;10:16;11:19;11~17-18;12:21;13:20",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "4": {
+          "french_target": "Ps.70.4",
+          "manual_map": "1:2-4;1~1;2:5;3:6;3~7;4:9;5:8;6~10-11;7:12;8:13;9:14",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "5": {
+          "french_target": "Ps.70.5",
+          "manual_map": "1:9;1~7-8;2:10;3:12;3~11;4:13;5:14;6:2;7:6;7~1,3-4;8:5;10:21;10~15-17;11:22-23;12:24;12~25;13:26;14:18;15:20;16:19",
+          "unresolved_hebrew": [
+            9
+          ],
+          "unresolved_french": []
+        },
+        "6": {
+          "french_target": "Ps.70.6",
+          "manual_map": "2:1-2;3:4;3~3;4:5;5:6;6:8;6~7;7:9;8~9;9:10,12;10:11;11:16;12:15;13:17;14:19;15:18;16:13;16~14;17:20;18:21,23;19:22",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": []
+        }
+      }
+    }
+  ]
+}
