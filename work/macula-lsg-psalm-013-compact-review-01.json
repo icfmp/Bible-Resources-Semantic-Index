@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "4f598fa5789a23a2ee850684427874f6698c22ac",
+  "draft_blobs": [
+    "2c454508f761b0df997ea61720252bb0b20c9af4"
+  ],
+  "reviewed": [
+    "Ps.13.1",
+    "Ps.13.2",
+    "Ps.13.3",
+    "Ps.13.4",
+    "Ps.13.5",
+    "Ps.13.6"
+  ],
+  "corrections": {
+    "Ps.13.3": {
+      "map": "1:1-2;2:3;3:4;4:6;4~5;5:7;6:9;7:8;8:14;8~13;9:15;10:17;11:16;12:11-12;13:18-19;14:20;15:23;16:22;17:21;18:24;19:25",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "10",
+          "note": "The conjunction Et explicitly coordinates the parallel noun clauses."
+        }
+      ]
+    },
+    "Ps.13.5": {
+      "map": "1:1-2,5,7;2:6;3:4;4:3;5:10;5~8-9;6:11;7:14;8:13;9:16-17;9~12;1~15,18;10:19;11:21;11~20",
+      "omissions": [],
+      "note": "The initial lest governs both coordinated clauses; French repeats the negation."
+    },
+    "Ps.13.6": {
+      "map": "1~1;2:1;3:4;4:6;5:5;6:3;6~2;7:9;7~7-8;8:12;8~10-11;9~7;10:13-15;11:17;12:16;13:19;13~18;14:20;15:21;16:22;17:25-27;17~23;18,19:24",
+      "omissions": [],
+      "note": "My heart rejoices is recast as I have joy in the heart."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned Hebrew and French sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 6,
+      "hebrew_units": 84,
+      "french_units": 116,
+      "lexical": 42,
+      "translated": 42,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0,
+      "relations": 97,
+      "explicit_additions": 1,
+      "explicit_omissions": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

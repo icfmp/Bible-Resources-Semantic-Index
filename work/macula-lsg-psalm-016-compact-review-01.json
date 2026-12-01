@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "4f598fa5789a23a2ee850684427874f6698c22ac",
+  "draft_blobs": [
+    "63c0798ae26b20c00b477caccff415a6f2dda988"
+  ],
+  "reviewed": [
+    "Ps.16.1",
+    "Ps.16.2",
+    "Ps.16.3",
+    "Ps.16.4",
+    "Ps.16.5",
+    "Ps.16.6",
+    "Ps.16.7",
+    "Ps.16.8",
+    "Ps.16.9",
+    "Ps.16.10",
+    "Ps.16.11"
+  ],
+  "corrections": {
+    "Ps.16.1": {
+      "map": "1:1;2:2;3:3;4:4;5~4;6:6;6~5;7:7;8:9,13;8~8,12;9:10;10:11",
+      "omissions": [],
+      "note": "Miktam is rendered Hymne; preserve the heading as a canonical verse constituent."
+    },
+    "Ps.16.2": {
+      "map": "1:2;1~1;2:3;3:4;4:8;4~6;5:7;6:5;7:13;7~10;8:11;9,10,11:12;11~9",
+      "omissions": [],
+      "note": "The difficult negative/comparative expression is recast as souverain bien; no independent literal equivalent is asserted for the negation."
+    },
+    "Ps.16.3": {
+      "map": "1~1;2:2;3:3;4:5;4~4;5~6;6:7;7~11;8~8;9:9-10;9~8;10:14;11:16;11~12-13;12:15;13~12;14~12",
+      "omissions": [],
+      "note": "The nominal clauses are restructured in French; the majestic ones are interpreted as hommes pieux."
+    },
+    "Ps.16.4": {
+      "map": "1:2;1~1;2:4;2~3;4:10;4~8-9;5:6-7;5~5;6:12,14;7:13;7~11;8:16;9:15;10:17;11:18;12~19;13:20,22;14:21;14~19;15~24;16:24;17:23;18:25;19:27;20:26",
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "The native plural possessive on the first noun is absent from les idoles."
+        }
+      ],
+      "note": "LSG interprets the plural noun as idols and the singular other as foreign gods."
+    },
+    "Ps.16.6": {
+      "map": "1:2;1~1;2:5;3,4:4;5~3;6~3;7:3;8~6;9:8;9~6;10:7;10~10;11,12:9",
+      "omissions": [],
+      "note": "The allotment image is rendered as inheritance; the second clause is recast as possession granted."
+    },
+    "Ps.16.7": {
+      "map": "1:2;1~1;2~3;3:3;4~5;5:5;6:4;7:8;8:7;8~6;9:11;10~11;11:10;12:9",
+      "omissions": [],
+      "note": "The kidneys are rendered cœur."
+    },
+    "Ps.16.9": {
+      "map": "1,2:1;3:7;3~4-6;4:3;5:2;7:11;7~10;8:9;9:8;10:12;11:14;12:13;13:15;14:16;15:17",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "The conjunction before the second nominalized joy clause is not overt."
+        }
+      ],
+      "note": "Glory is rendered esprit in this edition."
+    },
+    "Ps.16.10": {
+      "map": "1:1;2:3,5;3:4;3~2;4:7;5:6;6:8;7:9-11;8:13,15;9:14;9~12,16;10:18;11:17;12~16;13:19;14:21;14~20",
+      "omissions": [],
+      "note": "Sheol is rendered séjour des morts, and shahat corruption."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned Hebrew and French sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 11,
+      "hebrew_units": 145,
+      "french_units": 180,
+      "lexical": 70,
+      "translated": 70,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0,
+      "relations": 170,
+      "explicit_additions": 0,
+      "explicit_omissions": 2
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "4f598fa5789a23a2ee850684427874f6698c22ac",
+  "draft_blobs": [
+    "87b82b1825999db8487f6aa8aff48cc8b4febdf9"
+  ],
+  "reviewed": [
+    "Ps.14.1",
+    "Ps.14.2",
+    "Ps.14.3",
+    "Ps.14.4",
+    "Ps.14.5",
+    "Ps.14.6",
+    "Ps.14.7"
+  ],
+  "corrections": {
+    "Ps.14.2": {
+      "map": "1:1;2:2-4;3:5;4:6;5~7;6:8;6~7,9;7:10;8:11;9:12;10:13;11:14-16;12:19;12~17-18;13:21;13~20;14~22;15:22",
+      "omissions": [],
+      "note": "The preposition from is expanded as du haut des; no separate native height noun."
+    },
+    "Ps.14.4": {
+      "map": "1,2,3:6-9;4:1;5:4;5~2-3;6:5;7:11;7~10;8:13;9:12;10:16;10~14-15,17;11:18;12:22;13:20-21;14:20;14~19",
+      "omissions": [],
+      "note": "The negative rhetorical question about knowledge is recast as losing sense."
+    },
+    "Ps.14.5": {
+      "map": "1:2;1~1;2:4;2~3;3:5;4:6;5:7;6:9-11;7:13;7~12;8:14;6~8",
+      "omissions": [],
+      "note": "The implicit presence of God among the righteous is rendered as appearing among them."
+    },
+    "Ps.14.6": {
+      "map": "1:4;2:6;2~5;3:1-2;3~3;5:7;6:10;6~8;7:9",
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "The causal conjunction is not overt in the second French sentence."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned Hebrew and French sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 7,
+      "hebrew_units": 89,
+      "french_units": 145,
+      "lexical": 60,
+      "translated": 59,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0,
+      "relations": 116,
+      "explicit_additions": 0,
+      "explicit_omissions": 1
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
