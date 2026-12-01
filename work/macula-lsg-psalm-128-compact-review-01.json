@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "834199a66eeea9b882cc2f2886ec9b823def2a36",
+  "draft_blobs": [
+    "85966cc3359ec34cad04fdbb8af1203bec186fe8"
+  ],
+  "reviewed": [
+    "Ps.128.1",
+    "Ps.128.2",
+    "Ps.128.3",
+    "Ps.128.4",
+    "Ps.128.5",
+    "Ps.128.6"
+  ],
+  "corrections": {
+    "Ps.128.2": {
+      "map": "1:5;1~4;2:8;2~6;3:7;4:3;5:2;5~1;6:11;6~10;7:9;8~12;9:13;10~12;11:12",
+      "omissions": [],
+      "additions": [],
+      "note": "The Hebrew expression eating the labor of one's hands is rendered as enjoying that labor."
+    },
+    "Ps.128.6": {
+      "map": "2:2;2~1;3:4;3~3;4:5;5:7;6:6;7:10;7~8-9,11;8:12;9:13",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial coordination is implicit in the French sentence."
+        }
+      ],
+      "additions": []
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 6,
+      "hebrew_units": 71,
+      "french_units": 89,
+      "lexical": 42,
+      "translated": 42,
+      "relations": 90,
+      "explicit_omissions": 1,
+      "explicit_additions": 0,
+      "revised_or_annotated_rows": 2,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
