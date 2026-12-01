@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "4f598fa5789a23a2ee850684427874f6698c22ac",
+  "draft_blobs": [
+    "675e0c6fb172be0dca22fe64717c827848933a3e"
+  ],
+  "reviewed": [
+    "Ps.4.1",
+    "Ps.4.2",
+    "Ps.4.3",
+    "Ps.4.4",
+    "Ps.4.5",
+    "Ps.4.6",
+    "Ps.4.7",
+    "Ps.4.8",
+    "Ps.4.9"
+  ],
+  "corrections": {
+    "Ps.4.2": {
+      "map": "1:1;2:3;3:2;4:4;5~4;6:5;6~6;7:8;8:7;9:12;9~9-11;10~13;11:14;12:15;13,14~15;15:16-17;16:19;16~18;17~20;18:20;19:22;20:21",
+      "omissions": [],
+      "note": "The perfect enlargement clause is rendered as a present petition; preserve the translation, not a literal gloss."
+    },
+    "Ps.4.4": {
+      "map": "2:1;3:2;4:5;4~4;5:3;6:7-8;6~6;7,8~4;9:9;10:10;11:11;12:13;13:12;14:14;15:15",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "The initial conjunction is not separately rendered."
+        }
+      ]
+    },
+    "Ps.4.9": {
+      "map": "1:7;2:8;4:3;4~1-2;5:4;6:6;6~5;7:9;8:13;8~12;9:10,14;10~11;11:11;12~17;13:18;14:16,19-21;15:15",
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Together is not independently rendered in the French coordination."
+        }
+      ],
+      "note": "The causative dwelling expression is rendered by giving safety in the dwelling."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned Hebrew and French sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 9,
+      "hebrew_units": 120,
+      "french_units": 150,
+      "lexical": 62,
+      "translated": 61,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0,
+      "relations": 135,
+      "explicit_additions": 0,
+      "explicit_omissions": 2
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

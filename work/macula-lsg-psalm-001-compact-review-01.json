@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "4f598fa5789a23a2ee850684427874f6698c22ac",
+  "draft_blobs": [
+    "b998ffb3a876be664105e658eae3dabe3b8a0f0e"
+  ],
+  "reviewed": [
+    "Ps.1.1",
+    "Ps.1.2",
+    "Ps.1.3",
+    "Ps.1.4",
+    "Ps.1.5",
+    "Ps.1.6"
+  ],
+  "corrections": {
+    "Ps.1.1": {
+      "map": "1:1;2~2;3:2;4:3;4~12,22;5:4,6;6:5;7:7;7~8;8:9;9:11;9~10;11:16;11~17;12:18;13:20;13~19;14:13,15;15:14;16:21;17:26;18:27;19:29;19~28;20:23,25;21:24",
+      "omissions": [
+        {
+          "ordinals": "10",
+          "note": "The second coordinated clause has no overt conjunction in LSG."
+        }
+      ]
+    },
+    "Ps.1.4": {
+      "map": "1:2,4;2:5;2~1,3;3~6;4:7;5,6~8-9;7:10;8~11;9:12;10:13;11:16;12~13;13:15;13~14",
+      "omissions": [],
+      "note": "The adversative ki im is implicit in the contrast of the two French sentences."
+    },
+    "Ps.1.5": {
+      "map": "1,2:1-2;3:5,7;4:6;5:4;5~3;6:8;7~10;8:11;9:12;10:14;10~13;11:15;12:16;13:18;13~17",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "9",
+          "note": "The temporal noun jour is explicit in LSG, not a separate native word."
+        }
+      ]
+    },
+    "Ps.1.6": {
+      "map": "1:1;2:3;3:2;4:5;4~4;5:7;5~6;6:8;7:10;7~9;8:12;8~11;9:13-16",
+      "omissions": [],
+      "note": "The native verb perish is rendered mène à la ruine; the road is the grammatical subject."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned Hebrew and French sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 6,
+      "hebrew_units": 96,
+      "french_units": 127,
+      "lexical": 49,
+      "translated": 49,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0,
+      "relations": 115,
+      "explicit_additions": 1,
+      "explicit_omissions": 1
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

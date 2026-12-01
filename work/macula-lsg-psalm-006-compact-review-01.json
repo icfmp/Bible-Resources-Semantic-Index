@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "4f598fa5789a23a2ee850684427874f6698c22ac",
+  "draft_blobs": [
+    "0287ba2b4ddcd481cee736a2dc01c52364ea5f7d"
+  ],
+  "reviewed": [
+    "Ps.6.1",
+    "Ps.6.2",
+    "Ps.6.3",
+    "Ps.6.4",
+    "Ps.6.5",
+    "Ps.6.6",
+    "Ps.6.7",
+    "Ps.6.8",
+    "Ps.6.9",
+    "Ps.6.10",
+    "Ps.6.11"
+  ],
+  "corrections": {
+    "Ps.6.1": {
+      "map": "1:1;2~1;3:2-4;4:5;5:6-8;6:9;7~10;8:11-14;9:15;10:16;11:17",
+      "omissions": [],
+      "note": "Sheminith is interpreted in LSG as the eight-string harp; keep the musical expression grouped."
+    },
+    "Ps.6.6": {
+      "map": "1:1;2:5-6;3,4,5:2-4;6:8;7:7;8:12;9:14-16;9~13;10:9;11:11;12,13:10",
+      "omissions": [],
+      "note": "In death is rendered as the person who dies."
+    },
+    "Ps.6.7": {
+      "map": "1:2;1~1;2:3-5;3:6;4~6;5:12;5~11;6~7;7:7;8:8;9:10;10:9;11:13,20;12:15,22;13:14,21;14:17;15:16;16:19;16~18",
+      "omissions": [],
+      "note": "The two clauses are rendered in passive form; tears are expressed in both, as larmes and pleurs."
+    },
+    "Ps.6.8": {
+      "map": "1:4;2:5;3:7;3~6;4:3;4~2;5~1;6:15;6~13-14;7~14;8:8;9:12;9~9-10;10:11",
+      "omissions": [],
+      "note": "Eye is rendered visage, and growing old becomes a causative clause with the persecutors as subject."
+    },
+    "Ps.6.11": {
+      "map": "1:5;1~4;2~6;3:6-7;5:1;6:3;7:2;8:9;8~8;9:11-13;10:10",
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "The intensifier very is not independently expressed."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned Hebrew and French sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 11,
+      "hebrew_units": 129,
+      "french_units": 163,
+      "lexical": 68,
+      "translated": 67,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0,
+      "relations": 143,
+      "explicit_additions": 0,
+      "explicit_omissions": 1
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

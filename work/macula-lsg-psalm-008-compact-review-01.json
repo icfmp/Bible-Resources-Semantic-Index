@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "4f598fa5789a23a2ee850684427874f6698c22ac",
+  "draft_blobs": [
+    "ff94a6689f1b075b4ca4f7ed2eb7a401dc52a250"
+  ],
+  "reviewed": [
+    "Ps.8.1",
+    "Ps.8.2",
+    "Ps.8.3",
+    "Ps.8.4",
+    "Ps.8.5",
+    "Ps.8.6",
+    "Ps.8.7",
+    "Ps.8.8",
+    "Ps.8.9",
+    "Ps.8.10"
+  ],
+  "corrections": {
+    "Ps.8.2": {
+      "map": "1:1;2:3;3:2;4:4;5:8;5~7;6:6;7:5;8:9;9:10;10~11;11:12;12~13;13:15;14~15;15:14;16:13;17:16;18~17;19:18",
+      "omissions": [],
+      "note": "The imperative/relative expression is rendered by a declarative clause about majesty."
+    },
+    "Ps.8.3": {
+      "map": "1:1;2:3;2~2;3:5;3~4;4:6;5:8-13;5~7;6:16;6~14-15;7:18;7~17;8:19;8~20;9:22;10:21;11:23;12:24-25;12~26;13:27;14:28;15:30;15~29",
+      "omissions": [],
+      "note": "Strength is rendered gloire in LSG, not a claim that the Hebrew noun literally means glory."
+    },
+    "Ps.8.4": {
+      "map": "1:1;2:3;2~2;3:5;3~4;5:6;5~7;6:9;7:8;8:11;8~10;9:12;10:14;10~13;11:15;12:18;12~16-17",
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "The possessive of your heavens is absent from les cieux."
+        }
+      ],
+      "note": "Fingers are rendered mains."
+    },
+    "Ps.8.8": {
+      "map": "1:2;1~1;2:3;3:5;3~4;6:6;8:8;8~7;9:10;9~9",
+      "omissions": [
+        {
+          "ordinals": "4-5",
+          "note": "The totalizing expression all of them is not separately rendered."
+        },
+        {
+          "ordinals": "7",
+          "note": "The additive intensifier even/also has no distinct rendering."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned Hebrew and French sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 10,
+      "hebrew_units": 118,
+      "french_units": 174,
+      "lexical": 64,
+      "translated": 63,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0,
+      "relations": 151,
+      "explicit_additions": 0,
+      "explicit_omissions": 4
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
