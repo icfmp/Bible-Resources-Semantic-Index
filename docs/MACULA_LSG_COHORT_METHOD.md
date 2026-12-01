@@ -69,7 +69,16 @@ references), and routes (native verse reference -> target verse reference).
 For example, the known Deuteronomy boundary can be expressed by mapping
 Deut.28.69 to Deut.29.1 and Deut.29.1–28 individually to Deut.29.2–29.
 Do not rely on an undocumented automatic shift. Shared target boundaries
-are permitted; a missing target inventory is rejected.
+are permitted; an unexplained missing target inventory is rejected.
+For an entire LSG verse genuinely absent from the pinned native source,
+declare `target_only` in the routing JSON as a mapping of full target
+references to nonempty editorial evidence notes. Review the source and
+target before declaring the gap, including neighboring verses and the
+native source witness; do not infer a gap from numbering alone. The plan
+pins this decision, displays it in both pass packets, and rejects overlap
+with a native route or any unexplained target reference. A wholly
+target-only chapter remains outside this contract (no native anchor).
+No synthetic native rows are created.
 
 The plan locks both manifest blobs, the chapter projection Git blobs,
 the LSG prose digests, the original MACULA blobs and the exact native
@@ -119,8 +128,15 @@ inclusive ranges. A target such as 2.3-4 identifies tokens in verse 2 of
 the **routed LSG chapter**. Cross-chapter routing of complete native verses
 is supported; an individual relation spanning two target chapters is not
 yet represented by the chapter ledger contract. Stop and record such a case
-instead of flattening or guessing. Target-only verses without a native
-route also require an explicit future contract rather than a fabricated link.
+instead of flattening or guessing. For declared target-only verses, the
+reconstructor generates standalone additions for all exact French token
+positions, with the pinned evidence note. The ledger records
+`target_only_verses` (target verse number as a string → evidence note).
+The raw-source validator requires the declaration to cover exactly the
+gaps between or outside native segments, with no relation into the
+declared verses and complete nonoverlapping addition coverage. These
+tokens do not increase lexical translation coverage. This generic
+extension and its regression fixtures are authored but not execution-validated.
 
 Accumulate new decision files without rewriting previously completed maps:
 

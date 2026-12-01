@@ -54,6 +54,36 @@ class ValidateChapterTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 module.validate(self.d, self.h, self.f)
 
+    def test_target_only_verse(self):
+        self.f = self.f.replace(b"</osis>", b'<verse sID="Gen.1.2"/>Ajout.<verse eID="Gen.1.2"/></osis>')
+        self.d["scope"] = "Gen.1.1–2"
+        self.d["sources"]["lsg"].update(
+            expected_current_blob=module.git_blob(self.f),
+            chapter_prose_sha256=hashlib.sha256(b"Mot.\nAjout.").hexdigest())
+        self.d["sources"]["macula"]["segments"] = [
+            {"blob": module.git_blob(self.h), "native_chapter": 1,
+             "native_first": 1, "native_last": 1, "lsg_first": 1, "lsg_last": 1}]
+        self.d["target_only_verses"] = {"2": "Synthetic gap"}
+        self.d["additions"] = [{"french": [[2, 1, 0, 5]], "reason": "added_in_target",
+                                "note": "Synthetic gap"}]
+        self.d["statistics"]["french_units"] = 2
+        self.assertEqual(module.validate(self.d, self.h, self.f), self.d["statistics"])
+        for declaration in ({}, {"1": "overlap", "2": "Synthetic gap"},
+                            {"2": ""}, {"2": "different evidence"}, {"3": "outside"}):
+            bad = copy.deepcopy(self.d)
+            bad["target_only_verses"] = declaration
+            with self.assertRaises(ValueError):
+                module.validate(bad, self.h, self.f)
+        bad = copy.deepcopy(self.d)
+        bad["additions"] = []
+        bad["relations"][0]["french"].append([2, 1, 0, 5])
+        with self.assertRaisesRegex(ValueError, "target-only"):
+            module.validate(bad, self.h, self.f)
+        bad = copy.deepcopy(self.d)
+        bad["additions"] = []
+        with self.assertRaisesRegex(ValueError, "target-only"):
+            module.validate(bad, self.h, self.f)
+
     def test_bad_offset(self):
         self.d["relations"][0]["french"][0][3] = 2
         with self.assertRaisesRegex(ValueError, "offset"):

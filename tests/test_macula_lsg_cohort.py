@@ -201,6 +201,30 @@ class CohortTest(unittest.TestCase):
         self.assertNotIn("omissions", rows["Gen.1.1"])
         self.assertEqual(cohort.decode("Gen.1.1", rows["Gen.1.1"], self.f, self.h, self.routes)[2], {"b"})
 
+    def test_target_only_verse(self):
+        self.chapter(1, {"1": "Un mot.", "2": "Ajout ici.", "3": "Autre mot."}, {
+            1: [("a", "noun"), ("b", "particle")],
+            2: [("c", "noun"), ("d", "noun")]})
+        routing = {"identity_default": True, "routes": {"Gen.1.2": "Gen.1.3"},
+                   "target_only": {"Gen.1.2": "Synthetic source gap"}}
+        self.plan = cohort.make_plan(["Gen.1"], routing)
+        self.put(self.plan_path, self.plan)
+        self.plan, self.f, self.h, self.routes = cohort.load_plan(self.plan_path)
+        self.draft = cohort.draft_envelope(self.plan, self.rows)
+        report, ledgers = self.report(self.rows, set(self.rows), set())
+        ledger = ledgers["Gen.1"]
+        self.assertEqual(report["eligible_chapters"], 1)
+        self.assertEqual(ledger["target_only_verses"], {"2": "Synthetic source gap"})
+        self.assertEqual(ledger["additions"][0]["french"], [[2, 1, 0, 5], [2, 2, 6, 9]])
+        self.assertEqual(ledger["statistics"]["relations"], 4)
+        self.assertEqual(ledger["statistics"]["lexical_content_translation"], 3)
+        for bad in ({}, {"Gen.1.2": ""}, {"Gen.1.2": "gap", "Gen.1.3": "overlap"},
+                    {"Gen.1.99": "unknown"}, None):
+            with self.assertRaises(ValueError):
+                cohort.make_plan(["Gen.1"], {**routing, "target_only": bad})
+        with self.assertRaisesRegex(ValueError, "target-only"):
+            self.report({**self.rows, "Gen.1.1": "1:2,2.1;2~1"}, set(self.rows), set())
+
     def test_shared_boundary_route(self):
         self.chapter(2, {"1": "Mot."}, {1: [("e", "noun")]})
         # The target inventory must remain complete; an unmapped verse is rejected.

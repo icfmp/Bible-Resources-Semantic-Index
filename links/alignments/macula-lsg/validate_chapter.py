@@ -48,6 +48,13 @@ def validate(ledger, hebrew, french, macula_extra=()):
                      "lsg_first": first, "lsg_last": last}]
     require(len(segments) == 1 + len(macula_extra), "MACULA segment count mismatch")
     require(segments[0]["blob"] == sources["macula"]["blob"], "Primary MACULA lock mismatch")
+    declared = ledger.get("target_only_verses", {})
+    require(isinstance(declared, dict), "Invalid target-only declarations")
+    require(all(isinstance(k, str) and k.isascii() and k.isdecimal()
+                and str(int(k)) == k and first <= int(k) <= last
+                and isinstance(note, str) and note.strip()
+                for k, note in declared.items()), "Invalid target-only evidence")
+    target_only = {int(k) for k in declared}
     covered = set()
     for segment, data in zip(segments, (hebrew, *macula_extra)):
         require(git_blob(data) == segment["blob"], "MACULA segment blob mismatch")
@@ -57,9 +64,12 @@ def validate(ledger, hebrew, french, macula_extra=()):
         require(1 <= nf <= nl and first <= lf <= ll <= last, "Invalid segment bounds")
         # Adjacent native source segments may contribute to the same target
         # boundary verse, while still covering the target inventory in order.
-        require(not covered or lf in {max(covered), max(covered) + 1},
+        require(not covered or (lf >= max(covered) and
+                set(range(max(covered) + 1, lf)) <= target_only),
                 "Disordered or gapped target segments")
-        covered.update(range(lf, ll + 1))
+        span = set(range(lf, ll + 1))
+        require(not span.intersection(target_only), "Target-only verse overlaps native segment")
+        covered.update(span)
         native_verses = set()
         root = ET.fromstring(data)
         for node in root.iter("w"):
@@ -71,7 +81,7 @@ def validate(ledger, hebrew, french, macula_extra=()):
                 original[key] = node.get("pos")
                 native_verses.add(int(m.group(2)))
         require(native_verses == set(range(nf, nl + 1)), "Incomplete native segment")
-    require(covered == set(range(first, last + 1)), "Target segment inventory mismatch")
+    require(covered | target_only == set(range(first, last + 1)), "Target segment inventory mismatch")
     require(bool(original), "No source words")
     prose = reading_text(french, book, chapter, first, last)
     digest = hashlib.sha256("\n".join(prose.values()).encode()).hexdigest()
@@ -95,6 +105,7 @@ def validate(ledger, hebrew, french, macula_extra=()):
         require(len(f) == len({tuple(x) for x in f}), "Duplicate French positions")
         for v, ordinal, start, end in f:
             key = (v, ordinal)
+            require(v not in target_only, "Relation overlaps target-only verse")
             require(tokens.get(key) == (start, end), f"Invalid French offset: {key}")
             f_reverse[key].add(i)
         for key in h:
@@ -131,7 +142,11 @@ def validate(ledger, hebrew, french, macula_extra=()):
             key = (v, ordinal)
             require(tokens.get(key) == (start, end), f"Invalid addition offset: {key}")
             require(key not in added and key not in f_reverse, f"Overlapping addition: {key}")
+            if v in target_only:
+                require(entry["note"] == declared[str(v)], "Target-only addition evidence mismatch")
             added.add(key)
+    require({k for k in tokens if k[0] in target_only} <= added,
+            "Incomplete target-only addition coverage")
     require(set(f_reverse) | added == set(tokens), "Incomplete French coverage")
     for kind in ("translation", "contextual"):
         rows = [r for r in ledger["relations"] if r["kind"] == kind]

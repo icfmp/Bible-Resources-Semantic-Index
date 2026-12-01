@@ -128,7 +128,12 @@ def corpus(chapters, native_chapters):
     return french, native, pins
 
 
-def route_inventory(french, native, routes, identity_default):
+def route_inventory(french, native, routes, identity_default, target_only=None):
+    if target_only is None:
+        target_only = {}
+    require(isinstance(target_only, dict), "Invalid target-only declarations")
+    require(all(isinstance(k, str) and isinstance(v, str) and v.strip()
+                for k, v in target_only.items()), "Missing target-only evidence")
     require(set(routes) <= set(native), "Unknown native route")
     targets = {}
     for ref in native:
@@ -140,8 +145,12 @@ def route_inventory(french, native, routes, identity_default):
                 f"Cross-book route not supported: {ref}")
         targets[ref] = target
     expected = {f"{s}.{v}" for s, verses in french.items() for v in verses}
-    require(set(targets.values()) == expected,
+    routed = set(targets.values())
+    require(not routed.intersection(target_only), "Target-only verse overlaps native route")
+    require(routed | set(target_only) == expected,
             "Target verse inventory not fully covered; explicit source-gap handling required")
+    require({split_ref(t)[0] for t in routed} == set(french),
+            "A wholly target-only chapter requires a separate source-anchor contract")
     return targets
 
 
@@ -150,11 +159,16 @@ def make_plan(chapters, routing):
     require(native_chapters and len(native_chapters) == len(set(native_chapters)),
             "Empty or duplicate native chapter scope")
     french, native, pins = corpus(chapters, native_chapters)
+    target_only = routing.get("target_only", {})
+    require(isinstance(target_only, dict), "Invalid target-only declarations")
     targets = route_inventory(french, native, routing.get("routes", {}),
-                              routing.get("identity_default") is True)
-    return {"schema_version": SCHEMA, "language": "hebrew", "chapters": chapters,
+                              routing.get("identity_default") is True, target_only)
+    plan = {"schema_version": SCHEMA, "language": "hebrew", "chapters": chapters,
             "native_chapters": native_chapters, "source_pins": pins,
             "targets": targets, "status": "prepared_not_aligned"}
+    if target_only:
+        plan["target_only"] = target_only
+    return plan
 
 
 def load_plan(path):
@@ -166,7 +180,9 @@ def load_plan(path):
             "Duplicate plan scopes")
     french, native, pins = corpus(plan["chapters"], plan["native_chapters"])
     require(pins == plan["source_pins"], "Pinned projection or manifest changed")
-    targets = route_inventory(french, native, plan["targets"], False)
+    target_only = plan.get("target_only", {})
+    require(isinstance(target_only, dict), "Invalid target-only declarations")
+    targets = route_inventory(french, native, plan["targets"], False, target_only)
     return plan, french, native, targets
 
 
@@ -368,6 +384,12 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets):
         words = {w[0]: w[4] for ref in refs for w in native[ref]}
         all_f = {tuple(t) for ts in french[scope].values() for t, _ in ts}
         relations, omissions, additions = [], [], []
+        target_only = {str(v): note for ref, note in plan.get("target_only", {}).items()
+                       for ts, v in [split_ref(ref)] if ts == scope}
+        for v, note in target_only.items():
+            positions = [list(t) for t, _ in french[scope][int(v)]]
+            if positions:
+                additions.append({"french": positions, "reason": "added_in_target", "note": note})
         for ref in refs:
             if ref in effective:
                 rr, oo, _ = decode(ref, effective[ref], french, native, targets)
@@ -384,6 +406,7 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets):
                 reverse_h[h].add(i)
             for f in map(tuple, rel["french"]):
                 require(f in all_f, f"Unknown French offset: {f}")
+                require(str(f[0]) not in target_only, "Relation overlaps target-only verse")
                 reverse_f[f].add(i)
         omitted = {h for o in omissions for h in o["hebrew"]}
         require(not omitted.intersection(reverse_h), "Omission overlaps a relation")
@@ -451,6 +474,8 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets):
                   "relation_kinds": {"translation": "translation correspondence, not a certified dictionary sense",
                                      "contextual": "grammatical/discourse attachment only"},
                   "statistics": stats, "relations": relations}
+        if target_only:
+            ledger["target_only_verses"] = target_only
         if omissions:
             ledger["omissions"] = omissions
         if additions:
@@ -563,6 +588,13 @@ def main():
         index = bank_index(args.bank)
         print("# plan=" + digest(plan) + " draft=" + digest(draft) +
               (" bank_blob=" + blob(args.bank) if args.bank else ""))
+        # Declarations are explicit editorial decisions pinned in the plan.
+        # Display them in both passes; they are not synthetic native rows.
+        selected = set(expand_scopes(args.scopes)) if args.scopes else set(plan["chapters"])
+        for ref, note in plan.get("target_only", {}).items():
+            scope, verse = split_ref(ref)
+            if scope in selected:
+                print(f"{ref} TARGET-ONLY: {french[scope][verse].text} | {note}")
         for ref in select_refs(native, args.scopes):
             if args.cmd == "prepare" and ref in draft["rows"]:
                 continue
