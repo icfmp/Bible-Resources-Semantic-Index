@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "8799faa79c7a4e4d48087659c0631f009fe95070",
+  "draft_blobs": [
+    "3821f482a9bd7194e14e64d30c648eb452628af2"
+  ],
+  "reviewed": [
+    "Ps.87.1",
+    "Ps.87.2",
+    "Ps.87.3",
+    "Ps.87.4",
+    "Ps.87.5",
+    "Ps.87.6",
+    "Ps.87.7"
+  ],
+  "corrections": {
+    "Ps.87.4": {
+      "map": "1:2;1~1;2:3;3:4;4:5;5:6;6:10;6~7-8;7:9;8:11;9:13,15;9~12,14;11:16;12:17;13:18;14:19,22;15:24;15~23;16:20;16~21",
+      "omissions": [
+        {
+          "ordinals": "10",
+          "note": "Conjunction before Tyre implicit."
+        }
+      ],
+      "additions": [],
+      "note": "Rahab interpreted as Egypt; there is expanded to explicit Zion, not a Hebrew place name in this occurrence."
+    },
+    "Ps.87.7": {
+      "map": "1:1;2:4;2~2-3;3:5;4:8;4~6-7;5:10;6:12;7:11;8:14;9:15;8~13",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "9",
+          "note": "French supplies speech verb to introduce the declaration."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 7,
+      "hebrew_units": 75,
+      "french_units": 105,
+      "lexical": 44,
+      "translated": 44,
+      "relations": 93,
+      "explicit_omissions": 1,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 2,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

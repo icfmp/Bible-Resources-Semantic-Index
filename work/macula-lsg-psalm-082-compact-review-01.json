@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "8799faa79c7a4e4d48087659c0631f009fe95070",
+  "draft_blobs": [
+    "a7c38a2050d9ff6fb1e9e1221d6277c954f30983"
+  ],
+  "reviewed": [
+    "Ps.82.1",
+    "Ps.82.2",
+    "Ps.82.3",
+    "Ps.82.4",
+    "Ps.82.5",
+    "Ps.82.6",
+    "Ps.82.7",
+    "Ps.82.8"
+  ],
+  "corrections": {
+    "Ps.82.6": {
+      "map": "1:1;2:2;3:6;3~5;4:3;4~4;6:11;6~10;7:13;7~12;8:9;9:7;9~8",
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Conjunction before the second clause implicit."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.82.7": {
+      "map": "1:1;2:4;3:6;3~5;4:3;4~2;5~3;7:9;8:10,12;9~11;10:11;11:8;11~7",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Conjunction between parallel clauses implicit."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.82.8": {
+      "map": "1:1;2~1;3:3;3~2;4:4;5~4;6~5;7:6;8:7;9~11;10:11;11~11;12:8;13~9;14:10",
+      "omissions": [],
+      "additions": [],
+      "note": "The French possessive construction reverses subject and object; the explicit you is contextual in t’appartiennent."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 8,
+      "hebrew_units": 83,
+      "french_units": 110,
+      "lexical": 52,
+      "translated": 52,
+      "relations": 111,
+      "explicit_omissions": 2,
+      "explicit_additions": 0,
+      "revised_or_annotated_rows": 3,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
