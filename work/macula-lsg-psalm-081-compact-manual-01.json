@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "status": "manual_first_pass_pending_audit",
+  "routing": "Verse inventory and full verse pairs checked; local reference identity.",
+  "chapters": [
+    {
+      "scope": "Ps.81",
+      "source_lsg_sha256": "041b4a2cf332a357c954064d82b3a38fd60fee0a7f068f446819b7b45b102af6",
+      "source_lsg_projection_blob": "ea4a8983cc116a9515479f9bf2a8a709435e96f6",
+      "source_macula_blob": "586ee60ee06f13e8df417222cfe16ca5fb48e0a0",
+      "source_macula_projection_blob": "9f0b172e57fddf20f28aa39001e883fc2a2a2ee1",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 201,
+        "french_units": 255,
+        "manual_relations": 242,
+        "uncovered_hebrew_ordinals": 5,
+        "uncovered_french_ordinals": 3,
+        "lexical": 103,
+        "translated": 103,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Ps.81.1",
+          "manual_map": "1:1;2~1;3:2,4;3~3;4:5;5~6;6:7;7~8;8:8",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Ps.81.2",
+          "manual_map": "1:1-3;2:4;3:5;4:7;5:6;6:8-12;7:13;8:15;8~14;9:17;9~16",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "3": {
+          "french_target": "Ps.81.3",
+          "manual_map": "1:1;2:3;2~2;4:4-5;5:7;5~6;6:9;6~8;7:10;8:11;9:13;9~12",
+          "unresolved_hebrew": [
+            3
+          ],
+          "unresolved_french": [],
+          "note": "First conjunction implicit."
+        },
+        "4": {
+          "french_target": "Ps.81.4",
+          "manual_map": "1:1;2:5;3~6;4:7-8;5:4;5~2-3;6:9;7~10;8:11-12;9:13;10:14;11:17;11~15;12:16",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "5": {
+          "french_target": "Ps.81.5",
+          "manual_map": "1:1;2:4;2~3;3:5;4:6;5:2;6:8;6~7;7:9;8:10;9:12;9~11",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "6": {
+          "french_target": "Ps.81.6",
+          "manual_map": "1:5;1~4;2:6;3:7;4:3;4~1;5:2;6:8;7:10;8:9;9:11;10:13;10~12;11:14;12:17;12~16;13:20;14:20;14~18-19;15:15",
+          "unresolved_hebrew": [],
+          "unresolved_french": [],
+          "note": "Negative knowledge expressed by 'inconnue'; verify compound semantic relation."
+        },
+        "7": {
+          "french_target": "Ps.81.7",
+          "manual_map": "1:2;1~1;2:5;3:6;4:4;5:3;6:9;7:8;8~12;9:13;9~12;10:11;10~10",
+          "unresolved_hebrew": [],
+          "unresolved_french": [
+            7
+          ],
+          "note": "Initial conjunction in French is a discourse transition without native conjunction."
+        },
+        "8": {
+          "french_target": "Ps.81.8",
+          "manual_map": "1:4;2~5;3:6;4:3;4~1-2;5:7;6:10;6~8;7:9;8:13;8~11;9:12;10:14;11:16;11~15;12:18;12~17;13:21;13~19;14:20;15:22;16:24;16~23;17:26;17~25;18:27",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "9": {
+          "french_target": "Ps.81.9",
+          "manual_map": "1:1;2:3;3:2;4:4;5:6;5~5;6~6;7:6;8:7;9:8;10:9;11~9;12:9",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "10": {
+          "french_target": "Ps.81.10",
+          "manual_map": "1:2,8;1~9;2:3;2~1;3:4-6;4:7;5:10;6:11;8:12,15;9:14;9~13;10:16;11:18;11~17;12:19",
+          "unresolved_hebrew": [
+            7
+          ],
+          "unresolved_french": [],
+          "note": "Conjunction before second prohibition implicit."
+        },
+        "11": {
+          "french_target": "Ps.81.11",
+          "manual_map": "1:1;1~2;2:3;3:5;4:4;5~6;6:8-9;7:7;8:10;9:11;10:12;11:13;12:15;13:14;14:16;15:19;15~17;16:18",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "12": {
+          "french_target": "Ps.81.12",
+          "manual_map": "1:1;2:4-5;3:6;4:3;5:2;6~8;7:8;8:7;10:9;11:10,12;12:13;13~11;14:11",
+          "unresolved_hebrew": [
+            9
+          ],
+          "unresolved_french": [],
+          "note": "Conjunction before Israel implicit; 'obéi' contextual rendering of willingness."
+        },
+        "13": {
+          "french_target": "Ps.81.13",
+          "manual_map": "1:1;2:5;2~2,4;3:3;4:6;5:7;6:10;6~8;7:9;8:14;8~12-13;9~14;10:17;11:15",
+          "unresolved_hebrew": [],
+          "unresolved_french": [
+            11,
+            16
+          ],
+          "note": "French 'propres' emphasizes possessive; review."
+        },
+        "14": {
+          "french_target": "Ps.81.14",
+          "manual_map": "1:2,6;1~1;2:4;3:3;4:5;5~5;6:5;7:7;8:9;9:11;10:10;11:8",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "15": {
+          "french_target": "Ps.81.15",
+          "manual_map": "1:1;2:3;2~2;3:7;4:6;5:5;5~4;7:12;8:14;9:13;10:9;10~8;11:11;12:10",
+          "unresolved_hebrew": [
+            6
+          ],
+          "unresolved_french": [],
+          "note": "Conjunction before second clause implicit."
+        },
+        "16": {
+          "french_target": "Ps.81.16",
+          "manual_map": "1:3;1~1-2;2:4;3:6;4~5;5:5;6:7;7:11;8:9;8~8;9:10;10-11:12",
+          "unresolved_hebrew": [],
+          "unresolved_french": [],
+          "note": "Hebrew 'their time' rendered interpretively 'le bonheur d’Israël'; review."
+        },
+        "17": {
+          "french_target": "Ps.81.17",
+          "manual_map": "2:3;2~1;3:2;4:4;5:5;6:6;7:7;8:13;9:14;10:12;10~11;11:10;11~8;12:9",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": [],
+          "note": "Initial conjunction implicit; first-person shift in French and final second-person suffix rendered third-person."
+        }
+      }
+    }
+  ]
+}
