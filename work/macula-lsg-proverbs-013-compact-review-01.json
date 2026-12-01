@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "cf6b52f10da3f7bce9589a85a690624ddd84294f",
+  "draft_blobs": [
+    "ce58d86c95b3550bdb526ba73d51b427b00e08fb"
+  ],
+  "reviewed": [
+    "Prov.13.1",
+    "Prov.13.2",
+    "Prov.13.3",
+    "Prov.13.4",
+    "Prov.13.5",
+    "Prov.13.6",
+    "Prov.13.7",
+    "Prov.13.8",
+    "Prov.13.9",
+    "Prov.13.10",
+    "Prov.13.11",
+    "Prov.13.12",
+    "Prov.13.13",
+    "Prov.13.14",
+    "Prov.13.15",
+    "Prov.13.16",
+    "Prov.13.17",
+    "Prov.13.18",
+    "Prov.13.19",
+    "Prov.13.20",
+    "Prov.13.21",
+    "Prov.13.22",
+    "Prov.13.23",
+    "Prov.13.24",
+    "Prov.13.25"
+  ],
+  "corrections": {
+    "Prov.13.1": {
+      "map": "1:2;1~1;2:3;3:5;4:8;4~6-7;5:9;6:11;6~10;7:13;7~12;8:12;9:15;9~14;8~4",
+      "omissions": [],
+      "additions": [],
+      "note": "First clause has no explicit verb; French supplies the positive counterpart of the second clause."
+    },
+    "Prov.13.5": {
+      "map": "1:5;1~4;2:6;3:3;4:2;4~1;6:8;6~7;7:9-11;8:12;9:13-16",
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Conjunction implicit between parallel sentences."
+        }
+      ],
+      "additions": []
+    },
+    "Prov.13.23": {
+      "map": "1:10;2:9;2~8;3:2-4;3~1;4:6;4~5;5:11;6:12;7:13;8:14;9:15;10:17;10~16",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "7",
+          "note": "French supplies a predicate for the nominal clause."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 25,
+      "hebrew_units": 236,
+      "french_units": 406,
+      "lexical": 168,
+      "translated": 167,
+      "relations": 338,
+      "explicit_omissions": 1,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 3,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
