@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "759eee8e3433669ec7a61d80f0f0ebca1b734a0b",
+  "draft_blobs": [
+    "d2c8af54630ef6acdbc6fa36a1af2a2ee6eeb2b7"
+  ],
+  "reviewed": [
+    "Job.23.1",
+    "Job.23.2",
+    "Job.23.3",
+    "Job.23.4",
+    "Job.23.5",
+    "Job.23.6",
+    "Job.23.7",
+    "Job.23.8",
+    "Job.23.9",
+    "Job.23.10",
+    "Job.23.11",
+    "Job.23.12",
+    "Job.23.13",
+    "Job.23.14",
+    "Job.23.15",
+    "Job.23.16",
+    "Job.23.17"
+  ],
+  "corrections": {
+    "Job.23.2": {
+      "map": "1:2;2~1;3:1;4:7;4~5-6;5:4;6:3;7,8:10;9:11;10~8;11:13;12:12;7,8~9",
+      "omissions": [],
+      "note": "The native hand metaphor is rendered as suffering; keep the two native units grouped."
+    },
+    "Job.23.4": {
+      "map": "1:2;5:4;1~1;5~3;2,3:5;4:6;6~7;7:10;8:9;9:8;9~7;10:11",
+      "omissions": []
+    },
+    "Job.23.10": {
+      "map": "1:3;2:2;2~1;3:5;3~4;4,5:6-7;6:10;6~9;7:10;8:14;9~15;10:15;11:12;11~11",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "8",
+          "note": "French supplies a coordinating conjunction before the hypothetical trial."
+        },
+        {
+          "ordinals": "13",
+          "note": "Pur makes explicit the result implied by the comparison with gold."
+        }
+      ]
+    },
+    "Job.23.12": {
+      "map": "1:6;1~5,7;2:9;3:8;4~1;5:2-3;6:4;6~1;7~15;8:14;9:13;10:11-12;10~10;11:16;12:19;12~17;13:18",
+      "omissions": [],
+      "note": "French reverses the construction of treasuring the words above one's own prescribed portion; do not identify the preposition with a literal à."
+    }
+  },
+  "notes": [
+    "Same-editor comparison of native text, LSG and first-pass map; explicit omissions/additions require disjoint ordinal evidence. Not an independent audit."
+  ],
+  "reports": [
+    {
+      "native_verses": 17,
+      "hebrew_units": 189,
+      "french_units": 251,
+      "lexical": 86,
+      "translated": 83,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0,
+      "relations": 229,
+      "explicit_additions": 2,
+      "explicit_omissions": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "759eee8e3433669ec7a61d80f0f0ebca1b734a0b",
+  "draft_blobs": [
+    "7001bfee31815d9980827412628e3ed3a385774f"
+  ],
+  "reviewed": [
+    "Job.25.1",
+    "Job.25.2",
+    "Job.25.3",
+    "Job.25.4",
+    "Job.25.5",
+    "Job.25.6"
+  ],
+  "corrections": {
+    "Job.25.3": {
+      "map": "1~4;2,3:3-6;4~6;5:2;6:1;7~7;8:7;9:8;10:11,14;11:12-13;12:10;13:9",
+      "omissions": [],
+      "note": "The second question begins with a conjunction that is implicit in French."
+    }
+  },
+  "notes": [
+    "Same-editor comparison of native text, LSG and first-pass map; explicit omissions/additions require disjoint ordinal evidence. Not an independent audit."
+  ],
+  "reports": [
+    {
+      "native_verses": 6,
+      "hebrew_units": 62,
+      "french_units": 87,
+      "lexical": 29,
+      "translated": 29,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0,
+      "relations": 72,
+      "explicit_additions": 0,
+      "explicit_omissions": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
