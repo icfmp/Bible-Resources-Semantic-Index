@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "second_pass_complete_blocked_threshold",
+  "status": "both_passes_complete_integrated_on_working_branch",
   "first_pass_commit": "834199a66eeea9b882cc2f2886ec9b823def2a36",
   "cohort": {
     "first": "Ps.100",
@@ -9,8 +9,8 @@
   },
   "first_pass_chapters": 40,
   "second_pass_chapters": 40,
-  "integrated_chapters": 0,
-  "next_scope": "Ps.117 threshold resolution (editorial decision), then cohort reconstruction",
+  "integrated_chapters": 40,
+  "next_scope": "Ps.140 (next cohort)",
   "reviews": [
     {
       "scope": "Ps.100",
@@ -786,14 +786,20 @@
     "uncovered_hebrew": 0,
     "uncovered_french": 0
   },
-  "threshold_blockers": [
-    {
-      "scope": "Ps.117",
-      "coverage": 0.9285714285714286,
+  "threshold_blockers": [],
+  "verification": "Same-editor reread against pinned projections; no independent review, final integration or Python CLI execution.",
+  "approved_threshold_exceptions": {
+    "Ps.117": {
+      "approval": "Owner explicitly approved the documented Psalm 117 exception in the project conversation.",
       "translated": 13,
       "lexical": 14,
-      "reason": "The Hebrew divine name in verse 2 is represented by the French possessive sa, a contextual link rather than a distinct lexical translation."
+      "occurrences": [
+        {
+          "hebrew_id": "o191170020061",
+          "reason": "contextual",
+          "note": "Ps.117.2: YHWH in the construct 'faithfulness of YHWH' is represented by the possessive sa in the LSG; it remains a contextual relation, not a lexical translation."
+        }
+      ]
     }
-  ],
-  "verification": "Same-editor reread against pinned projections; no independent review, final integration or Python CLI execution."
+  }
 }

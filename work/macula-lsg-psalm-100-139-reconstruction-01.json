@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "eligible_candidates_staged_cohort_integration_blocked",
+  "status": "all_40_integrated_on_working_branch_projection_checks_only",
   "cohort": {
     "first": "Ps.100",
     "last": "Ps.139",
@@ -8,17 +8,9 @@
   },
   "first_pass_commit": "834199a66eeea9b882cc2f2886ec9b823def2a36",
   "second_pass_commit": "46c629a0a2b2a8f2767a780b41c559c979ae4368",
-  "reconstructed_chapters": 39,
-  "integrated_chapters": 0,
-  "threshold_blockers": [
-    {
-      "scope": "Ps.117",
-      "coverage": 0.9285714285714286,
-      "translated": 13,
-      "lexical": 14,
-      "reason": "The Hebrew divine name in verse 2 is represented by the French possessive sa, a contextual link rather than a distinct lexical translation."
-    }
-  ],
+  "reconstructed_chapters": 40,
+  "integrated_chapters": 40,
+  "threshold_blockers": [],
   "candidates": [
     {
       "scope": "Ps.100",
@@ -358,6 +350,37 @@
         "revised_or_annotated_rows": 4,
         "uncovered_hebrew": 0,
         "uncovered_french": 0
+      }
+    },
+    {
+      "scope": "Ps.117",
+      "blob": "418faebcaffacb145b478b4473cba4b8920b8edf",
+      "destination": "links/alignments/macula-lsg/psalms/117.json",
+      "review_blob": "ef2c2f4e78116ad4786ae5566748464b3bbc042b",
+      "totals": {
+        "native_verses": 2,
+        "hebrew_units": 23,
+        "french_units": 26,
+        "lexical": 14,
+        "translated": 13,
+        "relations": 28,
+        "explicit_omissions": 0,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 1,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "lexical_threshold_exception": {
+        "approval": "Owner explicitly approved the documented Psalm 117 exception in the project conversation.",
+        "translated": 13,
+        "lexical": 14,
+        "occurrences": [
+          {
+            "hebrew_id": "o191170020061",
+            "reason": "contextual",
+            "note": "Ps.117.2: YHWH in the construct 'faithfulness of YHWH' is represented by the possessive sa in the LSG; it remains a contextual relation, not a lexical translation."
+          }
+        ]
       }
     },
     {
@@ -802,15 +825,15 @@
     }
   ],
   "totals": {
-    "native_verses": 755,
-    "hebrew_units": 8361,
-    "french_units": 10928,
-    "lexical": 4435,
-    "translated": 4406,
-    "relations": 10319,
+    "native_verses": 757,
+    "hebrew_units": 8384,
+    "french_units": 10954,
+    "lexical": 4449,
+    "translated": 4419,
+    "relations": 10347,
     "explicit_omissions": 122,
     "explicit_additions": 32,
-    "revised_or_annotated_rows": 233,
+    "revised_or_annotated_rows": 234,
     "uncovered_hebrew": 0,
     "uncovered_french": 0
   },
@@ -825,6 +848,20 @@
   "limitations": [
     "Connector reconstruction only; maintained Python CLI and raw-source validator were not executed.",
     "Independent editorial certification and individual dictionary-sense verification pending.",
-    "No threshold policy change or exception accepted; Psalm 117 excluded from candidates."
-  ]
+    "Psalm 117 owner-approved exception retained at 13/14; no change to lexical maps or measured coverage."
+  ],
+  "approved_threshold_exceptions": {
+    "Ps.117": {
+      "approval": "Owner explicitly approved the documented Psalm 117 exception in the project conversation.",
+      "translated": 13,
+      "lexical": 14,
+      "occurrences": [
+        {
+          "hebrew_id": "o191170020061",
+          "reason": "contextual",
+          "note": "Ps.117.2: YHWH in the construct 'faithfulness of YHWH' is represented by the possessive sa in the LSG; it remains a contextual relation, not a lexical translation."
+        }
+      ]
+    }
+  }
 }

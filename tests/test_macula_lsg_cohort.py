@@ -143,6 +143,37 @@ class CohortTest(unittest.TestCase):
             cohort.decode("Gen.1.2", {"map": "1:1;2:2", "omissions": [
                 {"ordinals": "2", "note": "Overlaps"}]}, self.f, self.h, self.routes)
 
+    def test_owner_approved_lexical_exception(self):
+        rows = {**self.rows, "Gen.1.2": "1:1;2~2"}
+        exception = {"approval": "Synthetic owner approval", "translated": 2, "lexical": 3,
+                     "occurrences": [{"hebrew_id": "d", "reason": "contextual",
+                                      "note": "Synthetic contextual replacement"}]}
+        def report(exceptions, reviewed=None, effective=None):
+            return cohort.summary(self.plan, self.draft, rows if effective is None else effective,
+                                  set(rows) if reviewed is None else reviewed, set(),
+                                  self.f, self.h, self.routes, lexical_exceptions=exceptions)
+        result, ledgers = report({"Gen.1": exception})
+        self.assertEqual(result["eligible_chapters"], 1)
+        self.assertFalse(result["chapters"]["Gen.1"]["lexical_threshold_met"])
+        self.assertAlmostEqual(result["chapters"]["Gen.1"]["lexical_coverage"], 2 / 3)
+        self.assertEqual(ledgers["Gen.1"]["lexical_threshold_exception"], exception)
+        self.assertFalse(report({})[1])
+        for bad in ({**exception, "approval": ""}, {**exception, "translated": 1},
+                    {**exception, "occurrences": []},
+                    {**exception, "occurrences": [{**exception["occurrences"][0], "hebrew_id": "c"}]},
+                    {**exception, "occurrences": [{**exception["occurrences"][0], "reason": "omitted_in_target"}]},
+                    {**exception, "occurrences": exception["occurrences"] * 2}):
+            with self.assertRaises(ValueError):
+                report({"Gen.1": bad})
+        with self.assertRaises(ValueError):
+            report({"Gen.1": exception}, reviewed={"Gen.1.1"})
+        with self.assertRaises(ValueError):
+            report({"Gen.1": exception}, effective={**rows, "Gen.1.2": "1:1"})
+        with self.assertRaises(ValueError):
+            report({"Gen.1": exception}, effective=self.rows)
+        with self.assertRaises(ValueError):
+            report({"Gen.2": exception})
+
     def test_explicit_target_addition(self):
         rows = {**self.rows, "Gen.1.1": {"map": "1:2;2~2", "additions": [
             {"ordinals": "1", "note": "Synthetic target addition"}]}}

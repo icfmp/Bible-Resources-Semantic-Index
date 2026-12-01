@@ -373,7 +373,43 @@ def review_overlay(plan, draft, paths, french, native, targets):
     return effective, reviewed, changed, notes
 
 
-def summary(plan, draft, effective, reviewed, changed, french, native, targets):
+def validate_lexical_exception(scope, exception, lexical, translated, contextual, omitted):
+    """Validate an explicit owner-approved exception without changing coverage."""
+    require(isinstance(exception, dict) and set(exception) ==
+            {"approval", "translated", "lexical", "occurrences"},
+            f"{scope}: invalid lexical threshold exception")
+    require(isinstance(exception["approval"], str) and exception["approval"].strip(),
+            f"{scope}: missing owner approval")
+    require(type(exception["translated"]) is int and type(exception["lexical"]) is int
+            and exception["translated"] == len(lexical & translated)
+            and exception["lexical"] == len(lexical),
+            f"{scope}: stale lexical exception counts")
+    require(bool(lexical) and 100 * len(lexical & translated) < 95 * len(lexical),
+            f"{scope}: exception is unnecessary")
+    entries = exception["occurrences"]
+    require(isinstance(entries, list) and bool(entries), f"{scope}: missing exception evidence")
+    covered = set()
+    for entry in entries:
+        require(isinstance(entry, dict) and set(entry) == {"hebrew_id", "reason", "note"},
+                f"{scope}: invalid exception occurrence")
+        h = entry["hebrew_id"]
+        require(isinstance(h, str) and h not in covered and h in lexical - translated,
+                f"{scope}: invalid or duplicate exception ID")
+        require(isinstance(entry["note"], str) and entry["note"].strip(),
+                f"{scope}: missing linguistic evidence")
+        require((entry["reason"] == "contextual" and h in contextual)
+                or (entry["reason"] == "omitted_in_target" and h in omitted),
+                f"{scope}: exception evidence does not match the recorded decision")
+        covered.add(h)
+    require(covered == lexical - translated, f"{scope}: incomplete exception evidence")
+    return exception
+
+
+def summary(plan, draft, effective, reviewed, changed, french, native, targets,
+            lexical_exceptions=None):
+    lexical_exceptions = {} if lexical_exceptions is None else lexical_exceptions
+    require(isinstance(lexical_exceptions, dict) and set(lexical_exceptions) <= set(plan["chapters"]),
+            "Unknown or invalid lexical exception scope")
     reports, ledgers = {}, {}
     lm, hm = read(SOURCES / "lsg" / "manifest.json"), read(SOURCES / "macula-hebrew" / "manifest.json")
     by_target = defaultdict(list)
@@ -435,13 +471,23 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets):
                            "single_original_relations": sum(len(r["hebrew"]) == 1 for r in rr)}
         coverage = len(lexical & translated) / len(lexical) if lexical else None
         complete = set(refs) <= reviewed and not missing_h and not missing_f
-        eligible = complete and coverage is not None and 100 * len(lexical & translated) >= 95 * len(lexical)
+        threshold_met = coverage is not None and 100 * len(lexical & translated) >= 95 * len(lexical)
+        exception = None
+        if scope in lexical_exceptions:
+            require(complete, f"{scope}: exception cannot waive incomplete review or inventories")
+            contextual = {h for r in relations if r["kind"] == "contextual" for h in r["hebrew"]}
+            exception = validate_lexical_exception(scope, lexical_exceptions[scope],
+                                                   lexical, translated, contextual, omitted)
+        eligible = complete and (threshold_met or exception is not None)
         reports[scope] = {"native_verses": len(refs), "drafted": sum(r in effective for r in refs),
                           "reviewed": sum(r in reviewed for r in refs), "changed": sum(r in changed for r in refs),
                           "statistics": stats, "lexical_coverage": coverage,
                           "unaccounted_hebrew": missing_h, "unaccounted_french": missing_f,
                           "explicit_omissions": len(omitted), "explicit_additions": len(added),
                           "eligible_for_editorial_acceptance": eligible}
+        reports[scope]["lexical_threshold_met"] = threshold_met
+        if exception is not None:
+            reports[scope]["lexical_threshold_exception"] = exception
         if not eligible:
             continue
         segments = []
@@ -474,6 +520,8 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets):
                   "relation_kinds": {"translation": "translation correspondence, not a certified dictionary sense",
                                      "contextual": "grammatical/discourse attachment only"},
                   "statistics": stats, "relations": relations}
+        if exception is not None:
+            ledger["lexical_threshold_exception"] = exception
         if target_only:
             ledger["target_only_verses"] = target_only
         if omissions:
@@ -553,6 +601,8 @@ def main():
                 p.add_argument("--out", required=True)
             else:
                 p.add_argument("--review", action="append", default=[])
+                p.add_argument("--lexical-exceptions",
+                               help="Owner-approved exceptions bound to the exact plan and effective maps")
                 if cmd == "finalize":
                     p.add_argument("--out", required=True)
     args = parser.parse_args()
@@ -603,7 +653,22 @@ def main():
             print(packet(ref, french, native, targets,
                          effective.get(ref) if args.cmd == "audit" else None, index, args.pairs))
         return
-    report, ledgers = summary(plan, draft, effective, reviewed, changed, french, native, targets)
+    exceptions = {}
+    if args.lexical_exceptions:
+        approval = read(args.lexical_exceptions)
+        require(isinstance(approval, dict) and set(approval) ==
+                {"schema_version", "plan_sha256", "effective_sha256", "exceptions"}
+                and approval["schema_version"] == SCHEMA
+                and approval["plan_sha256"] == digest(plan)
+                and approval["effective_sha256"] == digest(effective),
+                "Stale or invalid lexical exception approval envelope")
+        exceptions = approval["exceptions"]
+        require(isinstance(exceptions, dict) and bool(exceptions),
+                "Empty or invalid lexical exception approval")
+    report, ledgers = summary(plan, draft, effective, reviewed, changed, french, native, targets,
+                              lexical_exceptions=exceptions)
+    if args.lexical_exceptions:
+        report["lexical_exception_approval_sha256"] = digest(approval)
     report["review_sha256"] = [digest(read(p)) for p in args.review]
     report["effective_sha256"] = digest(effective)
     if args.cmd == "report":

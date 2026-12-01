@@ -33,8 +33,15 @@ and experiments in the issue and versioned decision ledgers, not here.
 - Effective lexical coverage is translated distinct nouns, verbs,
   adjectives and adverbs / all distinct original occurrences of those
   categories, including omissions in the denominator. The 95% threshold
-  applies to each chapter. Both inventories must be accounted for. The
-  tool must report an unmet threshold, not hide or force it.
+  applies to each chapter by default. Both inventories must be accounted for.
+  An unmet threshold is reported, never hidden or forced. A narrowly scoped,
+  explicit owner-approved linguistic exception may waive only the threshold
+  for a fully reviewed chapter whose entire source and target inventories
+  are accounted for. Record every nontranslated lexical ID with its existing
+  contextual relation or documented omission, individual evidence, approval
+  and exact numerator/denominator. No change to source text, map semantics
+  or measured coverage is permitted. No automatic exception, blanket
+  relaxation, or waiver of any other gate.
 
 ## Maintained tools and contracts
 
@@ -212,7 +219,24 @@ It is an integrity report, not a substitute for reading the sources.
       --out /tmp/brsi-cohort/rebuilt
 
 Finalize refuses an incomplete first/second pass or any chapter with
-unaccounted occurrences or below 95% lexical coverage. It reconstructs
+unaccounted occurrences or below 95% lexical coverage without a valid explicit
+owner-approved exception. Both report and finalize accept an optional
+`--lexical-exceptions /path/to/approval.json`. The JSON envelope has
+`schema_version`, `plan_sha256`, `effective_sha256`, and `exceptions`
+(a mapping of canonical chapter scopes to approval records). Obtain both
+digests from the report of the exact reviewed maps. Each record contains
+`approval` (nonempty owner authorization reference), integer `translated`
+and `lexical` counts, and `occurrences` (one entry per nontranslated lexical
+ID, with `hebrew_id`, `reason` equal to `contextual` or
+`omitted_in_target`, and nonempty `note`). Reject stale digests or counts,
+unknown scopes, duplicate or incomplete evidence, unnecessary exceptions,
+and any incomplete review or inventory. Reports and ledgers retain the
+exception record separately from the unchanged statistics. The CLI validates
+the supplied record, not the authenticity of the owner's authorization;
+retain the actual approval in the project history. Connector-only
+reconstruction binds the same evidence to immutable source/review blobs
+and a versioned receipt. This extension and regression coverage are authored,
+not Python-execution-validated. Finalize reconstructs
 identifier-only chapter ledgers, target offsets, native segments, coverage
 and reverse-lookup consistency; it retains effective maps and report.
 Outputs are staged candidates for editorial acceptance, not publication.
