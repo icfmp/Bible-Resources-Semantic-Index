@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "second_pass_partial_cohort",
+  "status": "second_pass_complete_blocked_threshold",
   "first_pass_commit": "834199a66eeea9b882cc2f2886ec9b823def2a36",
   "cohort": {
     "first": "Ps.100",
@@ -8,9 +8,9 @@
     "chapters": 40
   },
   "first_pass_chapters": 40,
-  "second_pass_chapters": 33,
+  "second_pass_chapters": 40,
   "integrated_chapters": 0,
-  "next_scope": "Ps.133 (second pass)",
+  "next_scope": "Ps.117 threshold resolution (editorial decision), then cohort reconstruction",
   "reviews": [
     {
       "scope": "Ps.100",
@@ -638,18 +638,151 @@
         "uncovered_french": 0
       },
       "coverage": 0.9906542056074766
+    },
+    {
+      "scope": "Ps.133",
+      "path": "work/macula-lsg-psalm-133-compact-review-01.json",
+      "blob": "6fc05fb4f81b029a5be7e92cb36db3f7f103205b",
+      "totals": {
+        "native_verses": 3,
+        "hebrew_units": 54,
+        "french_units": 69,
+        "lexical": 29,
+        "translated": 29,
+        "relations": 69,
+        "explicit_omissions": 1,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 2,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.134",
+      "path": "work/macula-lsg-psalm-134-compact-review-01.json",
+      "blob": "290d6b2a79414f505552782be8626593a8a701f3",
+      "totals": {
+        "native_verses": 3,
+        "hebrew_units": 35,
+        "french_units": 46,
+        "lexical": 22,
+        "translated": 22,
+        "relations": 45,
+        "explicit_omissions": 0,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 1,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.135",
+      "path": "work/macula-lsg-psalm-135-compact-review-01.json",
+      "blob": "04445befb93f0e6849a5e15da8d8005e07b2edff",
+      "totals": {
+        "native_verses": 21,
+        "hebrew_units": 238,
+        "french_units": 302,
+        "lexical": 139,
+        "translated": 138,
+        "relations": 296,
+        "explicit_omissions": 2,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 4,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9928057553956835
+    },
+    {
+      "scope": "Ps.136",
+      "path": "work/macula-lsg-psalm-136-compact-review-01.json",
+      "blob": "b790a5819b324e70bf4a6aa78a6d2b1233290bd1",
+      "totals": {
+        "native_verses": 26,
+        "hebrew_units": 287,
+        "french_units": 335,
+        "lexical": 135,
+        "translated": 135,
+        "relations": 333,
+        "explicit_omissions": 0,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 3,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.137",
+      "path": "work/macula-lsg-psalm-137-compact-review-01.json",
+      "blob": "92d59df4d8cad578b352ce09b706df4a4c7abe6c",
+      "totals": {
+        "native_verses": 9,
+        "hebrew_units": 116,
+        "french_units": 137,
+        "lexical": 60,
+        "translated": 58,
+        "relations": 139,
+        "explicit_omissions": 1,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 2,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9666666666666667
+    },
+    {
+      "scope": "Ps.138",
+      "path": "work/macula-lsg-psalm-138-compact-review-01.json",
+      "blob": "adb42272129c578222f7c759857109d9df4bb5a1",
+      "totals": {
+        "native_verses": 8,
+        "hebrew_units": 113,
+        "french_units": 155,
+        "lexical": 61,
+        "translated": 60,
+        "relations": 148,
+        "explicit_omissions": 2,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 3,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9836065573770492
+    },
+    {
+      "scope": "Ps.139",
+      "path": "work/macula-lsg-psalm-139-compact-review-01.json",
+      "blob": "86dc1a2926656ba619fd6d742c1cc357c0fa5711",
+      "totals": {
+        "native_verses": 24,
+        "hebrew_units": 285,
+        "french_units": 399,
+        "lexical": 138,
+        "translated": 138,
+        "relations": 363,
+        "explicit_omissions": 3,
+        "explicit_additions": 2,
+        "revised_or_annotated_rows": 6,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
     }
   ],
   "totals": {
-    "native_verses": 663,
-    "hebrew_units": 7256,
-    "french_units": 9511,
-    "lexical": 3865,
-    "translated": 3839,
-    "relations": 8954,
-    "explicit_omissions": 113,
-    "explicit_additions": 30,
-    "revised_or_annotated_rows": 213,
+    "native_verses": 757,
+    "hebrew_units": 8384,
+    "french_units": 10954,
+    "lexical": 4449,
+    "translated": 4419,
+    "relations": 10347,
+    "explicit_omissions": 122,
+    "explicit_additions": 32,
+    "revised_or_annotated_rows": 234,
     "uncovered_hebrew": 0,
     "uncovered_french": 0
   },
@@ -657,7 +790,9 @@
     {
       "scope": "Ps.117",
       "coverage": 0.9285714285714286,
-      "reason": "Divine name represented by possessive pronoun, not independent lexical translation."
+      "translated": 13,
+      "lexical": 14,
+      "reason": "The Hebrew divine name in verse 2 is represented by the French possessive sa, a contextual link rather than a distinct lexical translation."
     }
   ],
   "verification": "Same-editor reread against pinned projections; no independent review, final integration or Python CLI execution."
