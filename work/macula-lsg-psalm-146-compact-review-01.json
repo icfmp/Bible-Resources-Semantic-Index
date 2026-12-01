@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "cf6b52f10da3f7bce9589a85a690624ddd84294f",
+  "draft_blobs": [
+    "489e5892adb345ce4ad1b4e1a9e8931af2676ac1"
+  ],
+  "reviewed": [
+    "Ps.146.1",
+    "Ps.146.2",
+    "Ps.146.3",
+    "Ps.146.4",
+    "Ps.146.5",
+    "Ps.146.6",
+    "Ps.146.7",
+    "Ps.146.8",
+    "Ps.146.9",
+    "Ps.146.10"
+  ],
+  "corrections": {
+    "Ps.146.4": {
+      "map": "1:3-4;2:2;3:1;4:6;4~5;5:7;6:9;6~8;8~13;9~11;10:13;11:11;12:12;13:16;14:15;15:14",
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "The possessive suffix of their ground is not separately reproduced in la terre."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "10",
+          "note": "The conjunction Et explicitly connects the clauses in French."
+        }
+      ]
+    },
+    "Ps.146.10": {
+      "map": "1:2;2:1;3-4:3;5:7;5~6;6:5;7:4;8:9;9:9;10:10;11:11;12:12;13:13;1~8",
+      "omissions": [],
+      "additions": [],
+      "note": "Subsiste supplies the predicate of the elliptical parallel clause."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 10,
+      "hebrew_units": 124,
+      "french_units": 151,
+      "lexical": 74,
+      "translated": 74,
+      "relations": 148,
+      "explicit_omissions": 1,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 2,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
