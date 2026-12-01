@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "8799faa79c7a4e4d48087659c0631f009fe95070",
+  "draft_blobs": [
+    "e773da8cf98de59abe72847098b8b4dafd3331ab"
+  ],
+  "reviewed": [
+    "Ps.98.1",
+    "Ps.98.2",
+    "Ps.98.3",
+    "Ps.98.4",
+    "Ps.98.5",
+    "Ps.98.6",
+    "Ps.98.7",
+    "Ps.98.8",
+    "Ps.98.9"
+  ],
+  "corrections": {
+    "Ps.98.4": {
+      "map": "1:1,4-7;2:2;3:3;4:9;4~8;5~12;6:13;6~10-11;7:14-15;8~17;9:17;9~16;10:18;11:19",
+      "omissions": [],
+      "additions": [],
+      "note": "Earth is expanded as its inhabitants."
+    },
+    "Ps.98.5": {
+      "map": "1:1;2:2;3:3;4:4;5:6;5~5;6:7;7:9;7~8;8~10;9-10:10,12;10~11",
+      "omissions": [],
+      "additions": [],
+      "note": "The sound of song is rendered as singing songs."
+    },
+    "Ps.98.7": {
+      "map": "1:4;1~1;2~2;3:3;4:5;5:6,7,9;6:8;7:12;7~10-11;8:13;9:16;9~14-15;10~16;11:16",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "17",
+          "note": "French supplies the second predication éclatent, absent from the Hebrew nominal continuation."
+        },
+        {
+          "ordinals": "18",
+          "note": "French supplies the accompanying joy expression."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 9,
+      "hebrew_units": 112,
+      "french_units": 166,
+      "lexical": 70,
+      "translated": 70,
+      "relations": 144,
+      "explicit_omissions": 0,
+      "explicit_additions": 2,
+      "revised_or_annotated_rows": 3,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

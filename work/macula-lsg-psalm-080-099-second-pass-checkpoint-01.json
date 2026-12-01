@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "partial_second_pass_checkpoint",
+  "status": "second_pass_complete_pending_final_integration",
   "first_pass_commit": "8799faa79c7a4e4d48087659c0631f009fe95070",
   "cohort": {
     "first": "Ps.80",
@@ -8,9 +8,9 @@
     "chapters": 20
   },
   "first_pass_chapters": 20,
-  "second_pass_chapters": 10,
+  "second_pass_chapters": 20,
   "integrated_chapters": 0,
-  "next_scope": "Ps.90 (second pass)",
+  "next_scope": "Ps.80–99 (reconstruct and validate ledgers)",
   "reviews": [
     {
       "scope": "Ps.80",
@@ -201,18 +201,208 @@
         "uncovered_french": 0
       },
       "coverage": 0.9936708860759493
+    },
+    {
+      "scope": "Ps.90",
+      "path": "work/macula-lsg-psalm-090-compact-review-01.json",
+      "blob": "bf1af4d5c72f6e0b8ec1767c9cba97d74e2730c5",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 231,
+        "french_units": 295,
+        "lexical": 117,
+        "translated": 116,
+        "relations": 282,
+        "explicit_omissions": 8,
+        "explicit_additions": 1,
+        "revised_or_annotated_rows": 10,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9914529914529915
+    },
+    {
+      "scope": "Ps.91",
+      "path": "work/macula-lsg-psalm-091-compact-review-01.json",
+      "blob": "284f47f948a6f58f6e7b0368cd43940a92a8988d",
+      "totals": {
+        "native_verses": 16,
+        "hebrew_units": 182,
+        "french_units": 241,
+        "lexical": 88,
+        "translated": 88,
+        "relations": 231,
+        "explicit_omissions": 2,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 4,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.92",
+      "path": "work/macula-lsg-psalm-092-compact-review-01.json",
+      "blob": "48060bd4f289128f023f9383ba7bfa706f5f2660",
+      "totals": {
+        "native_verses": 16,
+        "hebrew_units": 174,
+        "french_units": 226,
+        "lexical": 93,
+        "translated": 92,
+        "relations": 215,
+        "explicit_omissions": 2,
+        "explicit_additions": 3,
+        "revised_or_annotated_rows": 4,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.989247311827957
+    },
+    {
+      "scope": "Ps.93",
+      "path": "work/macula-lsg-psalm-093-compact-review-01.json",
+      "blob": "542410177c625a1f1c9a0f2fdf4fb409b6d3b6f0",
+      "totals": {
+        "native_verses": 5,
+        "hebrew_units": 57,
+        "french_units": 94,
+        "lexical": 42,
+        "translated": 42,
+        "relations": 84,
+        "explicit_omissions": 0,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 1,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.94",
+      "path": "work/macula-lsg-psalm-094-compact-review-01.json",
+      "blob": "222316703d1ebdd78036ceb957223ad46fa1ea71",
+      "totals": {
+        "native_verses": 23,
+        "hebrew_units": 236,
+        "french_units": 312,
+        "lexical": 132,
+        "translated": 129,
+        "relations": 289,
+        "explicit_omissions": 8,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 11,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9772727272727273
+    },
+    {
+      "scope": "Ps.95",
+      "path": "work/macula-lsg-psalm-095-compact-review-01.json",
+      "blob": "ba866bfb871e1f77ef29b0fbc587aeb9f76ee62f",
+      "totals": {
+        "native_verses": 11,
+        "hebrew_units": 135,
+        "french_units": 183,
+        "lexical": 68,
+        "translated": 68,
+        "relations": 171,
+        "explicit_omissions": 2,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 4,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.96",
+      "path": "work/macula-lsg-psalm-096-compact-review-01.json",
+      "blob": "44a57ef5a0de96fb91cd46626bd47e44f83b3a2a",
+      "totals": {
+        "native_verses": 13,
+        "hebrew_units": 166,
+        "french_units": 218,
+        "lexical": 102,
+        "translated": 101,
+        "relations": 199,
+        "explicit_omissions": 1,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 4,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9901960784313726
+    },
+    {
+      "scope": "Ps.97",
+      "path": "work/macula-lsg-psalm-097-compact-review-01.json",
+      "blob": "35f004c76e28f45f19bf243a17e88bbba6dd7b1e",
+      "totals": {
+        "native_verses": 12,
+        "hebrew_units": 138,
+        "french_units": 190,
+        "lexical": 89,
+        "translated": 88,
+        "relations": 173,
+        "explicit_omissions": 1,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 2,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9887640449438202
+    },
+    {
+      "scope": "Ps.98",
+      "path": "work/macula-lsg-psalm-098-compact-review-01.json",
+      "blob": "643cf0e2ae36521a083d3b809d5010d93d81cf3a",
+      "totals": {
+        "native_verses": 9,
+        "hebrew_units": 112,
+        "french_units": 166,
+        "lexical": 70,
+        "translated": 70,
+        "relations": 144,
+        "explicit_omissions": 0,
+        "explicit_additions": 2,
+        "revised_or_annotated_rows": 3,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Ps.99",
+      "path": "work/macula-lsg-psalm-099-compact-review-01.json",
+      "blob": "e901957973215dbd9cc8db175677f25194fe5512",
+      "totals": {
+        "native_verses": 9,
+        "hebrew_units": 119,
+        "french_units": 148,
+        "lexical": 69,
+        "translated": 69,
+        "relations": 142,
+        "explicit_omissions": 2,
+        "explicit_additions": 2,
+        "revised_or_annotated_rows": 2,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 1
     }
   ],
   "totals": {
-    "native_verses": 187,
-    "hebrew_units": 2186,
-    "french_units": 2787,
-    "lexical": 1156,
-    "translated": 1148,
-    "relations": 2635,
-    "explicit_omissions": 53,
-    "explicit_additions": 17,
-    "revised_or_annotated_rows": 84
+    "native_verses": 318,
+    "hebrew_units": 3736,
+    "french_units": 4860,
+    "lexical": 2026,
+    "translated": 2011,
+    "relations": 4565,
+    "explicit_omissions": 79,
+    "explicit_additions": 25,
+    "revised_or_annotated_rows": 129
   },
-  "verification": "Same-editor reread and correction; connector projection inventories and relation bounds checked. No independent review, final ledger integration, Python CLI execution, or release validation."
+  "verification": "Complete same-editor reread and correction; connector projection inventories and relation bounds checked. No independent review, final ledger integration, Python CLI execution, or release validation."
 }

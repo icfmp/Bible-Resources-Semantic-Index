@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "8799faa79c7a4e4d48087659c0631f009fe95070",
+  "draft_blobs": [
+    "6059b22650c59eadc65459a3c764b59c0f0aba06"
+  ],
+  "reviewed": [
+    "Ps.99.1",
+    "Ps.99.2",
+    "Ps.99.3",
+    "Ps.99.4",
+    "Ps.99.5",
+    "Ps.99.6",
+    "Ps.99.7",
+    "Ps.99.8",
+    "Ps.99.9"
+  ],
+  "corrections": {
+    "Ps.99.2": {
+      "map": "1:1;2:4;3:5;4:3;4~2;6:8;6~7;7:6;8:9-10;9:11;10~12;11:13",
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Conjunction before the second predicate implicit."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.99.4": {
+      "map": "2:4;2~3;3:6;3~5;4:10;4~9;5:8;5~7;6:11;7:12;8:14;8~13;9:22;10:21;11:20;11~19;12:17;13:18;14:15;15:16",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial conjunction implicit."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "1",
+          "note": "French supplies the subject of repeated celebration imperative."
+        },
+        {
+          "ordinals": "2",
+          "note": "French repeats celebration imperative from preceding verse."
+        }
+      ],
+      "note": "Justice and equity correspond to the Hebrew righteousness and judgment respectively, in reversed target order."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 9,
+      "hebrew_units": 119,
+      "french_units": 148,
+      "lexical": 69,
+      "translated": 69,
+      "relations": 142,
+      "explicit_omissions": 2,
+      "explicit_additions": 2,
+      "revised_or_annotated_rows": 2,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

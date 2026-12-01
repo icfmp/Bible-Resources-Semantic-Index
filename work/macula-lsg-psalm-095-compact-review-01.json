@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "8799faa79c7a4e4d48087659c0631f009fe95070",
+  "draft_blobs": [
+    "57db0653ff90f03d2fdc2f4775ec2ec68e7e7437"
+  ],
+  "reviewed": [
+    "Ps.95.1",
+    "Ps.95.2",
+    "Ps.95.3",
+    "Ps.95.4",
+    "Ps.95.5",
+    "Ps.95.6",
+    "Ps.95.7",
+    "Ps.95.8",
+    "Ps.95.9",
+    "Ps.95.10",
+    "Ps.95.11"
+  ],
+  "corrections": {
+    "Ps.95.2": {
+      "map": "1:1-2;2:2;2~3;3:4;4:5;5:7;5~6;6~8-9;7:11;7~10;8:8-9;9:12;10:13;9-10~14",
+      "omissions": [],
+      "additions": [],
+      "note": "To him rendered by the phrase en son honneur."
+    },
+    "Ps.95.7": {
+      "map": "1:1;2:2;2~3;3:5;4:4;5:6;6:7;6~8;7:10;7~9;8:13;8~11;9:12;11:15;11~14;12:18;12~16,19;13:17;14:21;14~20;15~25;16:25;17~24;18:27;19:26;20:24;20~22-23",
+      "omissions": [
+        {
+          "ordinals": "10",
+          "note": "Conjunction before the flock clause implicit."
+        }
+      ],
+      "additions": [],
+      "note": "French explicates the flock of his hand as the flock his hand leads."
+    },
+    "Ps.95.10": {
+      "map": "1:2;1~1;2:3;3:8;3~4,7;4~5;5:6;6:9;7:11;7~10;8:14;8~13;9:19;9~18;10:17;10~15-16;11:12;13:20;14:21,23;15:22;16:25;17:24",
+      "omissions": [
+        {
+          "ordinals": "12",
+          "note": "Conjunction before the final statement implicit."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.95.11": {
+      "map": "1:1;2:3;2~2;3:4;4:6;5:5;6~8-9;7:8;7~7;8~8;9:10;10:12;11:11",
+      "omissions": [],
+      "additions": [],
+      "note": "Conditional oath formula functions as emphatic denial; not an ordinary lexical negator."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 11,
+      "hebrew_units": 135,
+      "french_units": 183,
+      "lexical": 68,
+      "translated": 68,
+      "relations": 171,
+      "explicit_omissions": 2,
+      "explicit_additions": 0,
+      "revised_or_annotated_rows": 4,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
