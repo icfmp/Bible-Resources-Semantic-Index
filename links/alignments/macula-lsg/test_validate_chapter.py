@@ -39,6 +39,21 @@ class ValidateChapterTest(unittest.TestCase):
         self.assertEqual(module.validate(self.d, self.h, self.f, (extra,)),
                          self.d["statistics"])
 
+    def test_explicit_target_addition(self):
+        self.f = self.f.replace(b"Mot", b"Mot plus")
+        self.d["sources"]["lsg"].update(
+            expected_current_blob=module.git_blob(self.f),
+            chapter_prose_sha256=hashlib.sha256(b"Mot plus.").hexdigest())
+        self.d["statistics"]["french_units"] = 2
+        entry = {"french": [[1, 2, 4, 8]], "reason": "added_in_target", "note": "Synthetic addition"}
+        self.d["additions"] = [entry]
+        self.assertEqual(module.validate(self.d, self.h, self.f), self.d["statistics"])
+        for bad in ([{**entry, "note": ""}], [{**entry, "french": [[1, 2, 4, 7]]}],
+                    [{**entry, "french": [[1, 1, 0, 3]]}], [entry, entry], []):
+            self.d["additions"] = bad
+            with self.assertRaises(ValueError):
+                module.validate(self.d, self.h, self.f)
+
     def test_bad_offset(self):
         self.d["relations"][0]["french"][0][3] = 2
         with self.assertRaisesRegex(ValueError, "offset"):

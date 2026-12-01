@@ -113,7 +113,26 @@ def validate(ledger, hebrew, french, macula_extra=()):
                     f"Invalid or overlapping omission: {key}")
             omitted.add(key)
     require(set(h_reverse) | omitted == set(original), "Incomplete Hebrew coverage")
-    require(set(f_reverse) == set(tokens), "Incomplete French coverage")
+    # Explicit target additions account for French positions without a source ID.
+    added = set()
+    entries = ledger.get("additions", [])
+    require(isinstance(entries, list), "Invalid additions list")
+    for entry in entries:
+        require(isinstance(entry, dict) and set(entry) == {"french", "reason", "note"},
+                "Invalid addition entry")
+        require(entry["reason"] == "added_in_target", "Unknown addition reason")
+        require(isinstance(entry["note"], str) and entry["note"].strip(), "Missing addition evidence")
+        positions = entry["french"]
+        require(isinstance(positions, list) and positions, "Empty addition positions")
+        for position in positions:
+            require(isinstance(position, list) and len(position) == 4 and
+                    all(type(x) is int for x in position), "Invalid addition position")
+            v, ordinal, start, end = position
+            key = (v, ordinal)
+            require(tokens.get(key) == (start, end), f"Invalid addition offset: {key}")
+            require(key not in added and key not in f_reverse, f"Overlapping addition: {key}")
+            added.add(key)
+    require(set(f_reverse) | added == set(tokens), "Incomplete French coverage")
     for kind in ("translation", "contextual"):
         rows = [r for r in ledger["relations"] if r["kind"] == kind]
         counts[kind] = {"relations": len(rows),

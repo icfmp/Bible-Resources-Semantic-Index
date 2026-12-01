@@ -19,6 +19,11 @@ and experiments in the issue and versioned decision ledgers, not here.
 - An omitted original occurrence may be explicitly accounted for with an
   evidence note, but never counted as a lexical translation. Never attach
   unknown words to nearby tokens to reach a numerical target.
+- A genuinely target-only occurrence may be accounted for as an explicit
+  addition with an editorial evidence note, not a relation. Do not classify
+  ordinary grammatical support or translated idioms as additions. The rule
+  is symmetric with source omissions: exact positions, no overlap with any
+  relation or other addition, no contribution to lexical translation coverage.
 - Exact proposals from earlier **same-stream** editorial evidence are hints
   only. No legacy alignment, LSG Strong associations, Clear.Bible alignment
   or Aquifer. No automatic acceptance or contextual UBS-sense claim.
@@ -97,6 +102,18 @@ assertions about the biblical text):
       }
     }
 
+For target-only material, a decision row may contain `"additions":
+[{"ordinals": "3", "note": "Explain why this target token has no source equivalent."}]`.
+The ordinals use the same routed French verse convention as relation targets,
+including explicit cross-verse positions. The ledger stores an optional
+`additions` array of `{french: [[verse, ordinal, start, end], ...], reason:
+"added_in_target", note: ...}` entries. Both the cohort layer and raw-source
+validator reject missing evidence, invalid offsets, duplicate positions and
+any overlap with relations. Earlier ledgers remain valid without this field.
+The report counts explicit additions separately from unaccounted French tokens;
+relation statistics are unchanged. This extension is implemented, not yet
+execution-validated by Python or the raw-source validator.
+
 Ordinals are 1-based; commas indicate discontinuous occurrences and hyphens
 inclusive ranges. A target such as 2.3-4 identifies tokens in verse 2 of
 the **routed LSG chapter**. Cross-chapter routing of complete native verses
@@ -149,7 +166,7 @@ Create a review envelope bound to the exact plan and immutable draft:
 The editor fills reviewed with the **explicit references actually reread**
 and corrections with replacement maps **only for changed rows**. Optional
 notes are restricted to significant editorial issues. A map-only replacement
-retains previous omission evidence and notes; to remove a previously recorded
+retains previous omission/addition evidence and notes; to remove a previously recorded
 omission, supply an explicit empty omissions array with the corrected map.
 Never prepopulate reviewed or infer it from missing corrections.
 
@@ -170,7 +187,7 @@ digest must match exactly. Preserve all earlier deltas; no silent rewrite.
 
 Add further --review arguments for additional batches. The report lists
 drafted/reviewed/corrected counts, missing original IDs and French tuples,
-omissions, relation-kind counts and per-chapter lexical coverage. The
+omissions, additions, relation-kind counts and per-chapter lexical coverage. The
 effective digest and review envelope digests make replay auditable.
 It is an integrity report, not a substitute for reading the sources.
 

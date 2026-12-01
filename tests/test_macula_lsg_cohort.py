@@ -143,6 +143,43 @@ class CohortTest(unittest.TestCase):
             cohort.decode("Gen.1.2", {"map": "1:1;2:2", "omissions": [
                 {"ordinals": "2", "note": "Overlaps"}]}, self.f, self.h, self.routes)
 
+    def test_explicit_target_addition(self):
+        rows = {**self.rows, "Gen.1.1": {"map": "1:2;2~2", "additions": [
+            {"ordinals": "1", "note": "Synthetic target addition"}]}}
+        report, ledgers = self.report(rows, set(rows), set())
+        chapter = report["chapters"]["Gen.1"]
+        self.assertEqual(chapter["unaccounted_french"], [])
+        self.assertEqual(chapter["explicit_additions"], 1)
+        self.assertEqual(chapter["lexical_coverage"], 1)
+        self.assertEqual(ledgers["Gen.1"]["additions"], [{
+            "french": [[1, 1, 0, 2]], "reason": "added_in_target",
+            "note": "Synthetic target addition"}])
+        self.assertEqual(ledgers["Gen.1"]["statistics"]["relations"], 4)
+
+    def test_target_addition_reject_invalid_evidence_and_offsets(self):
+        for items in (None, [{"ordinals": "1", "note": ""}],
+                      [{"ordinals": "99", "note": "Outside"}],
+                      [{"ordinals": "1,1", "note": "Duplicate"}],
+                      [{"ordinals": "2", "note": "Overlaps"}]):
+            with self.assertRaises((ValueError, KeyError)):
+                cohort.decode("Gen.1.1", {"map": "1:2;2~2", "additions": items},
+                              self.f, self.h, self.routes)
+
+    def test_target_addition_reject_cross_verse_overlap(self):
+        rows = {**self.rows, "Gen.1.1": {"map": "1:2;2~2", "additions": [
+            {"ordinals": "1", "note": "Synthetic target addition"}]},
+            "Gen.1.2": "1:1;2:2,1.1"}
+        with self.assertRaisesRegex(ValueError, "overlapping chapter addition"):
+            self.report(rows, set(rows), set())
+
+    def test_target_addition_reject_duplicate_across_rows(self):
+        rows = {**self.rows, "Gen.1.1": {"map": "1:2;2~2", "additions": [
+            {"ordinals": "1", "note": "Synthetic target addition"}]},
+            "Gen.1.2": {"map": "1:1;2:2", "additions": [
+                {"ordinals": "1.1", "note": "Duplicate"}]}}
+        with self.assertRaisesRegex(ValueError, "overlapping chapter addition"):
+            self.report(rows, set(rows), set())
+
     def test_contextual_not_lexical(self):
         effective = {**self.rows, "Gen.1.2": "1:1;2~2"}
         report, ledgers = self.report(effective, set(self.rows), set())

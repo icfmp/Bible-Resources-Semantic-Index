@@ -212,7 +212,7 @@ def select_refs(native, scopes):
 
 def normalize_row(value):
     row = {"map": value} if isinstance(value, str) else value
-    require(isinstance(row, dict) and set(row) <= {"map", "note", "omissions"} and
+    require(isinstance(row, dict) and set(row) <= {"map", "note", "omissions", "additions"} and
             isinstance(row.get("map"), str), "Invalid decision row")
     if "note" in row:
         require(isinstance(row["note"], str), "Invalid note")
@@ -250,7 +250,29 @@ def decode(ref, row, french, native, targets):
         require(not (set(h) & (used | omitted)), f"{ref}: overlapping omission")
         omitted.update(h)
         omissions.append({"hebrew": h, "reason": "omitted_in_target", "note": item["note"]})
+    # Validate additions even for incomplete drafts. Chapter-wide overlap is
+    # checked by summary, including cross-verse links from other rows.
+    decode_additions(ref, row, french, targets, relations)
     return relations, omissions, set(ids) - used - omitted
+
+
+def decode_additions(ref, row, french, targets, relations):
+    row = normalize_row(row)
+    scope, v = split_ref(targets[ref])
+    linked = {tuple(f) for r in relations for f in r["french"]}
+    additions, seen = [], set()
+    items = row.get("additions", [])
+    require(isinstance(items, list), f"{ref}: additions must be a list")
+    for item in items:
+        require(isinstance(item, dict) and set(item) == {"ordinals", "note"} and
+                isinstance(item["ordinals"], str) and isinstance(item["note"], str) and
+                item["note"].strip(), f"{ref}: addition requires evidence")
+        tuples = target_tuples(item["ordinals"], v, french[scope])
+        require(not (set(tuples) & (linked | seen)), f"{ref}: overlapping addition")
+        seen.update(tuples)
+        additions.append({"french": [list(t) for t in tuples],
+                          "reason": "added_in_target", "note": item["note"]})
+    return additions
 
 
 def draft_envelope(plan, rows):
@@ -320,7 +342,7 @@ def review_overlay(plan, draft, paths, french, native, targets):
         for ref, value in corrections.items():
             previous = normalize_row(effective[ref])
             update = normalize_row(value)
-            # Map-only corrections retain the existing note/omission evidence.
+            # Map-only corrections retain existing note/omission/addition evidence.
             replacement = {**previous, **update}
             require(replacement != previous, f"No-op correction: {ref}")
             decode(ref, replacement, french, native, targets)
@@ -345,12 +367,13 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets):
         refs = by_target[scope]
         words = {w[0]: w[4] for ref in refs for w in native[ref]}
         all_f = {tuple(t) for ts in french[scope].values() for t, _ in ts}
-        relations, omissions = [], []
+        relations, omissions, additions = [], [], []
         for ref in refs:
             if ref in effective:
                 rr, oo, _ = decode(ref, effective[ref], french, native, targets)
                 relations.extend(rr)
                 omissions.extend(oo)
+                additions.extend(decode_additions(ref, effective[ref], french, targets, rr))
         signatures = {(r["kind"], tuple(sorted(r["hebrew"])), tuple(sorted(map(tuple, r["french"]))))
                       for r in relations}
         require(len(signatures) == len(relations), f"Duplicate chapter relation: {scope}")
@@ -369,7 +392,13 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets):
         for f, ii in reverse_f.items():
             require(all(list(f) in relations[i]["french"] for i in ii), "Reverse French mismatch")
         missing_h = sorted(set(words) - set(reverse_h) - omitted)
-        missing_f = sorted(all_f - set(reverse_f))
+        added = set()
+        for entry in additions:
+            for f in map(tuple, entry["french"]):
+                require(f in all_f and f not in reverse_f and f not in added,
+                        f"{scope}: invalid or overlapping chapter addition: {f}")
+                added.add(f)
+        missing_f = sorted(all_f - set(reverse_f) - added)
         lexical = {h for h, pos in words.items() if pos in LEXICAL}
         translated = {h for r in relations if r["kind"] == "translation" for h in r["hebrew"]}
         stats = {"relations": len(relations), "hebrew_units": len(words),
@@ -388,7 +417,8 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets):
                           "reviewed": sum(r in reviewed for r in refs), "changed": sum(r in changed for r in refs),
                           "statistics": stats, "lexical_coverage": coverage,
                           "unaccounted_hebrew": missing_h, "unaccounted_french": missing_f,
-                          "explicit_omissions": len(omitted), "eligible_for_editorial_acceptance": eligible}
+                          "explicit_omissions": len(omitted), "explicit_additions": len(added),
+                          "eligible_for_editorial_acceptance": eligible}
         if not eligible:
             continue
         segments = []
@@ -423,6 +453,8 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets):
                   "statistics": stats, "relations": relations}
         if omissions:
             ledger["omissions"] = omissions
+        if additions:
+            ledger["additions"] = additions
         ledgers[scope] = ledger
     return {"schema_version": SCHEMA, "plan_sha256": digest(plan), "draft_sha256": digest(draft),
             "status": "projection_checks_only_not_independent_audit_or_publication",
@@ -452,6 +484,8 @@ def packet(ref, french, native, targets, row=None, index=None, pairs=False):
         line += " | A " + row["map"]
         if row.get("omissions"):
             line += " | O " + dump(row["omissions"])
+        if row.get("additions"):
+            line += " | T+ " + dump(row["additions"])
         if pairs:
             rr, _, _ = decode(ref, row, french, native, targets)
             hs = {w[0]: w[2] or "∅" for w in words}
