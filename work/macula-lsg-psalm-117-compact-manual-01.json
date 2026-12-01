@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "manual_first_pass_pending_audit",
+  "routing": "Verse inventory and full verse pairs checked; local reference identity.",
+  "chapters": [
+    {
+      "scope": "Ps.117",
+      "source_lsg_sha256": "521c64f24a584a405f15a472cba23952b4b8bfade9083ddc3b61497801487434",
+      "source_lsg_projection_blob": "bca5649f3fdb6b13fd387b6e8d85515737b2d8af",
+      "source_macula_blob": "f4a410c8f51e67ac0fdf4b375b2a25bc1446dc13",
+      "source_macula_projection_blob": "1ebac35d348f6caf06ba68b9227034dd9121e02a",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 2,
+        "hebrew_units": 23,
+        "french_units": 26,
+        "manual_relations": 28,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 14,
+        "translated": 13,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Ps.117.1",
+          "manual_map": "1:1;2~2;3:2;4:4;4~3;5:6;5~5;6:7;7:7;8:9;8~8;9~10;10:11",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Ps.117.2",
+          "manual_map": "1:1;2:7;2~6;3:4;4:5;5:3;6:2;7:8;8:10;8~11;9~9;10:12;11:13;12:14;13:15",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        }
+      }
+    }
+  ]
+}
