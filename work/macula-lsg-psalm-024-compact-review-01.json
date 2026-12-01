@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "eab4c1457aafb25587fdc8d3a5c981099a481236",
+  "draft_blobs": [
+    "a4ff382769d23ed84e196adb3768f4584913f683"
+  ],
+  "reviewed": [
+    "Ps.24.1",
+    "Ps.24.2",
+    "Ps.24.3",
+    "Ps.24.4",
+    "Ps.24.5",
+    "Ps.24.6",
+    "Ps.24.7",
+    "Ps.24.8",
+    "Ps.24.9",
+    "Ps.24.10"
+  ],
+  "corrections": {
+    "Ps.24.3": {
+      "map": "1:1;2:3;2~2;3:4;4:6;4~5;5:8;5~7;7:9;8:10;9:11;10:13;11:14;12:12",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "The second question begins without an overt conjunction."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.24.4": {
+      "map": "1:6;1~1-3;2:5;2~4;3:7;4:10;5:9;5~8;6:12;6~11;7:13,15;8:14;9:18;10~18;11:19;12:17;14:20;15:22,24;16:23;16~21;17:25;18:26",
+      "omissions": [
+        {
+          "ordinals": "13",
+          "note": "The pinned first-person possessive of soul is not rendered as first person in LSG."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "16",
+          "note": "The French third-person possessive son differs from the native first-person suffix."
+        }
+      ],
+      "note": "Preserve edition-specific person rather than equating my with his."
+    },
+    "Ps.24.5": {
+      "map": "1:2;1~1;2:4;2~3;3:5;4~5;5:6;7:8;7~7;8:9;9:10;10:13;10~11;11:12",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "The conjunction before righteousness/mercy is not overt."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.24.6": {
+      "map": "1:1;2:6;2~5;3:8;3~7;4:8;5:12;5~9-11;6:14;7:13;8:17;8~16;9:18",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "2-4",
+          "note": "The French supplies le partage de as an explicit relation to the generation."
+        },
+        {
+          "ordinals": "15",
+          "note": "Dieu is supplied before Jacob; the pinned native text has Jacob alone."
+        }
+      ],
+      "note": "The French identifies the addressee as God of Jacob; do not infer an unrecorded original divine noun."
+    },
+    "Ps.24.7": {
+      "map": "1:1;2:2;3:4;4:3;6:5;7:6;8:7;10:15;10~8,13-14;11:10;11~9;12~9;13:12;13~11",
+      "omissions": [
+        {
+          "ordinals": "5,9",
+          "note": "The two native conjunctions are not overt in the French imperative and purpose clause."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.24.9": {
+      "map": "1:1;2:2;3:4;4:3;6:5;7:6;8:7;10:15;10~8,13-14;11:10;11~9;12~9;13:12;13~11",
+      "omissions": [
+        {
+          "ordinals": "5,9",
+          "note": "The two native conjunctions are not overt in the French imperative and purpose clause."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.24.10": {
+      "map": "1:1;2:2-3;3:4;4:5;5~5;6:7;6~6;7:8;8:10;8~9;9:11;10:13;10~12;11~12;12:15;12~14;13:16",
+      "omissions": [],
+      "additions": [],
+      "note": "The explicit pronoun of the emphatic question is rendered by donc est."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 10,
+      "hebrew_units": 127,
+      "french_units": 161,
+      "lexical": 69,
+      "translated": 69,
+      "relations": 153,
+      "explicit_omissions": 7,
+      "explicit_additions": 5,
+      "revised_or_annotated_rows": 7,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

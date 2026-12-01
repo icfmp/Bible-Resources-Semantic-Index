@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "eab4c1457aafb25587fdc8d3a5c981099a481236",
+  "draft_blobs": [
+    "44d591f180095e3e9d317e82e5661129b53f0679"
+  ],
+  "reviewed": [
+    "Ps.23.1",
+    "Ps.23.2",
+    "Ps.23.3",
+    "Ps.23.4",
+    "Ps.23.5",
+    "Ps.23.6"
+  ],
+  "corrections": {
+    "Ps.23.1": {
+      "map": "1:1;2:2;3:3;4:4;5:7;5~5;6:6;7:9,12;8:10;8~8,11",
+      "omissions": [],
+      "additions": [],
+      "note": "Negation corresponds to ne…rien; de is support of manquer."
+    },
+    "Ps.23.4": {
+      "map": "2:1;3:3;3~2;4:4;5:6;5~5;6:8-11;6~7;7:13,15;8:14;8~12;9:16;10:17;11:18;11~19;12:20;13:21;14:23;15:22;16:24;17:26;18:25;20:28;21:27",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "The emphatic even is not separately expressed in the French quand."
+        },
+        {
+          "ordinals": "19",
+          "note": "The resumptive plural pronoun is implicit in the compound subject."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.23.5": {
+      "map": "1:2;1~1;2~3;3:3;4:4;5:6;5~5;6:7-9;7:11;8:10;9:13;9~12;10~14;11~14;12:14;13:16;14:15;15:19;16:18;17:20",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "17",
+          "note": "The conjunction before the final nominal clause is supplied by French."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 6,
+      "hebrew_units": 85,
+      "french_units": 119,
+      "lexical": 45,
+      "translated": 45,
+      "relations": 109,
+      "explicit_omissions": 2,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 3,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
