@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "status": "manual_first_pass_pending_audit",
+  "routing": "Verse inventory and full verse pairs checked; local reference identity.",
+  "chapters": [
+    {
+      "scope": "Ps.100",
+      "source_lsg_sha256": "aee2d9a704b8f6890e07cf0aa34157c9cf98214edbd282c8715cb9aa3dcb337c",
+      "source_lsg_projection_blob": "469e6b34e7b62d9d27c92ad43435e5294b83e434",
+      "source_macula_blob": "ce78c8322f13a56a8fbb74a9295e36d5967093df",
+      "source_macula_projection_blob": "bef02a5306b6b633daa03c9b71c156765e58b594",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 5,
+        "hebrew_units": 67,
+        "french_units": 83,
+        "manual_relations": 78,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 34,
+        "translated": 34,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Ps.100.1",
+          "manual_map": "1:1;2:2;3:3;4:4,7-10;5:5;6:6;7:12;7~11,13;8~15;9:16;9~14",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Ps.100.2",
+          "manual_map": "1:1;2~2;3:2;4:3;5:4;6:5;7-8:8,10;9:9;10:6;11:7",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "3": {
+          "french_target": "Ps.100.3",
+          "manual_map": "1:1;2:2;3:3;4~4;5:5;6:7;6~6,8;7:11;7~10;8:9;9:12;10-11:14-15;12:13;12~16-17;13:19;14:18;15:20;16:22;16~21;17:25;17~23;18:24",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "4": {
+          "french_target": "Ps.100.4",
+          "manual_map": "1:1;2:4;2~2;3:3;4:5;5:7;5~6;6:10;6~8;7:9;8:11;9:13;9~12;10:14;11~14;12:14;13:15;14:17;15:16",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "5": {
+          "french_target": "Ps.100.5",
+          "manual_map": "1:1;2:4;2~3;3:2;4~8;5:8;6:6;6~7;7:5;8:9;9:12;10:13;11:14;12:15;13:11;14:10",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        }
+      }
+    }
+  ]
+}
