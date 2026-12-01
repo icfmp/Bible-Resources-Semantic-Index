@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "second_pass_partial_cohort",
+  "status": "second_pass_complete_pending_reconstruction",
   "first_pass_commit": "cf6b52f10da3f7bce9589a85a690624ddd84294f",
   "cohort": {
     "first": "Ps.140",
@@ -8,9 +8,9 @@
     "chapters": 40
   },
   "first_pass_chapters": 40,
-  "second_pass_chapters": 38,
+  "second_pass_chapters": 40,
   "integrated_chapters": 0,
-  "next_scope": "Prov.28",
+  "next_scope": "Reconstruct all 40 chapter ledgers",
   "reviews": [
     {
       "scope": "Ps.140",
@@ -885,18 +885,64 @@
         "hebrew": [],
         "french": []
       }
+    },
+    {
+      "scope": "Prov.28",
+      "path": "work/macula-lsg-proverbs-028-compact-review-01.json",
+      "blob": "d32975124e7a3ed5ba3de018ec15ef5d02271494",
+      "totals": {
+        "native_verses": 28,
+        "hebrew_units": 306,
+        "french_units": 510,
+        "lexical": 204,
+        "translated": 203,
+        "relations": 418,
+        "explicit_omissions": 3,
+        "explicit_additions": 1,
+        "revised_or_annotated_rows": 6,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9950980392156863,
+      "unresolved": {
+        "hebrew": [],
+        "french": []
+      }
+    },
+    {
+      "scope": "Prov.29",
+      "path": "work/macula-lsg-proverbs-029-compact-review-01.json",
+      "blob": "b3fdd0b504c16509d29674e9b02d610c70b90c37",
+      "totals": {
+        "native_verses": 27,
+        "hebrew_units": 271,
+        "french_units": 433,
+        "lexical": 189,
+        "translated": 184,
+        "relations": 368,
+        "explicit_omissions": 1,
+        "explicit_additions": 0,
+        "revised_or_annotated_rows": 7,
+        "uncovered_hebrew": 0,
+        "uncovered_french": 0
+      },
+      "coverage": 0.9735449735449735,
+      "unresolved": {
+        "hebrew": [],
+        "french": []
+      }
     }
   ],
   "totals": {
-    "native_verses": 935,
-    "hebrew_units": 10238,
-    "french_units": 14958,
-    "lexical": 6154,
-    "translated": 6091,
-    "relations": 13295,
-    "explicit_omissions": 102,
-    "explicit_additions": 61,
-    "revised_or_annotated_rows": 216,
+    "native_verses": 990,
+    "hebrew_units": 10815,
+    "french_units": 15901,
+    "lexical": 6547,
+    "translated": 6478,
+    "relations": 14081,
+    "explicit_omissions": 106,
+    "explicit_additions": 62,
+    "revised_or_annotated_rows": 229,
     "uncovered_hebrew": 0,
     "uncovered_french": 0
   },
