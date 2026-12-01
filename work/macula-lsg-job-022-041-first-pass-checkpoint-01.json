@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "status": "partial_first_pass",
+  "source_snapshot_commit": "29f78a2296732e7861aa8e409e2760eae9bfd2dd",
+  "cohort": {
+    "first": "Job.22",
+    "last": "Job.41",
+    "chapters": 20
+  },
+  "routing_plan": "work/macula-lsg-job-022-041-routing-plan-01.json",
+  "first_pass_chapters": 6,
+  "second_pass_chapters": 0,
+  "drafts": [
+    {
+      "scope": "Job.22",
+      "path": "work/macula-lsg-job-022-compact-manual-01.json",
+      "blob": "7119048d84e3eb1195f3eb5d45ea3a25b74c936f",
+      "totals": {
+        "native_verses": 30,
+        "hebrew_units": 309,
+        "french_units": 405,
+        "manual_relations": 373,
+        "uncovered_hebrew_ordinals": 3,
+        "uncovered_french_ordinals": 6,
+        "lexical": 161,
+        "translated": 161,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Job.23",
+      "path": "work/macula-lsg-job-023-compact-manual-01.json",
+      "blob": "d2c8af54630ef6acdbc6fa36a1af2a2ee6eeb2b7",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 189,
+        "french_units": 251,
+        "manual_relations": 226,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 3,
+        "lexical": 86,
+        "translated": 83,
+        "duplicate_relations": 0
+      },
+      "coverage": 0.9651162790697675
+    },
+    {
+      "scope": "Job.24",
+      "path": "work/macula-lsg-job-024-compact-manual-01.json",
+      "blob": "17371715dfe5f1f31c7cc4514c81c4d446dd3960",
+      "totals": {
+        "native_verses": 25,
+        "hebrew_units": 292,
+        "french_units": 464,
+        "manual_relations": 390,
+        "uncovered_hebrew_ordinals": 6,
+        "uncovered_french_ordinals": 9,
+        "lexical": 169,
+        "translated": 166,
+        "duplicate_relations": 0
+      },
+      "coverage": 0.9822485207100592
+    },
+    {
+      "scope": "Job.25",
+      "path": "work/macula-lsg-job-025-compact-manual-01.json",
+      "blob": "7001bfee31815d9980827412628e3ed3a385774f",
+      "totals": {
+        "native_verses": 6,
+        "hebrew_units": 62,
+        "french_units": 87,
+        "manual_relations": 72,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 29,
+        "translated": 29,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Job.26",
+      "path": "work/macula-lsg-job-026-compact-manual-01.json",
+      "blob": "2e0cfc59fb2c446671f51c31079ea89999f47788",
+      "totals": {
+        "native_verses": 14,
+        "hebrew_units": 139,
+        "french_units": 197,
+        "manual_relations": 176,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 2,
+        "lexical": 73,
+        "translated": 73,
+        "duplicate_relations": 0
+      },
+      "coverage": 1
+    },
+    {
+      "scope": "Job.27",
+      "path": "work/macula-lsg-job-027-compact-manual-01.json",
+      "blob": "afeeaf014a37d0450415c38fab62298eb964771b",
+      "totals": {
+        "native_verses": 23,
+        "hebrew_units": 257,
+        "french_units": 352,
+        "manual_relations": 304,
+        "uncovered_hebrew_ordinals": 3,
+        "uncovered_french_ordinals": 6,
+        "lexical": 127,
+        "translated": 125,
+        "duplicate_relations": 0
+      },
+      "coverage": 0.984251968503937
+    }
+  ],
+  "totals": {
+    "native_verses": 115,
+    "hebrew_units": 1248,
+    "french_units": 1756,
+    "manual_relations": 1541,
+    "uncovered_hebrew_ordinals": 12,
+    "uncovered_french_ordinals": 26,
+    "lexical": 645,
+    "translated": 637,
+    "duplicate_relations": 0
+  },
+  "limitations": [
+    "Manual first-pass draft; unresolved ordinals are not accepted omissions/additions. No second-pass review, production reconstruction, Python execution or independent certification."
+  ],
+  "next": "Complete first pass for Job 28–41 using the frozen routing plan, including the shared Job 34:36 target and cross-chapter boundaries."
+}
