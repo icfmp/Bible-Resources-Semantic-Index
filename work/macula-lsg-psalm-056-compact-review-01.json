@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "1ca9ab0ffd4c063374451a0f54376475d57e29e4",
+  "draft_blobs": [
+    "ca3a22dbb5a7e987e9440a2050abb5c3d5f6ab5f"
+  ],
+  "reviewed": [
+    "Ps.56.1",
+    "Ps.56.2",
+    "Ps.56.3",
+    "Ps.56.4",
+    "Ps.56.5",
+    "Ps.56.6",
+    "Ps.56.7",
+    "Ps.56.8",
+    "Ps.56.9",
+    "Ps.56.10",
+    "Ps.56.11",
+    "Ps.56.12",
+    "Ps.56.13",
+    "Ps.56.14"
+  ],
+  "corrections": {
+    "Ps.56.1": {
+      "map": "1:1;2~1;3:2-4;4:5;5:6;7:9;8:11;9:12;10:10;11:13;12:17;13~16;14:16;15:15;15~14;16:18;17:19",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "The native title term elem, silence, is not expressed in the LSG title."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "7-8",
+          "note": "The LSG title supplies the terebinth expression, which has no established equivalent in the pinned native title."
+        }
+      ],
+      "note": "Preserve the title's edition difference without inventing a lexical equivalent."
+    },
+    "Ps.56.3": {
+      "map": "1:7;1~6;2:5;3:4;4:1;5:2;6:3;8:10;8~8-9;9:13,15;9~11,14;10~12;11:12;12:18;12~16-17",
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "The causal conjunction is not overt before the independent French clauses."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.56.6": {
+      "map": "1-3:1-2;4:8;5:7;6:4-5;6~3,6;7:11,13;8:12;9:14;10:17;10~9-10,15;11~9;12~16;13~16;14:16",
+      "omissions": [],
+      "additions": [],
+      "note": "Native words are rendered droits in context; retain the edition's interpretation, not a certified dictionary sense."
+    },
+    "Ps.56.8": {
+      "map": "1:2;1~1;2:3;3:6;3~4-5;4~4;5:4;6:7;7:9;8:14;8~13;9:12;10:11;10~10",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "8",
+          "note": "The French supplies the second-person possessive on anger."
+        }
+      ]
+    },
+    "Ps.56.10": {
+      "map": "2,5:3;3:2;4:1;6:4;7:5;8:8;8~6-7;10:10;10~9;11:11;12:12;12~13;13:14;14:15",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "The initial temporal adverb then is not explicitly rendered."
+        },
+        {
+          "ordinals": "9",
+          "note": "The demonstrative object of knowing is implicit in the following clause."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.56.11": {
+      "map": "1:4,6;2:5;3:3;3~1-2;4:8;5:12,14;6:13;7:11;7~9-10;8:16",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "7,15",
+          "note": "Both possessives on parole are explicit in French but absent from the Hebrew nouns."
+        }
+      ]
+    },
+    "Ps.56.14": {
+      "map": "1:1;2:4,12;2~2-3,10-11;3:6;4:5;5:7;6:9;6~8;9:14;10:13;11:15;12:17;12~16;13:18-19;14:21;14~20;15~22;16:22;17:23;18:24;19:26;19~25;20~27;21:28",
+      "omissions": [
+        {
+          "ordinals": "7-8",
+          "note": "The rhetorical interrogative negative is recast as an affirmative second clause."
+        }
+      ],
+      "additions": [],
+      "note": "The Hebrew rescue predicate governs both objects; LSG repeats it with garanti."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 14,
+      "hebrew_units": 176,
+      "french_units": 251,
+      "lexical": 93,
+      "translated": 91,
+      "relations": 213,
+      "explicit_omissions": 6,
+      "explicit_additions": 5,
+      "revised_or_annotated_rows": 7,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}

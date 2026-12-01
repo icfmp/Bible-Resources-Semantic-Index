@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "1ca9ab0ffd4c063374451a0f54376475d57e29e4",
+  "draft_blobs": [
+    "6d9b1e5e3c4c1c9f696e8177ace1d19673e279ff"
+  ],
+  "reviewed": [
+    "Ps.47.1",
+    "Ps.47.2",
+    "Ps.47.3",
+    "Ps.47.4",
+    "Ps.47.5",
+    "Ps.47.6",
+    "Ps.47.7",
+    "Ps.47.8",
+    "Ps.47.9",
+    "Ps.47.10"
+  ],
+  "corrections": {
+    "Ps.47.4": {
+      "map": "1:3;1~1,6-7;2:5;2~4;3~3;4:2;6:9;6~8;7:10;8:12;9:11",
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "The second clause begins without overt conjunction."
+        }
+      ],
+      "additions": [],
+      "note": "The single source verb governs both objects; French supplies met in the second clause."
+    },
+    "Ps.47.5": {
+      "map": "1:3;1~1;2~2;3:2;5:5;6:4;8:7;8~6;9:9;9~8;10:10;11:11;12:12",
+      "omissions": [
+        {
+          "ordinals": "4,7",
+          "note": "Direct-object markers have no independent French realization."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.47.6": {
+      "map": "1:2,10;2:1;3:3-4;4:6,8;4~5,7;5:9;6:11;7:12;8:15;8~13-14",
+      "omissions": [],
+      "additions": [],
+      "note": "The source motion predicate is shared by the second elliptical clause; French repeats it as s'avance."
+    },
+    "Ps.47.8": {
+      "map": "1:1;2:4;2~3,5;3:6;4:7;5:8;6:2;7:9;8:11;8~10",
+      "omissions": [],
+      "additions": [],
+      "note": "Maskil is rendered cantique in context, not a certified dictionary sense."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 10,
+      "hebrew_units": 96,
+      "french_units": 132,
+      "lexical": 64,
+      "translated": 64,
+      "relations": 121,
+      "explicit_omissions": 3,
+      "explicit_additions": 0,
+      "revised_or_annotated_rows": 4,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
