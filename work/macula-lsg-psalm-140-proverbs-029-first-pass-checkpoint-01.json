@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "status": "first_pass_partial_cohort",
+  "status": "first_pass_complete_pending_second_pass",
   "source_snapshot_commit": "930fa268a9e0f12f416d92d46fcf44e0a85fe569",
   "cohort": {
     "first": "Ps.140",
     "last": "Prov.29",
     "chapters": 40
   },
-  "first_pass_chapters": 38,
+  "first_pass_chapters": 40,
   "second_pass_chapters": 0,
   "integrated_chapters": 0,
-  "next_scope": "Prov.28",
+  "next_scope": "Ps.140 second pass",
   "drafts": [
     {
       "scope": "Ps.140",
@@ -657,17 +657,51 @@
         "duplicate_relations": 0
       },
       "coverage": 0.9840425531914894
+    },
+    {
+      "scope": "Prov.28",
+      "path": "work/macula-lsg-proverbs-028-compact-manual-01.json",
+      "blob": "cd0d6b4fd91d0a8e1f17d0feb33739541e6da8d6",
+      "totals": {
+        "native_verses": 28,
+        "hebrew_units": 306,
+        "french_units": 510,
+        "manual_relations": 419,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 4,
+        "lexical": 204,
+        "translated": 203,
+        "duplicate_relations": 0
+      },
+      "coverage": 0.9950980392156863
+    },
+    {
+      "scope": "Prov.29",
+      "path": "work/macula-lsg-proverbs-029-compact-manual-01.json",
+      "blob": "5ab45363c8e6f42874e5d1b22ac028d33067bfe6",
+      "totals": {
+        "native_verses": 27,
+        "hebrew_units": 271,
+        "french_units": 433,
+        "manual_relations": 369,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 189,
+        "translated": 184,
+        "duplicate_relations": 0
+      },
+      "coverage": 0.9735449735449735
     }
   ],
   "totals": {
-    "native_verses": 935,
-    "hebrew_units": 10238,
-    "french_units": 14958,
-    "manual_relations": 13238,
+    "native_verses": 990,
+    "hebrew_units": 10815,
+    "french_units": 15901,
+    "manual_relations": 14026,
     "uncovered_hebrew_ordinals": 104,
-    "uncovered_french_ordinals": 151,
-    "lexical": 6154,
-    "translated": 6088,
+    "uncovered_french_ordinals": 155,
+    "lexical": 6547,
+    "translated": 6475,
     "duplicate_relations": 0
   }
 }
