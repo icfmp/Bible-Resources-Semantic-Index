@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "cf6b52f10da3f7bce9589a85a690624ddd84294f",
+  "draft_blobs": [
+    "ffc4c5916613678810225af78dfb4c112ccc33ba"
+  ],
+  "reviewed": [
+    "Prov.9.1",
+    "Prov.9.2",
+    "Prov.9.3",
+    "Prov.9.4",
+    "Prov.9.5",
+    "Prov.9.6",
+    "Prov.9.7",
+    "Prov.9.8",
+    "Prov.9.9",
+    "Prov.9.10",
+    "Prov.9.11",
+    "Prov.9.12",
+    "Prov.9.13",
+    "Prov.9.14",
+    "Prov.9.15",
+    "Prov.9.16",
+    "Prov.9.17",
+    "Prov.9.18"
+  ],
+  "corrections": {
+    "Prov.9.12": {
+      "map": "1:1;1~10;2:4;2~2-3;3:7;3~5-6;4:8;5:9;6~10;7:13;7~11-12;8~17;9:17;10~14;11:16;11~14-15;11~18-19",
+      "omissions": [],
+      "additions": [],
+      "note": "The object of bearing is supplied in French as the consequence."
+    },
+    "Prov.9.14": {
+      "map": "2:2;2~1;3:3;4:4;4~5;5:7;6:6;7:8;8:10;8~9;9:13;9~11-12,14;10:16;10~15",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Narrative conjunction implicit."
+        }
+      ],
+      "additions": []
+    },
+    "Prov.9.16": {
+      "map": "1:2-3;1~1;2:5;2~4;3:6;4:7;6:14;6~12-13;7:16;7~15;9:9;9~8;10:10;11:11",
+      "omissions": [
+        {
+          "ordinals": "5,8",
+          "note": "Conjunctions implicit in the French formulation."
+        }
+      ],
+      "additions": []
+    },
+    "Prov.9.18": {
+      "map": "1:1;2:3,5;3:4;3~2;4:6;4~12;5:10;5~8-9;6:7;7:16;8:18;8~17;9:20-22;9~19;10:14;10~15;11:13",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "11",
+          "note": "Explicit conjunction introducing the parallel clause."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 18,
+      "hebrew_units": 177,
+      "french_units": 268,
+      "lexical": 108,
+      "translated": 107,
+      "relations": 244,
+      "explicit_omissions": 3,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 4,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
