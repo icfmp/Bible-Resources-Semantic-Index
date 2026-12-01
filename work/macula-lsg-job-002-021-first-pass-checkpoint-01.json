@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "status": "first_pass_partial_cohort",
+  "source_snapshot_commit": "6f8c71cdabb6b6460c9758c691b406c180252e6b",
+  "cohort": {
+    "first": "Job.2",
+    "last": "Job.21",
+    "chapters": 20
+  },
+  "first_pass_chapters": 2,
+  "second_pass_chapters": 0,
+  "drafts": [
+    {
+      "scope": "Job.2",
+      "path": "work/macula-lsg-job-002-compact-manual-01.json",
+      "blob": "dbf9c7b73d2e0ed7075b8c0d08e21ef24f4c95ca",
+      "totals": {
+        "native_verses": 13,
+        "hebrew_units": 348,
+        "french_units": 331,
+        "manual_relations": 359,
+        "uncovered_hebrew_ordinals": 2,
+        "uncovered_french_ordinals": 1,
+        "lexical": 155,
+        "translated": 153,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Job.3",
+      "path": "work/macula-lsg-job-003-compact-manual-01.json",
+      "blob": "5cd1c56a52c4f8c9f68391e2d586f14534785e27",
+      "totals": {
+        "native_verses": 26,
+        "hebrew_units": 293,
+        "french_units": 406,
+        "manual_relations": 345,
+        "uncovered_hebrew_ordinals": 8,
+        "uncovered_french_ordinals": 0,
+        "lexical": 154,
+        "translated": 149,
+        "duplicate_relations": 0
+      }
+    }
+  ],
+  "totals": {
+    "native_verses": 39,
+    "hebrew_units": 641,
+    "french_units": 737,
+    "manual_relations": 704,
+    "uncovered_hebrew_ordinals": 10,
+    "uncovered_french_ordinals": 1,
+    "lexical": 309,
+    "translated": 302,
+    "duplicate_relations": 0
+  },
+  "limitations": [
+    "First-pass draft only. Bounds, duplicate signatures and occurrence coverage checked against pinned chapter projections using connector-side checks. No independent review, Python execution or publication validation. Remaining unaccounted occurrences await second pass."
+  ],
+  "next": "Job 4–21 first-pass drafts within the same twenty-chapter cohort; begin second pass only when all twenty are recorded."
+}
