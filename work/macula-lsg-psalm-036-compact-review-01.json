@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "eab4c1457aafb25587fdc8d3a5c981099a481236",
+  "draft_blobs": [
+    "c7027c16366e1fafc8185d4386472c3efe720621"
+  ],
+  "reviewed": [
+    "Ps.36.1",
+    "Ps.36.2",
+    "Ps.36.3",
+    "Ps.36.4",
+    "Ps.36.5",
+    "Ps.36.6",
+    "Ps.36.7",
+    "Ps.36.8",
+    "Ps.36.9",
+    "Ps.36.10",
+    "Ps.36.11",
+    "Ps.36.12",
+    "Ps.36.13"
+  ],
+  "corrections": {
+    "Ps.36.2": {
+      "map": "1:2;1~1;2:3;3:4;4~4;5:5;6:7;7:8;7~9;8:11;8~6;10:16-17;11:13;11~12;12:15;12~14;13~18;14:18;15:20;16:19",
+      "omissions": [
+        {
+          "ordinals": "9",
+          "note": "The native first-person possessive of heart is not reproduced in LSG."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "10",
+          "note": "The LSG third-person possessive differs from the native first person."
+        }
+      ],
+      "note": "Preserve the edition-specific grammatical person."
+    },
+    "Ps.36.3": {
+      "map": "1:1;2:4;2~2-3;3:5;4~6;5~5;6:8;6~7;7:6;8:9;9:10;10:12;11:11;12:13;13:16;13~14-15",
+      "omissions": [],
+      "additions": [],
+      "note": "Finding iniquity and hating interpreted as consuming iniquity and satisfying hatred; lexical correspondence is contextual, not a dictionary equivalence."
+    },
+    "Ps.36.8": {
+      "map": "1:1;2:3;2~2;3:5;4:4;5:7;5~6;7:14;7~13;8:16;8~15;9:8;10:9;11:12;11~10;12:11;13:17,19;13~18;14~17",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "The second clause starts without an overt conjunction."
+        }
+      ],
+      "additions": []
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 13,
+      "hebrew_units": 153,
+      "french_units": 225,
+      "lexical": 85,
+      "translated": 85,
+      "relations": 208,
+      "explicit_omissions": 2,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 3,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
