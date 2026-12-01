@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "cf6b52f10da3f7bce9589a85a690624ddd84294f",
+  "draft_blobs": [
+    "9a0977c071f42c974aa8c9c7d847388fa8025482"
+  ],
+  "reviewed": [
+    "Ps.142.1",
+    "Ps.142.2",
+    "Ps.142.3",
+    "Ps.142.4",
+    "Ps.142.5",
+    "Ps.142.6",
+    "Ps.142.7",
+    "Ps.142.8"
+  ],
+  "corrections": {
+    "Ps.142.2": {
+      "map": "1:3;1~1;2:2;3:6;4:7;5:5;5~4;6:10;6~8;7:9;8~12;9:12;10:11",
+      "omissions": [],
+      "additions": [],
+      "note": "The repeated preposition is implicit in the direct object construction of implorer."
+    },
+    "Ps.142.4": {
+      "map": "1:1;2:4-5;3:6-7;4:8;5:3;6:2;8:9-10;9:11;10:13;11:12;12:14;13:16;13~15;14:17;15:19;15~18;16:22;16~20-21;17:24;17~23;18~21;19:21",
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "The conjunction before the emphatic pronoun is not reproduced in the French asyndetic clause."
+        }
+      ],
+      "additions": []
+    },
+    "Ps.142.5": {
+      "map": "1:1-3;2:5;2~4;3:6;4:7;5~8;6:8-9;7~10;8:10;9:11;10:14-15;11:13;12:16;13:17;14:18-19;15:20-21;16:22;17:24;18:23",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "12",
+          "note": "Tout makes the loss of refuge explicit; no distinct quantifier in the source."
+        }
+      ]
+    },
+    "Ps.142.8": {
+      "map": "1:1;2~1;3:4;4:6;4~5;5:3;6:2;7:7-8;8:10;8~9;9~12;10:12;11:11;12~16;13:16;14:16;15:14;15~13;16:17;17:19-22;17~18;18~19;19:19;14~15",
+      "omissions": [],
+      "additions": [],
+      "note": "The motion auxiliary viendront supports the rendering of surrounding."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 8,
+      "hebrew_units": 119,
+      "french_units": 145,
+      "lexical": 55,
+      "translated": 54,
+      "relations": 138,
+      "explicit_omissions": 1,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 4,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
