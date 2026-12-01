@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "manual_first_pass_pending_audit",
+  "routing": "Verse inventory and full verse pairs checked; local reference identity.",
+  "chapters": [
+    {
+      "scope": "Ps.120",
+      "source_lsg_sha256": "7761812ce56b37b14b5d836676ac23ff1f306a2a984fb040d52a5dfc7c74c800",
+      "source_lsg_projection_blob": "4867e829c40f63e2cba927d214b449051252c0ed",
+      "source_macula_blob": "137b7efc1f7c0d3fb4fe0acca7293f924ed273d3",
+      "source_macula_projection_blob": "0550f6a75f20fd0b9bf97f5845a45fbf40017eb0",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 7,
+        "hebrew_units": 71,
+        "french_units": 89,
+        "manual_relations": 89,
+        "uncovered_hebrew_ordinals": 1,
+        "uncovered_french_ordinals": 0,
+        "lexical": 35,
+        "translated": 35,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Ps.120.1",
+          "manual_map": "1:1;2:2;3:3;4:8;5:9;6:4;7~5;8:6;9~6;10~5;11:5;12:12;12~7,10-11;13:13;14:15;14~14;15~15",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Ps.120.2",
+          "manual_map": "1:1;2:2;3~2;4:4;5:3;6:5;7:7;7~6;8:8;9:9;10:11;10~10;11:12",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "3": {
+          "french_target": "Ps.120.3",
+          "manual_map": "1:1;2:3;3~2;4:2;6:4;7:6;8~5;9:5;10:8;10~7;11:9",
+          "unresolved_hebrew": [
+            5
+          ],
+          "unresolved_french": []
+        },
+        "4": {
+          "french_target": "Ps.120.4",
+          "manual_map": "1:2;1~1;2:5;2~4;3:3;4:6;5:8;5~7,9;6:11;6~10",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "5": {
+          "french_target": "Ps.120.5",
+          "manual_map": "1:1;2~2;3:3;3~4;4:5;5:6;6:8;6~7;7:9;8:10;9:12;9~11;10:14;10~13",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "6": {
+          "french_target": "Ps.120.6",
+          "manual_map": "1:1-2;2:6;2~5;3~3;4~3;5:4;6:3;7:7-8;8:11;8~9-10;9:13;9~12",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "7": {
+          "french_target": "Ps.120.7",
+          "manual_map": "1:1;2:5;2~2-4;3:6;4:7-8;5:10;5~9;6:11;6~12;7:13;8~14;9:15",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        }
+      }
+    }
+  ]
+}

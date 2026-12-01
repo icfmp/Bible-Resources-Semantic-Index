@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "status": "manual_first_pass_pending_audit",
+  "routing": "Verse inventory and full verse pairs checked; local reference identity.",
+  "chapters": [
+    {
+      "scope": "Ps.123",
+      "source_lsg_sha256": "54965a48b93fd9400fa578ffa6be08e9110747b86e5cc7da4ec06e6306dbe581",
+      "source_lsg_projection_blob": "9eb05592595796dd8341ffe19a844c1c067deb44",
+      "source_macula_blob": "727cb820f6b975f46b8acbdf288be5b37c058a35",
+      "source_macula_projection_blob": "916c9d5b74a11fbd878e4b19d15ce08acc4329a2",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 4,
+        "hebrew_units": 63,
+        "french_units": 85,
+        "manual_relations": 80,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 31,
+        "translated": 31,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Ps.123.1",
+          "manual_map": "1:1;2:2;3:3;4:8;5:9;6:5;6~4;7~7;8:7;9:6;10:10;11:11;12:12;13:13;14:14",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Ps.123.2",
+          "manual_map": "1:1;2:2;3:4;3~3;4:6;4~5;5:9;5~7-8;6:11;6~10;7:14;7~12;8:13;9:15;10:17;10~16;11:20;11~18-19;12:21;13:23;13~22;14:26;14~24;15:25;16:27;17:29;17~30-31;18:28;19:32;20:33;21:35;22:34;23:36;24:37-38;25:39-40;26:42;26~41",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "3": {
+          "french_target": "Ps.123.3",
+          "manual_map": "1:1-2;2:4;2~3;3:5;4:6-7;5:9;5~8;6:10;7:13;8:14;8~11-12;9:16;9~15",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "4": {
+          "french_target": "Ps.123.4",
+          "manual_map": "1:4;2:5;2~3;3~1;4~1;5:2;6:1;7~6;8:7;9~8;10:9;11~10;12:11;13~12;14:13",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        }
+      }
+    }
+  ]
+}
