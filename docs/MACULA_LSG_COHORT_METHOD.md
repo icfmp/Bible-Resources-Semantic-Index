@@ -29,7 +29,7 @@ and experiments in the issue and versioned decision ledgers, not here.
   or Aquifer. No automatic acceptance or contextual UBS-sense claim.
 - Complete the first pass across the **entire cohort** before starting the
   second. Technical subdivisions are not separate cohorts. A reread by
-  the same editor is not independent certification.
+  the same editor is not independent certification. The second editorial pass may be performed by the same editor in a separate critical reread of the frozen first-pass maps. When its evidence, reconstruction and applicable lexical/inventory criteria are complete, the production cohort is accepted and the next may begin. A separate reviewer is a complementary quality audit, not a mandatory third production pass; do not describe same-editor evidence as independent certification.
 - Effective lexical coverage is translated distinct nouns, verbs,
   adjectives and adverbs / all distinct original occurrences of those
   categories, including omissions in the denominator. The 95% threshold
