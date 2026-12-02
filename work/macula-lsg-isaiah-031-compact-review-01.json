@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "a1d5470db65e7eaf7668954d667b8473f22844ca",
+  "draft_blobs": [
+    "e858e1d1da1ea97c158d39dd11b1aa8bb24e24ba"
+  ],
+  "reviewed": [
+    "Isa.31.1",
+    "Isa.31.2",
+    "Isa.31.3",
+    "Isa.31.4",
+    "Isa.31.5",
+    "Isa.31.6",
+    "Isa.31.7",
+    "Isa.31.8",
+    "Isa.31.9"
+  ],
+  "corrections": {
+    "Isa.31.5": {
+      "map": "1:1;2:3;2~2;3:4-6;4:10;5:14,16;5~15;6:11;7:13;7~12;8:17;9:18;10:20;10~19;11:21;12:22;13:24;13~23;14:25;15:26",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "7-9",
+          "note": "The French explicitly adds the spatial phrase referring to the brood; the Hebrew mentions flying birds without this object."
+        }
+      ],
+      "note": "The flight image is expressed as spreading wings; the French explicitly supplies the brood and the spatial relation to it, which are absent from the Hebrew."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned projections; no independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 9,
+      "hebrew_units": 229,
+      "french_units": 274,
+      "lexical": 114,
+      "translated": 113,
+      "relations": 266,
+      "explicit_omissions": 0,
+      "explicit_additions": 3,
+      "revised_or_annotated_rows": 1,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  },
+  "nontranslated_lexical_occurrences": [
+    {
+      "reference": "Isa.31.1",
+      "hebrew_id": "o230310010171",
+      "ordinal": 21,
+      "reason": "contextual",
+      "note": "The intensifier מאד is contextual to the French expression of strength; no separate degree adverb occurs."
+    }
+  ]
+}

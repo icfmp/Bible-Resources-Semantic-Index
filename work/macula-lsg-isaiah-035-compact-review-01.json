@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "a1d5470db65e7eaf7668954d667b8473f22844ca",
+  "draft_blobs": [
+    "277afe28249bad6ee4652eb7d2ea38b3d4056270"
+  ],
+  "reviewed": [
+    "Isa.35.1",
+    "Isa.35.2",
+    "Isa.35.3",
+    "Isa.35.4",
+    "Isa.35.5",
+    "Isa.35.6",
+    "Isa.35.7",
+    "Isa.35.8",
+    "Isa.35.9",
+    "Isa.35.10"
+  ],
+  "corrections": {
+    "Isa.35.7": {
+      "map": "1~1;2:3-4;3:1;4:2;5:5;6:6;7:7;8:9-10;8~8;9:11;10:12;11:13;12:14;13:16;13~15;14:22;14~21;15:20;15~17-19;16~17;18~23;19:25;19~24;20:26;21:28;21~27",
+      "omissions": [
+        {
+          "ordinals": "17",
+          "note": "The Hebrew grass/herbage noun is not separately rendered; only the reeds and rushes are named."
+        }
+      ],
+      "additions": [],
+      "note": "The Hebrew grass noun is absent from the French list of reeds and rushes; the growth predicate is supplied in the French."
+    },
+    "Isa.35.8": {
+      "map": "1~1;2:3;2~1-2;3:4;4:6-7;4~5;5~8;6:9;6~8;7~10;8:13;8~12;9~14;10:14;11:11;11~10;12~13;13~13;14:15,17;15:18;16~17;17:16;18~19;19:19;19~20;20:21;21:22;22:27;22~24-25;23~26;24~28;25:30;25~29;26:31;27:33;27~32;21~23",
+      "omissions": [],
+      "additions": [],
+      "note": "The repeated road noun is resumed by the anaphoric la, not an independent French lexical equivalent."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned projections; no independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 10,
+      "hebrew_units": 183,
+      "french_units": 247,
+      "lexical": 110,
+      "translated": 106,
+      "relations": 232,
+      "explicit_omissions": 1,
+      "explicit_additions": 0,
+      "revised_or_annotated_rows": 2,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  },
+  "nontranslated_lexical_occurrences": [
+    {
+      "reference": "Isa.35.2",
+      "hebrew_id": "o230350020011",
+      "ordinal": 1,
+      "reason": "contextual",
+      "note": "The infinitive absolute reinforces the flowering predicate; the intensification is expressed by the construction se couvrira de fleurs, without a separate lexical counterpart."
+    },
+    {
+      "reference": "Isa.35.7",
+      "hebrew_id": "o230350070101",
+      "ordinal": 17,
+      "reason": "omitted_in_target",
+      "note": "The Hebrew grass noun is absent from the French list of reeds and rushes; the growth predicate is supplied in the French."
+    },
+    {
+      "reference": "Isa.35.8",
+      "hebrew_id": "o230350080151",
+      "ordinal": 23,
+      "reason": "contextual",
+      "note": "The repeated road noun is resumed by the anaphoric la, not an independent French lexical equivalent."
+    },
+    {
+      "reference": "Isa.35.9",
+      "hebrew_id": "o230350090021",
+      "ordinal": 2,
+      "reason": "contextual",
+      "note": "The existential verb is implicit in the elliptical French point de lion."
+    }
+  ]
+}

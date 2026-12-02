@@ -4,9 +4,9 @@
   "cohort": "Isa.19-58",
   "first_pass_commit": "a1d5470db65e7eaf7668954d667b8473f22844ca",
   "source_ref": "8bbaba8066184987583d3fba7082c6f63069d86c",
-  "checkpoint_head": "1962ac9e034780b42aac682f28d526653b70a7ac",
+  "checkpoint_head": "f3542bfb1b7fa1c81fa75ef11bfa1f7b5d4db6aa",
   "manual_chapters": 40,
-  "review_chapters": 2,
+  "review_chapters": 17,
   "reconstructed_chapters": 0,
   "drafts": [
     {
@@ -178,9 +178,69 @@
     {
       "path": "work/macula-lsg-isaiah-020-compact-review-02.json",
       "sha": "267476d1e34aca8e7a1e09b2a7efa805a5d5f475"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-021-compact-review-02.json",
+      "sha": "19d2dfe184853421a530f1587c65f066faf9c411"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-022-compact-review-02.json",
+      "sha": "86943346512c90f43ef7de54d2a64b8e3bb2bf4e"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-023-compact-review-02.json",
+      "sha": "c7ffbcc404ef73440c2ac3ea7af27ca92318fca1"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-024-compact-review-02.json",
+      "sha": "85309d35a9f3d1647ee4d40431c72198b3b91881"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-025-compact-review-02.json",
+      "sha": "aaf09c921efb89742f16d14ff9c3b086559ac65c"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-026-compact-review-02.json",
+      "sha": "961978b3e8286ed923f30dfddfa50c51b1a2b687"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-027-compact-review-01.json",
+      "sha": "3e18ea879ba5fc67d11dd2adfc8ec5e6c16979b3"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-028-compact-review-01.json",
+      "sha": "1e8a5837e562bec0836636690f472c552b6accc5"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-029-compact-review-01.json",
+      "sha": "fac7cef913faef87ffe44fbfa6f884fed40d1e84"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-030-compact-review-01.json",
+      "sha": "858f4fbde023ee02cb837d4e46ba5fa4e941d099"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-031-compact-review-01.json",
+      "sha": "bca22a426a830400fa6724993842b129141a89bc"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-032-compact-review-01.json",
+      "sha": "ae7ef63b2ba24c5a6f0e2770c96783f1d9704a45"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-033-compact-review-01.json",
+      "sha": "e720813cc01dce4c49d75618041dd28e819d0384"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-034-compact-review-01.json",
+      "sha": "ae5cb729e11f5315e6e654e76d3c0beadbc976d6"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-035-compact-review-01.json",
+      "sha": "70eca88aa717978168b097c4794735646d3de4d4"
     }
   ],
-  "next_review": 21,
+  "next_review": 36,
   "notes": [
     "First-pass maps are provisional; do not infer semantic review from structural coverage.",
     "Isaiah 24 first-pass lexical coverage is below 95%; address during genuine second pass. Do not waive without owner approval.",
@@ -188,7 +248,8 @@
     "Isaiah 21–22 reviewed against pinned projections; see review receipts. No reconstruction.",
     "Isaiah 23–24 reviewed against pinned projections. Isaiah 24 threshold addressed by cognate construction review, no waiver. See review receipts. No reconstruction.",
     "Isaiah 25–26 reviewed against pinned projections. No reconstruction.",
-    "Owner challenged the preceding review method. The former eight receipts are retained for provenance but are not accepted as active second-pass evidence. Re-review begins at Isaiah 19; Isaiah 24 and 26 coverage claims specifically require reassessment. No reconstruction or integration."
+    "Owner challenged the preceding review method. The former eight receipts are retained for provenance but are not accepted as active second-pass evidence. Re-review begins at Isaiah 19; Isaiah 24 and 26 coverage claims specifically require reassessment. No reconstruction or integration.",
+    "Second-pass review now covers Isaiah 19–35; earlier claims about Isaiah 24 and 26 remain superseded. Isaiah 24 is below the 95% lexical threshold (202/219); no waiver. Review receipts record same-editor comparison and ordinal checks only, not reconstruction, independent certification, automated testing, or release. Next review: Isaiah 36."
   ],
   "superseded_reviews": [
     {
@@ -223,5 +284,14 @@
       "path": "work/macula-lsg-isaiah-026-compact-review-01.json",
       "sha": "e3a65747d7a5f1b49f662bc48174bf07b35bbd97"
     }
-  ]
+  ],
+  "blocked_chapters": [
+    {
+      "chapter": "Isa.24",
+      "translated": 202,
+      "lexical": 219,
+      "reason": "Lexical threshold unmet; no waiver."
+    }
+  ],
+  "threshold_met_chapters": 16
 }
