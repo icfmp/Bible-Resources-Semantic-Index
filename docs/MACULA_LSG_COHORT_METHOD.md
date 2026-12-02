@@ -42,6 +42,7 @@ and experiments in the issue and versioned decision ledgers, not here.
   and exact numerator/denominator. No change to source text, map semantics
   or measured coverage is permitted. No automatic exception, blanket
   relaxation, or waiver of any other gate.
+- The owner has [delegated exceptional linguistic decisions](https://github.com/icfmp/Bible-Resources-Semantic-Index/issues/200#issuecomment-7356494534) to the editor (2026-12-02). This permits a chapter-specific numerical exception without a new approval request only when genuinely necessary for fidelity to the sources. The editor must first examine the residual occurrences individually, establish why the threshold cannot reasonably be met without unsupported correspondences, and record the precise coverage, evidence, immutable source/review pins, explicit decision and delegation reference. The approval field must identify both the standing owner authorization and the recorded chapter-specific decision. The owner may review or revoke the delegation. This does not change the default 95% threshold or any other gate.
 
 ## Maintained tools and contracts
 
