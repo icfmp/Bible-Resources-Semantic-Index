@@ -38,18 +38,18 @@
     "hebrew_units": 146,
     "french_units": 171,
     "lexical_content_units": 78,
-    "lexical_content_translation": 75,
+    "lexical_content_translation": 73,
     "translation": {
-      "relations": 116,
-      "hebrew_units": 120,
-      "french_units": 128,
+      "relations": 115,
+      "hebrew_units": 118,
+      "french_units": 127,
       "single_original_relations": 112
     },
     "contextual": {
-      "relations": 50,
-      "hebrew_units": 53,
-      "french_units": 60,
-      "single_original_relations": 47
+      "relations": 51,
+      "hebrew_units": 54,
+      "french_units": 62,
+      "single_original_relations": 48
     }
   },
   "relations": [
@@ -2328,20 +2328,6 @@
       ]
     },
     {
-      "kind": "translation",
-      "hebrew": [
-        "o230200060111"
-      ],
-      "french": [
-        [
-          6,
-          23,
-          122,
-          128
-        ]
-      ]
-    },
-    {
       "kind": "contextual",
       "hebrew": [
         "o230200060111"
@@ -2358,6 +2344,12 @@
           22,
           115,
           121
+        ],
+        [
+          6,
+          23,
+          122,
+          128
         ]
       ]
     },
@@ -2468,7 +2460,20 @@
     {
       "kind": "translation",
       "hebrew": [
-        "o230200060151",
+        "o230200060151"
+      ],
+      "french": [
+        [
+          6,
+          30,
+          168,
+          170
+        ]
+      ]
+    },
+    {
+      "kind": "contextual",
+      "hebrew": [
         "o230200060152"
       ],
       "french": [
@@ -2564,5 +2569,37 @@
         ]
       ]
     }
-  ]
+  ],
+  "lexical_threshold_exception": {
+    "approval": "https://github.com/icfmp/Bible-Resources-Semantic-Index/issues/200#issuecomment-7356494534; chapter decision: https://github.com/icfmp/Bible-Resources-Semantic-Index/issues/200#issuecomment-7357203817",
+    "translated": 73,
+    "lexical": 78,
+    "occurrences": [
+      {
+        "hebrew_id": "o230200010041",
+        "reason": "contextual",
+        "note": "The two Ashdod mentions (destination and object of the siege) are compressed into one explicit French Asdod, attached lexically to the second Hebrew occurrence; the first remains contextual."
+      },
+      {
+        "hebrew_id": "o230200020052",
+        "reason": "contextual",
+        "note": "The instrumental phrase by the hand of Isaiah is rendered as speech addressed to Isaiah; the hand noun is not separately expressed."
+      },
+      {
+        "hebrew_id": "o230200060111",
+        "reason": "contextual",
+        "note": "The verb נוס denotes fleeing; the French reliance predicate avions compté does not lexicalize fleeing. It is an interpretive contextual correspondence, not a confirmed translation."
+      },
+      {
+        "hebrew_id": "o230200060121",
+        "reason": "contextual",
+        "note": "The locative adverb there is implicit in the French relative construction sur lequel, not separately lexicalized."
+      },
+      {
+        "hebrew_id": "o230200060152",
+        "reason": "contextual",
+        "note": "The face noun in the prepositional idiom מִפְּנֵי is implicit in the simple French du roi; it is a contextual attachment rather than an independent lexical translation."
+      }
+    ]
+  }
 }
