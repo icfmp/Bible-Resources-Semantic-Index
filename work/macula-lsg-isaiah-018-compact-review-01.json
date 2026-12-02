@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "11dd936027d7b15abefdb1ab32d5e6948f09f4d8",
+  "draft_blobs": [
+    "e498863f56a80223bc65f1bcc82bbaf7321afc3a"
+  ],
+  "reviewed": [
+    "Isa.18.1",
+    "Isa.18.2",
+    "Isa.18.3",
+    "Isa.18.4",
+    "Isa.18.5",
+    "Isa.18.6",
+    "Isa.18.7"
+  ],
+  "corrections": {
+    "Isa.18.1": {
+      "map": "1~2;2:1;3:5;3~3-4;5:2;6-7:8;8:9;9:10;9~11;10:12",
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Hebrew כנפים means wings; the French armes reflects an interpretive rendering, not the same lexical image."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "6-7",
+          "note": "The French phrase des armes replaces the Hebrew wings image."
+        }
+      ]
+    },
+    "Isa.18.3": {
+      "map": "1:2;1~1;2:3;2~4;3:5;4~6;5:6;5~7;6:9;6~8;7~13;8:15;8~13-14,16;9:12;9~11;10:18;10~17;11:10;12~19;13~22;14:23;14~22;15:21;15~20;16:19",
+      "omissions": [],
+      "additions": [],
+      "note": "The two temporal constructions are recast as imperatives in LSG."
+    },
+    "Isa.18.6": {
+      "map": "1:4;1~1-2;2:3;3:5;4:6-8;5:10;5~9;6:11;7:12;8:13;8~14;9:15;10:16;11~17;12:21-22;13:23;14:24-25;15:17;16:18-20;17:26;19:28;19~29;20:30;21:31;22:32;23~32;24:33-34",
+      "omissions": [
+        {
+          "ordinals": "18",
+          "note": "The quantifier כל before the second mention of beasts is not expressly rendered."
+        }
+      ],
+      "additions": []
+    },
+    "Isa.18.7": {
+      "map": "1:1;2~2;3:3;4~2;5:2;6:6-7,41-42;6~40;7:5;7~4;8:8;9:9;10:11;10~10;11:14;11~12-13;12:15;13:16;14:17;15~18;16:18;17:20;17~19;18:21;19:22;20:23-24;21-22~22-24;23:25;24-25:26;26:27;27:29;27~28,30;28:32;28~31;29:36;29~35,37;30:39;30~38;31:34;31~33;32~32;33:43;34:43-45;35:47;35~46,48;36:49;37:51;37~50;38:54;38~52-53,55;39:56",
+      "omissions": [],
+      "additions": [],
+      "note": "The French repeats the bringing of the offerings to make the destination explicit."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 7,
+      "hebrew_units": 175,
+      "french_units": 235,
+      "lexical": 104,
+      "translated": 100,
+      "relations": 220,
+      "explicit_omissions": 2,
+      "explicit_additions": 2,
+      "revised_or_annotated_rows": 4,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 1
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": [
+      [
+        "Isa.18.6",
+        [
+          27
+        ]
+      ]
+    ]
+  }
+}
