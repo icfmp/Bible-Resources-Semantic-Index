@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "11dd936027d7b15abefdb1ab32d5e6948f09f4d8",
+  "draft_blobs": [
+    "fc8443c5b757a6562b39b52a637a209f7b468627"
+  ],
+  "reviewed": [
+    "Song.1.1",
+    "Song.1.2",
+    "Song.1.3",
+    "Song.1.4",
+    "Song.1.5",
+    "Song.1.6",
+    "Song.1.7",
+    "Song.1.8",
+    "Song.1.9",
+    "Song.1.10",
+    "Song.1.11",
+    "Song.1.12",
+    "Song.1.13",
+    "Song.1.14",
+    "Song.1.15",
+    "Song.1.16",
+    "Song.1.17"
+  ],
+  "corrections": {
+    "Song.1.7": {
+      "map": "1:1;2~1;3~1;4:1;5:4;6:7;7:6;8:5;9:8;10:10-11;10~9,12;11:14;12:17-18;12~15-16;13:19;14~20;15:20;16:21;17-18:22;19:23;20:24;21:26;21~25;22:27;23:29;23~28;24:32;24~30;25:31;5~2-3",
+      "omissions": [],
+      "additions": [
+        {
+          "ordinals": "13",
+          "note": "French makes explicit the object of the shepherding verb, not a separate Hebrew noun."
+        }
+      ]
+    },
+    "Song.1.9": {
+      "map": "1:1;2:3;3:2;4~4-6;5:7;5~6;6:9;6~8;7:12;7~10;8:11;9:15;9~13;10:14",
+      "omissions": [],
+      "additions": [],
+      "note": "Qu’on attelle expands the relationship expressed by ב; no corresponding finite verb."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 17,
+      "hebrew_units": 242,
+      "french_units": 320,
+      "lexical": 115,
+      "translated": 115,
+      "relations": 303,
+      "explicit_omissions": 0,
+      "explicit_additions": 1,
+      "revised_or_annotated_rows": 2,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
