@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "11dd936027d7b15abefdb1ab32d5e6948f09f4d8",
+  "draft_blobs": [
+    "d308631d7f380a9ef80db1847d853d71aa23247d"
+  ],
+  "reviewed": [
+    "Song.8.1",
+    "Song.8.2",
+    "Song.8.3",
+    "Song.8.4",
+    "Song.8.5",
+    "Song.8.6",
+    "Song.8.7",
+    "Song.8.8",
+    "Song.8.9",
+    "Song.8.10",
+    "Song.8.11",
+    "Song.8.12",
+    "Song.8.13",
+    "Song.8.14"
+  ],
+  "corrections": {
+    "Song.8.8": {
+      "map": "1:5;1~3;2:4;3~2;4:1;5~6;6:11;6~10;7:7-8;8~7;9:6;10:12;11:13;12:14;13:16;14:15;15~17;16:17;17:18;18:19;19:22;19~20;20~21;21:21;7~9",
+      "omissions": [],
+      "additions": [],
+      "note": "Encore is the temporal implication of the negated possession in context."
+    },
+    "Song.8.10": {
+      "map": "1:1;1~2;2:4;2~3;3:5;4:7;4~8;5:6;6:9;7:10;8:11;10:13;10~12;11:14;12:16;13:15;14:17;15:20;15~18-19;16:22;16~21",
+      "omissions": [
+        {
+          "ordinals": "9",
+          "note": "Temporal adverb אז (then) is not explicitly expressed in the French."
+        }
+      ],
+      "additions": []
+    },
+    "Song.8.12": {
+      "map": "1:2;2:1;3:3;4:5;5:6;6-8:7-9;9:13;10:14;10~15;11:10;12:11;13:12;14:16;15:17-18;16:19;17:22;17~20-21;18~24;19:24;19~23;20~23;3-5~4",
+      "omissions": [],
+      "additions": [],
+      "note": "French supplies the copula in the relative possession clause."
+    }
+  },
+  "notes": [
+    "Same-editor comparison against pinned sources; not independent certification."
+  ],
+  "reports": [
+    {
+      "native_verses": 14,
+      "hebrew_units": 278,
+      "french_units": 334,
+      "lexical": 130,
+      "translated": 129,
+      "relations": 335,
+      "explicit_omissions": 1,
+      "explicit_additions": 0,
+      "revised_or_annotated_rows": 3,
+      "uncovered_hebrew": 0,
+      "uncovered_french": 0
+    }
+  ],
+  "unresolved": {
+    "hebrew": [],
+    "french": []
+  }
+}
