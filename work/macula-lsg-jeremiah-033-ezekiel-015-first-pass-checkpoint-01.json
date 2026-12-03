@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "partial first pass; not frozen; no review",
+  "status": "first-pass draft inventory frozen; critical second pass pending; routing and lexical threshold blockers remain",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -803,6 +803,20 @@
     "status": "all draft rows recorded; frozen for critical second pass, not accepted or reconstructed; known routing and threshold blockers remain",
     "draft_head": "44704142b04892e1041c43e48488026bb34f6990",
     "next_review": "Jer.33.1",
-    "reviewed_chapters": 0
+    "reviewed_chapters": 0,
+    "below_threshold_drafts": [
+      {
+        "scope": "Ezek.1",
+        "translated": 300,
+        "lexical": 321
+      },
+      {
+        "scope": "Ezek.9",
+        "translated": 149,
+        "lexical": 157
+      }
+    ],
+    "total_draft_chapters": 40,
+    "total_native_rows": 987
   }
 }
