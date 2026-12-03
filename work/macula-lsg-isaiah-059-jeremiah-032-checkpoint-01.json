@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "reconstruction_integrated_editorial_acceptance_pending",
+  "status": "production_cohort_complete",
   "cohort": "Isa.59–Jer.32",
   "source_ref": "8bfbbe402ba1d5151355fe6368f93fcea8f5ebab",
   "source_inventory": {
@@ -258,7 +258,8 @@
     "Connector reconstruction: Jeremiah 28–30 candidates created, fetched back and checked against inventories and recorded statistics. No final ledger tree integrated. Next Jer.31.",
     "Connector reconstruction: Jeremiah 31–32 candidates created, fetched back and checked against inventories and recorded statistics. All 40 candidates reconstructed; final ledger tree integration pending.",
     "Post-reconstruction editorial spot-check corrected Jer.32.35 article/construct attachment. Amended review and candidate preserved separately; lexical coverage unchanged. Active group 14 amended receipt supersedes original.",
-    "All 40 candidate ledger blobs integrated atomically with the final reconstruction receipt. Same-editor production evidence and source-projection checks; editorial acceptance pending, not independent or publication validation."
+    "All 40 candidate ledger blobs integrated atomically with the final reconstruction receipt. Same-editor production evidence and source-projection checks; editorial acceptance pending, not independent or publication validation.",
+    "Production gate accepted under the maintained two-pass method. Spot-check amendment Jer.32.35 included. No claim of independent semantic certification, CLI execution, exact upstream validation, UBS sense certification or release authorization."
   ],
   "manual_verses": 974,
   "next_review": null,
@@ -505,5 +506,12 @@
   "reconstruction_receipt": {
     "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-01.json",
     "sha": "6e1834aff0dead486abae3b348d018cb950f169d"
+  },
+  "editorial_acceptance": {
+    "basis": "Two recorded same-editor editorial passes, verified reconstruction of all 40 ledgers, complete accounted-for inventories and lexical thresholds met in all chapters. Same-editor production gate only, consistent with the maintained cohort method and owner decision; independent audit is complementary and publication is a separate gate.",
+    "integration_commit": "694212684b7a1300fc057b5c3f3f6edd47eeed72",
+    "independent_audit": false,
+    "publication_authorized": false,
+    "next_canonical_chapter": "Jer.33"
   }
 }
