@@ -11,8 +11,8 @@
     "scope_status": "provisional canonical cohort scope chosen to retain previous 40-chapter production cadence; full source and routing preflight not completed"
   },
   "previous_complete_checkpoint": "0a81a0facc4da4eae44c1d14d1ca691457bd4694",
-  "previous_session_head": "9c3045a42ac62031c78a021cfb1277a59c3831f0",
-  "draft_head": "9d403c5afc7c65c2e7dafe15e1691605446f1184",
+  "previous_session_head": "98f2b16ff4bd97fd94e77a94c26c29965777622e",
+  "draft_head": "063f0cc4435aa5d01e52d262899e92a2bfdfc679",
   "drafts": [
     {
       "scope": "Jer.33",
@@ -268,28 +268,113 @@
         "translated": 82,
         "duplicate_relations": 0
       }
+    },
+    {
+      "scope": "Jer.48",
+      "path": "work/macula-lsg-jeremiah-048-compact-manual-01.json",
+      "sha": "3e3f052b5dfa61b40bc61aca80c3a4195b7f55d8",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 47,
+        "hebrew_units": 822,
+        "french_units": 1028,
+        "manual_relations": 888,
+        "uncovered_hebrew_ordinals": 62,
+        "uncovered_french_ordinals": 8,
+        "lexical": 465,
+        "translated": 454,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Jer.49",
+      "path": "work/macula-lsg-jeremiah-049-compact-manual-01.json",
+      "sha": "9cfeca7a73d41467bb4a89b93df4272b32f36471",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 39,
+        "hebrew_units": 844,
+        "french_units": 1011,
+        "manual_relations": 920,
+        "uncovered_hebrew_ordinals": 42,
+        "uncovered_french_ordinals": 6,
+        "lexical": 463,
+        "translated": 457,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Jer.50",
+      "path": "work/macula-lsg-jeremiah-050-compact-manual-01.json",
+      "sha": "45e88658f0970a34b2e4a2dff7b61b63dda07a00",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 46,
+        "hebrew_units": 985,
+        "french_units": 1219,
+        "manual_relations": 1082,
+        "uncovered_hebrew_ordinals": 61,
+        "uncovered_french_ordinals": 10,
+        "lexical": 532,
+        "translated": 526,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Jer.51",
+      "path": "work/macula-lsg-jeremiah-051-compact-manual-01.json",
+      "sha": "5f3e90b3ba994ee34ae09af460b9b34660deee0d",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 64,
+        "hebrew_units": 1309,
+        "french_units": 1656,
+        "manual_relations": 1471,
+        "uncovered_hebrew_ordinals": 95,
+        "uncovered_french_ordinals": 13,
+        "lexical": 710,
+        "translated": 700,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Jer.52",
+      "path": "work/macula-lsg-jeremiah-052-compact-manual-01.json",
+      "sha": "2e8b037102eedfc0f9ef8fcb267e482671b451fe",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 34,
+        "hebrew_units": 876,
+        "french_units": 915,
+        "manual_relations": 876,
+        "uncovered_hebrew_ordinals": 96,
+        "uncovered_french_ordinals": 19,
+        "lexical": 464,
+        "translated": 450,
+        "duplicate_relations": 0
+      }
     }
   ],
   "totals": {
-    "native_verses": 305,
-    "hebrew_units": 8513,
-    "french_units": 9426,
-    "manual_relations": 8984,
-    "uncovered_hebrew_ordinals": 551,
-    "uncovered_french_ordinals": 46,
-    "lexical": 4221,
-    "translated": 4127,
+    "native_verses": 535,
+    "hebrew_units": 13349,
+    "french_units": 15255,
+    "manual_relations": 14221,
+    "uncovered_hebrew_ordinals": 907,
+    "uncovered_french_ordinals": 102,
+    "lexical": 6855,
+    "translated": 6714,
     "duplicate_relations": 0
   },
   "session_totals": {
-    "native_verses": 185,
-    "hebrew_units": 5226,
-    "french_units": 5734,
-    "manual_relations": 5487,
-    "uncovered_hebrew_ordinals": 353,
-    "uncovered_french_ordinals": 42,
-    "lexical": 2585,
-    "translated": 2520,
+    "native_verses": 230,
+    "hebrew_units": 4836,
+    "french_units": 5829,
+    "manual_relations": 5237,
+    "uncovered_hebrew_ordinals": 356,
+    "uncovered_french_ordinals": 56,
+    "lexical": 2634,
+    "translated": 2587,
     "duplicate_relations": 0
   },
   "boundary_blockers": [
@@ -344,11 +429,11 @@
       "reason": "The final native clause of Jeremiah 38:28 opens LSG 39:1. One native verse is split between two canonical French chapters. The maintained chapter ledger contract does not yet support this representation. Keep the affected pair pending; implement and validate generic cross-target-chapter native segments before acceptance."
     }
   ],
-  "draft_chapters_with_all_rows": 15,
-  "draft_chapters_without_known_routing_blocker": 13,
+  "draft_chapters_with_all_rows": 20,
+  "draft_chapters_without_known_routing_blocker": 18,
   "review_chapters": 0,
   "reconstructed_chapters": 0,
-  "next_manual": "Jer.48.1",
+  "next_manual": "Lam.1.1",
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass."
   ]
