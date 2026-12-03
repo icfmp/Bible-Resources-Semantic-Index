@@ -771,7 +771,7 @@
   ],
   "draft_chapters_with_all_rows": 40,
   "draft_chapters_without_known_routing_blocker": 38,
-  "review_chapters": 2,
+  "review_chapters": 4,
   "reconstructed_chapters": 0,
   "next_manual": null,
   "notes": [
@@ -779,7 +779,8 @@
     "Lamentations 3:22 native first-person-plural verb differs from LSG predication; Ezekiel 3:9 second native prohibition lacks explicit LSG clause. Do not silently harmonize or inflate coverage.",
     "Ezek 8:2 initial appearance fire in pinned Hebrew versus homme in LSG; source and target lexical divergence retained explicitly. Ezek 9 provisional lexical coverage below threshold.",
     "All 40 draft scopes recorded. Freeze applies to this exact inventory; critical second pass must compare against pinned native and LSG sources, record deltas separately, and resolve or explicitly report routing and lexical blockers. No source changes, CLI or production checklist updates.",
-    "Jer 33–34 critical second-pass deltas persisted with exact frozen source and draft pins. All source/target occurrences accounted for in these two chapters by connector ordinal inspection; no CLI, reconstruction, independent certification, or checklist changes. Cross-verse target syntax in Jer 34:18 inspected against maintained compact helper, not executed."
+    "Jer 33–34 critical second-pass deltas persisted with exact frozen source and draft pins. All source/target occurrences accounted for in these two chapters by connector ordinal inspection; no CLI, reconstruction, independent certification, or checklist changes. Cross-verse target syntax in Jer 34:18 inspected against maintained compact helper, not executed.",
+    "Jer 35–36 critical second-pass deltas persisted with exact frozen source and draft pins. Repeated fire/brazier words in Jer 36:23 and former words adjective in 36:28 explicitly accounted as omissions, not false links. All inventories accounted under connector ordinal inspection; no CLI, reconstruction, independent certification, or checklist changes."
   ],
   "remaining_source_preflight": {
     "status": "All 40 chapter drafts have source projections and row inventories; Jer 38–39 cross-target-chapter fragment routing remains unresolved.",
@@ -799,7 +800,7 @@
       "status": "below 95% provisional; review required; no exception approved"
     }
   ],
-  "next_review": "Jer.35.1",
+  "next_review": "Jer.37.1",
   "first_pass_freeze": {
     "status": "all draft rows recorded; frozen for critical second pass, not accepted or reconstructed; known routing and threshold blockers remain",
     "draft_head": "44704142b04892e1041c43e48488026bb34f6990",
@@ -858,20 +859,58 @@
         "lexical": 320,
         "translated": 315
       }
+    },
+    {
+      "scope": "Jer.35",
+      "path": "work/macula-lsg-jeremiah-035-compact-review-01.json",
+      "sha": "fdd6ac9ec48d74afe6f2ef4a5896812f546fb760",
+      "reviewed": 19,
+      "corrected": 18,
+      "totals": {
+        "native_verses": 19,
+        "hebrew_units": 525,
+        "french_units": 631,
+        "manual_relations": 571,
+        "omitted_hebrew": 37,
+        "added_french": 0,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 275,
+        "translated": 273
+      }
+    },
+    {
+      "scope": "Jer.36",
+      "path": "work/macula-lsg-jeremiah-036-compact-review-01.json",
+      "sha": "a2d16f36decdb1db5e30cd364d20ef325747fa54",
+      "reviewed": 32,
+      "corrected": 31,
+      "totals": {
+        "native_verses": 32,
+        "hebrew_units": 947,
+        "french_units": 971,
+        "manual_relations": 942,
+        "omitted_hebrew": 93,
+        "added_french": 9,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 474,
+        "translated": 462
+      }
     }
   ],
-  "review_verses": 48,
+  "review_verses": 99,
   "review_totals": {
-    "native_verses": 48,
-    "hebrew_units": 1303,
-    "french_units": 1544,
-    "manual_relations": 1406,
-    "omitted_hebrew": 79,
-    "added_french": 6,
+    "native_verses": 99,
+    "hebrew_units": 2775,
+    "french_units": 3146,
+    "manual_relations": 2919,
+    "omitted_hebrew": 209,
+    "added_french": 15,
     "uncovered_hebrew_ordinals": 0,
     "uncovered_french_ordinals": 0,
-    "lexical": 634,
-    "translated": 627
+    "lexical": 1383,
+    "translated": 1362
   },
-  "review_head": "6813c1eb049a1aa4a7e85862e24a50a7805a346d"
+  "review_head": "ffe5e27726b5f8fd1a814bab2ab4e89bc0221497"
 }
