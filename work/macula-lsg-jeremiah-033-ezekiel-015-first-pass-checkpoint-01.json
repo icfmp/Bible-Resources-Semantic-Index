@@ -11,8 +11,8 @@
     "scope_status": "provisional canonical cohort scope chosen to retain previous 40-chapter production cadence; full source and routing preflight not completed"
   },
   "previous_complete_checkpoint": "0a81a0facc4da4eae44c1d14d1ca691457bd4694",
-  "previous_session_head": "98f2b16ff4bd97fd94e77a94c26c29965777622e",
-  "draft_head": "063f0cc4435aa5d01e52d262899e92a2bfdfc679",
+  "previous_session_head": "578d943dbf0ce94dce4b8d5d9786b24554d0c9fb",
+  "draft_head": "7acdc7030b5fc964bde6e963545088cd7ab74ea1",
   "drafts": [
     {
       "scope": "Jer.33",
@@ -353,28 +353,113 @@
         "translated": 450,
         "duplicate_relations": 0
       }
+    },
+    {
+      "scope": "Lam.1",
+      "path": "work/macula-lsg-lamentations-001-compact-manual-01.json",
+      "sha": "f738cadafaf59fad3ceada4d736f743748febe17",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 22,
+        "hebrew_units": 553,
+        "french_units": 709,
+        "manual_relations": 614,
+        "uncovered_hebrew_ordinals": 16,
+        "uncovered_french_ordinals": 7,
+        "lexical": 299,
+        "translated": 296,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Lam.2",
+      "path": "work/macula-lsg-lamentations-002-compact-manual-01.json",
+      "sha": "d7314b218e80e1a234a7082037ddef85ef13e73c",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 22,
+        "hebrew_units": 569,
+        "french_units": 823,
+        "manual_relations": 678,
+        "uncovered_hebrew_ordinals": 24,
+        "uncovered_french_ordinals": 2,
+        "lexical": 331,
+        "translated": 327,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Lam.3",
+      "path": "work/macula-lsg-lamentations-003-compact-manual-01.json",
+      "sha": "ebaddeb96f2ee87aaa76d0ca5df7270f83fb4bcc",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 66,
+        "hebrew_units": 593,
+        "french_units": 859,
+        "manual_relations": 720,
+        "uncovered_hebrew_ordinals": 21,
+        "uncovered_french_ordinals": 1,
+        "lexical": 312,
+        "translated": 310,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Lam.4",
+      "path": "work/macula-lsg-lamentations-004-compact-manual-01.json",
+      "sha": "40d90336f539e9f1ed414c81fb7bc3ce1c1d16ba",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 22,
+        "hebrew_units": 373,
+        "french_units": 539,
+        "manual_relations": 438,
+        "uncovered_hebrew_ordinals": 20,
+        "uncovered_french_ordinals": 2,
+        "lexical": 221,
+        "translated": 216,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Lam.5",
+      "path": "work/macula-lsg-lamentations-005-compact-manual-01.json",
+      "sha": "0abc59deecfff078d66f9b2707d510eb92656386",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 22,
+        "hebrew_units": 215,
+        "french_units": 294,
+        "manual_relations": 250,
+        "uncovered_hebrew_ordinals": 8,
+        "uncovered_french_ordinals": 6,
+        "lexical": 116,
+        "translated": 116,
+        "duplicate_relations": 0
+      }
     }
   ],
   "totals": {
-    "native_verses": 535,
-    "hebrew_units": 13349,
-    "french_units": 15255,
-    "manual_relations": 14221,
-    "uncovered_hebrew_ordinals": 907,
-    "uncovered_french_ordinals": 102,
-    "lexical": 6855,
-    "translated": 6714,
+    "native_verses": 689,
+    "hebrew_units": 15652,
+    "french_units": 18479,
+    "manual_relations": 16921,
+    "uncovered_hebrew_ordinals": 996,
+    "uncovered_french_ordinals": 120,
+    "lexical": 8134,
+    "translated": 7979,
     "duplicate_relations": 0
   },
   "session_totals": {
-    "native_verses": 230,
-    "hebrew_units": 4836,
-    "french_units": 5829,
-    "manual_relations": 5237,
-    "uncovered_hebrew_ordinals": 356,
-    "uncovered_french_ordinals": 56,
-    "lexical": 2634,
-    "translated": 2587,
+    "native_verses": 154,
+    "hebrew_units": 2303,
+    "french_units": 3224,
+    "manual_relations": 2700,
+    "uncovered_hebrew_ordinals": 89,
+    "uncovered_french_ordinals": 18,
+    "lexical": 1279,
+    "translated": 1265,
     "duplicate_relations": 0
   },
   "boundary_blockers": [
@@ -429,16 +514,16 @@
       "reason": "The final native clause of Jeremiah 38:28 opens LSG 39:1. One native verse is split between two canonical French chapters. The maintained chapter ledger contract does not yet support this representation. Keep the affected pair pending; implement and validate generic cross-target-chapter native segments before acceptance."
     }
   ],
-  "draft_chapters_with_all_rows": 20,
-  "draft_chapters_without_known_routing_blocker": 18,
+  "draft_chapters_with_all_rows": 25,
+  "draft_chapters_without_known_routing_blocker": 23,
   "review_chapters": 0,
   "reconstructed_chapters": 0,
-  "next_manual": "Lam.1.1",
+  "next_manual": "Ezek.1.1",
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass."
   ],
   "remaining_source_preflight": {
-    "status": "Lamentations source paths and verse counts verified; content routing unverified. Ezekiel native directory Ezk, LSG directory Ezek; chapter inventory pending.",
+    "status": "Lamentations source paths, verse counts and verse content routing verified by first-pass drafts; Ezekiel chapter inventory pending.",
     "chapters": [
       {
         "scope": "Lam.1",
