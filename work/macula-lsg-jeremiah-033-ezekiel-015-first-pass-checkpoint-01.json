@@ -12,7 +12,7 @@
   },
   "previous_complete_checkpoint": "0a81a0facc4da4eae44c1d14d1ca691457bd4694",
   "previous_session_head": "b77570de37b28076601caeec9f2071c13acce178",
-  "draft_head": "d9226a15f6c0298e10ac70a568297c09e6e29b6c",
+  "draft_head": "7882ede431edbef4c2aafdd340f8665e5b69b146",
   "drafts": [
     {
       "scope": "Jer.33",
@@ -591,28 +591,62 @@
         "translated": 149,
         "duplicate_relations": 0
       }
+    },
+    {
+      "scope": "Ezek.10",
+      "path": "work/macula-lsg-ezekiel-010-compact-manual-01.json",
+      "sha": "4a60210f61cd3437584864b0d796ef443cec2cb5",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 22,
+        "hebrew_units": 518,
+        "french_units": 563,
+        "manual_relations": 521,
+        "uncovered_hebrew_ordinals": 70,
+        "uncovered_french_ordinals": 7,
+        "lexical": 241,
+        "translated": 232,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Ezek.11",
+      "path": "work/macula-lsg-ezekiel-011-compact-manual-01.json",
+      "sha": "16559e035bfcad5bae913b80996b89dd0d605473",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 25,
+        "hebrew_units": 560,
+        "french_units": 615,
+        "manual_relations": 582,
+        "uncovered_hebrew_ordinals": 39,
+        "uncovered_french_ordinals": 10,
+        "lexical": 262,
+        "translated": 258,
+        "duplicate_relations": 0
+      }
     }
   ],
   "totals": {
-    "native_verses": 858,
-    "hebrew_units": 19814,
-    "french_units": 23116,
-    "manual_relations": 21209,
-    "uncovered_hebrew_ordinals": 1393,
-    "uncovered_french_ordinals": 153,
-    "lexical": 10088,
-    "translated": 9879,
+    "native_verses": 905,
+    "hebrew_units": 20892,
+    "french_units": 24294,
+    "manual_relations": 22312,
+    "uncovered_hebrew_ordinals": 1502,
+    "uncovered_french_ordinals": 170,
+    "lexical": 10591,
+    "translated": 10369,
     "duplicate_relations": 0
   },
   "session_totals": {
-    "native_verses": 70,
-    "hebrew_units": 1742,
-    "french_units": 1954,
-    "manual_relations": 1801,
-    "uncovered_hebrew_ordinals": 169,
-    "uncovered_french_ordinals": 18,
-    "lexical": 844,
-    "translated": 823,
+    "native_verses": 117,
+    "hebrew_units": 2820,
+    "french_units": 3132,
+    "manual_relations": 2904,
+    "uncovered_hebrew_ordinals": 278,
+    "uncovered_french_ordinals": 35,
+    "lexical": 1347,
+    "translated": 1313,
     "duplicate_relations": 0
   },
   "boundary_blockers": [
@@ -667,35 +701,19 @@
       "reason": "The final native clause of Jeremiah 38:28 opens LSG 39:1. One native verse is split between two canonical French chapters. The maintained chapter ledger contract does not yet support this representation. Keep the affected pair pending; implement and validate generic cross-target-chapter native segments before acceptance."
     }
   ],
-  "draft_chapters_with_all_rows": 34,
-  "draft_chapters_without_known_routing_blocker": 32,
+  "draft_chapters_with_all_rows": 36,
+  "draft_chapters_without_known_routing_blocker": 34,
   "review_chapters": 0,
   "reconstructed_chapters": 0,
-  "next_manual": "Ezek.10.1",
+  "next_manual": "Ezek.12.1",
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass.",
     "Lamentations 3:22 native first-person-plural verb differs from LSG predication; Ezekiel 3:9 second native prohibition lacks explicit LSG clause. Do not silently harmonize or inflate coverage.",
     "Ezek 8:2 initial appearance fire in pinned Hebrew versus homme in LSG; source and target lexical divergence retained explicitly. Ezek 9 provisional lexical coverage below threshold."
   ],
   "remaining_source_preflight": {
-    "status": "Ezekiel 10–15 source paths and counts verified; content routing pending.",
+    "status": "Ezekiel 12–15 source paths and counts verified; content routing pending.",
     "chapters": [
-      {
-        "scope": "Ezek.10",
-        "native_verses": 22,
-        "target_verses": 22,
-        "native_blob": "a88d19acf91b7f324b0bab7dd83d11640993ff96",
-        "target_blob": "8e871784c8f381ff0763330ba0d699b40612419f",
-        "count_status": "equal counts; content routing unverified"
-      },
-      {
-        "scope": "Ezek.11",
-        "native_verses": 25,
-        "target_verses": 25,
-        "native_blob": "8559b23cfb64ca694d2747344063b9ce4e594886",
-        "target_blob": "0e4955a2a8426df6a2d46ada81639501c6f96fde",
-        "count_status": "equal counts; content routing unverified"
-      },
       {
         "scope": "Ezek.12",
         "native_verses": 28,
