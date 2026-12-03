@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "44704142b04892e1041c43e48488026bb34f6990",
+  "draft_blobs": [
+    "0670841fb62c176b3747c60b10bf09ad1dcb3715"
+  ],
+  "source_pins": {
+    "lsg": "c47eef8ab77699d9e22f84241b99e3de4c6e361d",
+    "macula": "95c7c4d0e22c90c606630a8fdb7279ab977f7d61",
+    "native": "409bc913c8b33952bcddbe3253bea0a63c78ddb6"
+  },
+  "reviewed": [
+    "Jer.47.1",
+    "Jer.47.2",
+    "Jer.47.3",
+    "Jer.47.4",
+    "Jer.47.5",
+    "Jer.47.6",
+    "Jer.47.7"
+  ],
+  "corrections": {
+    "Jer.47.1": {
+      "map": "1:5;2:6-7;3:2;3~1,3;4:4;5:8;6:9;7:10;8:11;9:12;10:14;10~13;11~15;12:15-16;13:18;14:17;16:19",
+      "omissions": [
+        {
+          "ordinals": "15",
+          "note": "Direct-object marker unexpressed."
+        }
+      ],
+      "additions": []
+    },
+    "Jer.47.2": {
+      "map": "1:1;2:2;3:3;4:4;5:6;5~5;6:7;7:8;8:9;10:11;10~10;11:12;12:14;12~13;13:16;13~15;15:18;15~17;16:20;16~19;17:21;18-19:22-24;20:26;20~25;21:27;22:29;23~28;24:28;26:32,34;26~33;27:30;28:31;31:35;32:37;32~36,38;33~38;34:39;30:40-41",
+      "omissions": [
+        {
+          "ordinals": "9,14,25,29",
+          "note": "Conjunctions implicit in juxtaposed French clauses."
+        }
+      ],
+      "additions": [],
+      "note": "Land and its fullness rendered country and what it contains."
+    },
+    "Jer.47.3": {
+      "map": "1:1-3;2:4;3:4;4:6;4~5;5:9-10;5~7;6:8;7:11;8:12;9~13;10:15;11:14;12:18;12~16-17;13:20;13~19;15:23,26;16:24-25;17:22;17~21;18:27;19:29;20:30;21:34;21~33;22:32;22~31",
+      "omissions": [
+        {
+          "ordinals": "14",
+          "note": "Possessive suffix of wheels not explicit in French definite article."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "28",
+          "note": "French supplies possessive leurs before children; native has unpossessed children noun."
+        }
+      ],
+      "note": "Sound of pounding grouped around retentissement; slackness of hands recast as a causal clause."
+    },
+    "Jer.47.4": {
+      "map": "1:1-2;2:3;3:4;5:5;6~6;7:7-8;9:9;10:11;10~10;11~12;12:12;13:19;14:20;15:21;16:22;17:23;18:13;19:14,17;20:18;20~15-16;21:24;22:27;22~26;23:25;25:29;25~28;26:31;26~30,32;27:33;28:35;28~34",
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Article of incoming participle implicit in French finite arrival clause."
+        },
+        {
+          "ordinals": "8,24",
+          "note": "Direct-object markers unexpressed."
+        }
+      ],
+      "additions": []
+    },
+    "Jer.47.6": {
+      "map": "1:1;2:2;3:3;4:4;5-6:5;8:6-7;9:8;10:9;11:11;12:10;13:12;14:13;15:15;15~14",
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "Negative of Hebrew until-when construction implicit in affirmative French question quand te reposeras-tu."
+        }
+      ],
+      "additions": []
+    },
+    "Jer.47.7": {
+      "map": "1:1;2:2-3;4:4;5:6,8;5~7;6-7:5;8:10;9:11;10:12;11~10,13;12:14;12~13,15;13:16;14:17;15~9,18;16:20;17:19",
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Conjunction implicit between question and explanatory statement."
+        }
+      ],
+      "additions": [],
+      "note": "Locative there expressed by French cleft construction."
+    }
+  },
+  "notes": {
+    "Jer.47.5": "Baldness came upon Gaza recast as Gaza became bald; the second predicate is shared with remnant of their valley."
+  },
+  "totals": {
+    "native_verses": 7,
+    "hebrew_units": 144,
+    "french_units": 186,
+    "manual_relations": 159,
+    "omitted_hebrew": 11,
+    "added_french": 1,
+    "uncovered_hebrew_ordinals": 0,
+    "uncovered_french_ordinals": 0,
+    "lexical": 83,
+    "translated": 82
+  },
+  "limitations": "Same-editor critical reread; connector-side ordinal and inventory inspection only; no CLI, reconstruction or independent certification."
+}
