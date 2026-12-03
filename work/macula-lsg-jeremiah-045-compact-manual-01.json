@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "status": "manual first pass Jeremiah 45 complete; cohort first pass and critical second pass pending; projection-only checks",
+  "routing": "identity for Jer.45 after reading native and LSG verse content",
+  "chapters": [
+    {
+      "scope": "Jer.45",
+      "source_lsg_sha256": "f251abe2999dbb2db5ce3fe8f9bb927a264b8cb55bba9428455bb175d0296648",
+      "source_lsg_projection_blob": "9bfe01a4bd3761c4b13d6f06538272b72fc00f73",
+      "source_macula_blob": "3b6ce8edc34cd916b2567b0958a0365431b9f7e3",
+      "source_macula_projection_blob": "61d61688cdd8f46b6b59db664b54ff1604b1f248",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 5,
+        "hebrew_units": 123,
+        "french_units": 130,
+        "manual_relations": 135,
+        "uncovered_hebrew_ordinals": 5,
+        "uncovered_french_ordinals": 0,
+        "lexical": 62,
+        "translated": 60,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Jer.45.1",
+          "manual_map": "1:1;2:2;3:3;4:7;5:4;6:5;7:6;8:8;9:9;10:10;10~11;11:12;12~13;13:14;14:13;16~18;17:19;18~18;19:18;20:15;21:17;21~16;22:20;23:22;23~21,23;24:24;25~25;26:25;27:27;28~26;29:26;30:28;31:29;32:30;32~31;33:32;34:33;35:35;35~34;36-37:37;37~36",
+          "unresolved_hebrew": [
+            15
+          ],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Jer.45.2",
+          "manual_map": "1:1;2:2;3:3;4:5;4~4;5:6;6:7;7:8;8:9",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "3": {
+          "french_target": "Jer.45.3",
+          "manual_map": "1:2;1~1;2:3;3~3;4:4;5:5;6:6;7:8;8:7;9:10;9~9;10:11;11:13;12:12;13:15;13~14;14:16;15:17;16~17;17:18;18:24;18~23;19:20,22;20:21;20~19",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "4": {
+          "french_target": "Jer.45.4",
+          "manual_map": "1~1;2:1;3-4:1;5:2;6:3;7:4;8:5;9:6-7;10:9;10~8;11:10;12:12;12~11;15:13-14;16:16;16~15;17:17;18:18;19~19;21:20;22~21;23:22;24~19",
+          "unresolved_hebrew": [
+            13,
+            14,
+            20
+          ],
+          "unresolved_french": [],
+          "note": "French recasts final demonstrative construction as savoir; inspect."
+        },
+        "5": {
+          "french_target": "Jer.45.5",
+          "manual_map": "1:1;2:2;3:3;4-5~3;6:5-6;6~4;7:7,10;8:9;8~8;9:11;10:12;11:13;12:15-16;12~14;13:18;13~17;14:19;15:20;16:21;17:22;18:23;19:24;20:27;20~25;21-22:26;24:29;25:28;26:30;27:31;28:32;29:33;30:34;31:35;32:36;33:38;33~37;34~36",
+          "unresolved_hebrew": [
+            23
+          ],
+          "unresolved_french": []
+        }
+      }
+    }
+  ],
+  "next_native_reference": "Jer.46.1",
+  "notes": [
+    "Draft only; provisional counts. No CLI executed; no source changes."
+  ]
+}
