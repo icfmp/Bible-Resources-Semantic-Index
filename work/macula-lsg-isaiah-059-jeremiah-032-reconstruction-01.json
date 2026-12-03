@@ -1,0 +1,1464 @@
+{
+  "schema_version": 1,
+  "cohort": "Isa.59–Jer.32",
+  "chapters": 40,
+  "first_pass_commit": "780a5e25dc0a428415bef64e1d32d4befa857fb6",
+  "second_pass_commit": "ee955478ef74651a8b1d400002a536cc7fd9442c",
+  "source_ref": "8bfbbe402ba1d5151355fe6368f93fcea8f5ebab",
+  "source_inventory": {
+    "path": "work/macula-lsg-isaiah-059-jeremiah-032-source-inventory-01.json",
+    "sha": "a1b563ba948faff23d6683e65599b1eec23a3155"
+  },
+  "routing_input": {
+    "path": "work/macula-lsg-isaiah-059-jeremiah-032-routing-01.json",
+    "sha": "be2032a2bc836652c616078af0abb1a97a11b372",
+    "format": "routing argument for maintained cohort CLI; prepared and inspected against route_inventory/make_plan source, not executed"
+  },
+  "source_manifest_blobs": {
+    "lsg": "0e7b8faa225922d391446bb3ad5bcc44744ca971",
+    "macula": "224af2905118fb54adec439f3882347bda01580d"
+  },
+  "method": "Connector-only reconstruction from immutable source projections, same-editor review receipts and a recorded post-reconstruction editorial amendment. Code-point offsets and relation kinds follow the maintained CLI contract. Source membership, pins, complete accounted-for inventories, duplicate/overlap checks and report counts verified in reconstruction; ledger blobs fetched back and internal reverse relations and statistics checked. No independent audit, CLI execution, raw OSIS/XML, UBS sense certification, repository automated test suite or publication.",
+  "group_receipts": [
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-01.json",
+      "sha": "7042589e15439647d1b6f69fdafcec16f75d2691"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-02.json",
+      "sha": "6b50273a0be3d476d45782fd9689ce9695bcc936"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-03.json",
+      "sha": "511539ba87c5d4ef12df43150a6ddbc36cf06bea"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-04.json",
+      "sha": "0ce1b105cb0641b80e72ca9adbe5dab67f697313"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-05.json",
+      "sha": "dee71a2a99271eeb5fd3d87a3dd39e409a88bb41"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-06.json",
+      "sha": "69471a8d7baebe32fe8e9d90cf26503ee0757631"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-07.json",
+      "sha": "df930770f026be49a072ebcddeb719896713b3b4"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-08.json",
+      "sha": "8965e62941941da3d01d75973f682869abdfeea2"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-09.json",
+      "sha": "0f4ce36304f5457f013b62e6d76f77885cb0f09f"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-10.json",
+      "sha": "a8781fc8997d12cad7f7ce5d3a7a2af63fb6f907"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-11.json",
+      "sha": "5eb169765de67f3b3601ed70648fbd5e4056aed6"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-12.json",
+      "sha": "efad48fc07a86fa24f5b639e2b43b0432851c113"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-13.json",
+      "sha": "12c8329cdee75d3e031bae2028b35b2e9c7da076"
+    },
+    {
+      "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-receipts/group-14-amendment-01.json",
+      "sha": "ab27c41bbb0f293b67daa21a616aa0a976f3b76c"
+    }
+  ],
+  "amendments": [
+    {
+      "scope": "Jer.32.35",
+      "source_projection_blobs": [
+        "d53faddefb84b31ddf4209a4486b6133fc44f073",
+        "aad43739bf82346b7c49eebe213085c8c811ac34"
+      ],
+      "previous_review_blob": "e481215589808f4d4a3e72af96a652633eec81f5",
+      "amended_review_blob": "de68a0e3ae4f1045d508750acb3edc7a204744d1",
+      "previous_ledger_blob": "55110487a43b38cc241b9fb1c74009c0601c3861",
+      "amended_ledger_blob": "1f428719a7c90bcda7dd7c5ef446d1a93a6cc336",
+      "note": "The Hebrew definite article in the name Baal is not translated by French à. The preposition is a grammatical attachment expressing the construct relation of hauts lieux à Baal; the article itself is not overtly rendered.",
+      "path": "work/macula-lsg-jeremiah-032-compact-review-amendment-01.json",
+      "group_receipt_blob": "ab27c41bbb0f293b67daa21a616aa0a976f3b76c"
+    }
+  ],
+  "totals": {
+    "relations": 25908,
+    "hebrew_units": 22887,
+    "french_units": 27209,
+    "lexical_content_units": 11115,
+    "lexical_content_translation": 10918,
+    "verses": 974,
+    "native_verses": 974,
+    "explicit_omissions": 1140,
+    "explicit_additions": 129,
+    "translation": {
+      "relations": 18596,
+      "hebrew_units": 19022,
+      "french_units": 20505,
+      "single_original_relations": 18195
+    },
+    "contextual": {
+      "relations": 7312,
+      "hebrew_units": 7331,
+      "french_units": 8246,
+      "single_original_relations": 7270
+    }
+  },
+  "lexical_coverage": 0.9822762033288349,
+  "minimum": {
+    "scope": "Jer.28",
+    "translated": 230,
+    "total": 239,
+    "approved_exception": false
+  },
+  "lexical_threshold_exceptions": [],
+  "chapters_reconstructed": [
+    {
+      "scope": "Isa.59",
+      "blob": "6cb8b3902a0cff434833b383033732aff549aa99",
+      "stats": {
+        "relations": 565,
+        "hebrew_units": 463,
+        "french_units": 597,
+        "lexical_content_units": 227,
+        "lexical_content_translation": 223,
+        "translation": {
+          "relations": 390,
+          "hebrew_units": 396,
+          "french_units": 430,
+          "single_original_relations": 384
+        },
+        "contextual": {
+          "relations": 175,
+          "hebrew_units": 178,
+          "french_units": 191,
+          "single_original_relations": 172
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 1,
+      "additions": 0,
+      "review_blob": "3ab963884072e65f8155386b70521f3763f694eb",
+      "draft_blob": "24533d982b5df26a6632419badac9e9733859fe6",
+      "verses": 21,
+      "native_verses": 21,
+      "destination": "links/alignments/macula-lsg/isaiah/059.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Isa.60",
+      "blob": "8b9240d8375af582978ef859c576f8da6bfef630",
+      "stats": {
+        "relations": 590,
+        "hebrew_units": 468,
+        "french_units": 608,
+        "lexical_content_units": 246,
+        "lexical_content_translation": 242,
+        "translation": {
+          "relations": 422,
+          "hebrew_units": 422,
+          "french_units": 458,
+          "single_original_relations": 422
+        },
+        "contextual": {
+          "relations": 168,
+          "hebrew_units": 167,
+          "french_units": 177,
+          "single_original_relations": 168
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 0,
+      "additions": 0,
+      "review_blob": "8cce607b5adaf476dbbe683e6c999a958d475800",
+      "draft_blob": "af93bb0232205b2186195489a4cac935496b6586",
+      "verses": 22,
+      "native_verses": 22,
+      "destination": "links/alignments/macula-lsg/isaiah/060.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Isa.61",
+      "blob": "4d1bc35f7035f3264f46345f8b93d9f2461c9b14",
+      "stats": {
+        "relations": 320,
+        "hebrew_units": 250,
+        "french_units": 337,
+        "lexical_content_units": 144,
+        "lexical_content_translation": 142,
+        "translation": {
+          "relations": 226,
+          "hebrew_units": 230,
+          "french_units": 249,
+          "single_original_relations": 223
+        },
+        "contextual": {
+          "relations": 94,
+          "hebrew_units": 93,
+          "french_units": 101,
+          "single_original_relations": 94
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 0,
+      "additions": 0,
+      "review_blob": "db13237e4c3b327fb2c76e9f4eaba60d7495d177",
+      "draft_blob": "c7e9b501d0fba6252e1d0692bceb6247e723f0ae",
+      "verses": 11,
+      "native_verses": 11,
+      "destination": "links/alignments/macula-lsg/isaiah/061.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Isa.62",
+      "blob": "19b9967cb2f74d5a471344aaafaafad67f7896ab",
+      "stats": {
+        "relations": 323,
+        "hebrew_units": 263,
+        "french_units": 329,
+        "lexical_content_units": 135,
+        "lexical_content_translation": 132,
+        "translation": {
+          "relations": 223,
+          "hebrew_units": 224,
+          "french_units": 243,
+          "single_original_relations": 222
+        },
+        "contextual": {
+          "relations": 100,
+          "hebrew_units": 99,
+          "french_units": 109,
+          "single_original_relations": 100
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 0,
+      "additions": 0,
+      "review_blob": "539f2c3715f6dd152a489340b10ca834a309a84f",
+      "draft_blob": "37ed2e19498ca3205e0247d7b8856bbf4662d11d",
+      "verses": 12,
+      "native_verses": 12,
+      "destination": "links/alignments/macula-lsg/isaiah/062.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Isa.63",
+      "blob": "37df172a6b2bceed0a7b4b8ac6a3ddc862e5cfed",
+      "stats": {
+        "relations": 503,
+        "hebrew_units": 406,
+        "french_units": 539,
+        "lexical_content_units": 189,
+        "lexical_content_translation": 188,
+        "translation": {
+          "relations": 359,
+          "hebrew_units": 363,
+          "french_units": 387,
+          "single_original_relations": 355
+        },
+        "contextual": {
+          "relations": 144,
+          "hebrew_units": 143,
+          "french_units": 169,
+          "single_original_relations": 144
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 1,
+      "additions": 0,
+      "review_blob": "6e5be8c3f21278290e5ad7980da105da86debbf3",
+      "draft_blob": "f88008a984e337cb97e172f89d3e998c291b4f76",
+      "verses": 19,
+      "native_verses": 19,
+      "destination": "links/alignments/macula-lsg/isaiah/063.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Isa.64",
+      "blob": "813bc68b5b9e8aeac7d629f52263e34f0ab5f367",
+      "stats": {
+        "relations": 250,
+        "hebrew_units": 203,
+        "french_units": 275,
+        "lexical_content_units": 102,
+        "lexical_content_translation": 101,
+        "translation": {
+          "relations": 177,
+          "hebrew_units": 179,
+          "french_units": 195,
+          "single_original_relations": 175
+        },
+        "contextual": {
+          "relations": 73,
+          "hebrew_units": 73,
+          "french_units": 96,
+          "single_original_relations": 72
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 1,
+      "additions": 1,
+      "review_blob": "8c22ac42408a9c53769563e4641f96e5997cf658",
+      "draft_blob": "7c590547e7138102a95942ffbc4e4ab0b5a7ed1e",
+      "verses": 11,
+      "native_verses": 11,
+      "destination": "links/alignments/macula-lsg/isaiah/064.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Isa.65",
+      "blob": "c62f1ed662290df8ac5cd08914df9c2025a22b12",
+      "stats": {
+        "relations": 678,
+        "hebrew_units": 563,
+        "french_units": 723,
+        "lexical_content_units": 275,
+        "lexical_content_translation": 269,
+        "translation": {
+          "relations": 480,
+          "hebrew_units": 489,
+          "french_units": 535,
+          "single_original_relations": 472
+        },
+        "contextual": {
+          "relations": 198,
+          "hebrew_units": 199,
+          "french_units": 222,
+          "single_original_relations": 197
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 5,
+      "additions": 6,
+      "review_blob": "8bccdd852389546442a7d036f7fa40fb78e9c997",
+      "draft_blob": "c3bcffc94b63a0a934103c70fd089dbaf4937e71",
+      "verses": 25,
+      "native_verses": 25,
+      "destination": "links/alignments/macula-lsg/isaiah/065.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Isa.66",
+      "blob": "bd59f067f51bb5ebe749483c4b8df6a0b0702e9c",
+      "stats": {
+        "relations": 714,
+        "hebrew_units": 604,
+        "french_units": 781,
+        "lexical_content_units": 298,
+        "lexical_content_translation": 293,
+        "translation": {
+          "relations": 513,
+          "hebrew_units": 519,
+          "french_units": 566,
+          "single_original_relations": 507
+        },
+        "contextual": {
+          "relations": 201,
+          "hebrew_units": 199,
+          "french_units": 244,
+          "single_original_relations": 201
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 11,
+      "additions": 10,
+      "review_blob": "fc05a3a11248e29b6f737c57cb57663cb360e216",
+      "draft_blob": "b1d50c4e5964d5cf1b82ee99e202e5ed64d989f1",
+      "verses": 24,
+      "native_verses": 24,
+      "destination": "links/alignments/macula-lsg/isaiah/066.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.1",
+      "blob": "a3813d4278c92a9b7656a1d2a247118636fee55d",
+      "stats": {
+        "relations": 466,
+        "hebrew_units": 409,
+        "french_units": 475,
+        "lexical_content_units": 198,
+        "lexical_content_translation": 194,
+        "translation": {
+          "relations": 344,
+          "hebrew_units": 347,
+          "french_units": 373,
+          "single_original_relations": 341
+        },
+        "contextual": {
+          "relations": 122,
+          "hebrew_units": 124,
+          "french_units": 129,
+          "single_original_relations": 121
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 17,
+      "additions": 4,
+      "review_blob": "526cdc26a1b684a4bf287d543b5c4a69ffe03536",
+      "draft_blob": "7bb462c6ffb5500dd0005504b83d0e7bdf7d810f",
+      "verses": 19,
+      "native_verses": 19,
+      "destination": "links/alignments/macula-lsg/jeremiah/001.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.2",
+      "blob": "2ff64da6dba07fa0ee5ded13b9d2687551b05adb",
+      "stats": {
+        "relations": 905,
+        "hebrew_units": 760,
+        "french_units": 976,
+        "lexical_content_units": 381,
+        "lexical_content_translation": 376,
+        "translation": {
+          "relations": 642,
+          "hebrew_units": 654,
+          "french_units": 703,
+          "single_original_relations": 632
+        },
+        "contextual": {
+          "relations": 263,
+          "hebrew_units": 261,
+          "french_units": 319,
+          "single_original_relations": 263
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 24,
+      "additions": 4,
+      "review_blob": "5ec7645afc2e41ea325c1abd7627d5d784e80e39",
+      "draft_blob": "a67c70440c64b3175ab1fc8659f71ee31f2b4d2c",
+      "verses": 37,
+      "native_verses": 37,
+      "destination": "links/alignments/macula-lsg/jeremiah/002.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.3",
+      "blob": "ca506d0feb88429740e6a0c9bcfd2cf83164bcc8",
+      "stats": {
+        "relations": 700,
+        "hebrew_units": 613,
+        "french_units": 730,
+        "lexical_content_units": 298,
+        "lexical_content_translation": 293,
+        "translation": {
+          "relations": 499,
+          "hebrew_units": 503,
+          "french_units": 538,
+          "single_original_relations": 496
+        },
+        "contextual": {
+          "relations": 201,
+          "hebrew_units": 202,
+          "french_units": 242,
+          "single_original_relations": 198
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 33,
+      "additions": 9,
+      "review_blob": "701a253202091d9d1ad00dd9ef0c658736e2b931",
+      "draft_blob": "0da8a9671b13a956a5ef723cda293c345f12b38d",
+      "verses": 25,
+      "native_verses": 25,
+      "destination": "links/alignments/macula-lsg/jeremiah/003.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.4",
+      "blob": "8154f207581a9831cd8558ea21d33b18b47a4711",
+      "stats": {
+        "relations": 719,
+        "hebrew_units": 620,
+        "french_units": 777,
+        "lexical_content_units": 320,
+        "lexical_content_translation": 316,
+        "translation": {
+          "relations": 530,
+          "hebrew_units": 540,
+          "french_units": 583,
+          "single_original_relations": 522
+        },
+        "contextual": {
+          "relations": 189,
+          "hebrew_units": 190,
+          "french_units": 222,
+          "single_original_relations": 188
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 28,
+      "additions": 7,
+      "review_blob": "5f742c632cb9dc95544a1d3f389624832cfe2f60",
+      "draft_blob": "ba35865b9f8c7ca255de928225605407a8c0fc6b",
+      "verses": 31,
+      "native_verses": 31,
+      "destination": "links/alignments/macula-lsg/jeremiah/004.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.5",
+      "blob": "c2a0cd34537e8e9ebeabec2afc7a84f96faf153c",
+      "stats": {
+        "relations": 751,
+        "hebrew_units": 630,
+        "french_units": 790,
+        "lexical_content_units": 307,
+        "lexical_content_translation": 297,
+        "translation": {
+          "relations": 518,
+          "hebrew_units": 526,
+          "french_units": 581,
+          "single_original_relations": 511
+        },
+        "contextual": {
+          "relations": 233,
+          "hebrew_units": 234,
+          "french_units": 255,
+          "single_original_relations": 232
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 28,
+      "additions": 3,
+      "review_blob": "6317a0afd29aecff96238feefeb0b4bfa71c2694",
+      "draft_blob": "9f61fa4d4f431b6d76eec5f2dca1cfd9822ba36a",
+      "verses": 31,
+      "native_verses": 31,
+      "destination": "links/alignments/macula-lsg/jeremiah/005.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.6",
+      "blob": "0a8877def94f821260b40aedfd60d0d334e10ad5",
+      "stats": {
+        "relations": 694,
+        "hebrew_units": 590,
+        "french_units": 733,
+        "lexical_content_units": 321,
+        "lexical_content_translation": 312,
+        "translation": {
+          "relations": 493,
+          "hebrew_units": 503,
+          "french_units": 534,
+          "single_original_relations": 484
+        },
+        "contextual": {
+          "relations": 201,
+          "hebrew_units": 201,
+          "french_units": 233,
+          "single_original_relations": 201
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 33,
+      "additions": 9,
+      "review_blob": "8375a2c96517aaff96b108903e8d44ca86bed443",
+      "draft_blob": "ab4d764be205aafc5de5b98951cf999eb96868b4",
+      "verses": 30,
+      "native_verses": 30,
+      "destination": "links/alignments/macula-lsg/jeremiah/006.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.7",
+      "blob": "1218dc3242ce05f196fab0e349fa9f524ec14f2f",
+      "stats": {
+        "relations": 946,
+        "hebrew_units": 839,
+        "french_units": 942,
+        "lexical_content_units": 365,
+        "lexical_content_translation": 358,
+        "translation": {
+          "relations": 663,
+          "hebrew_units": 672,
+          "french_units": 740,
+          "single_original_relations": 654
+        },
+        "contextual": {
+          "relations": 283,
+          "hebrew_units": 283,
+          "french_units": 289,
+          "single_original_relations": 283
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 29,
+      "additions": 4,
+      "review_blob": "e126b0cad95e7229e72fd99b7e9a66d934e00650",
+      "draft_blob": "08634528fc69704488f7786a45ffe4d233ecc6b2",
+      "verses": 34,
+      "native_verses": 34,
+      "destination": "links/alignments/macula-lsg/jeremiah/007.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.8",
+      "blob": "5e1232b88577324f1604a29aa50fdf27b20cce63",
+      "stats": {
+        "relations": 591,
+        "hebrew_units": 495,
+        "french_units": 618,
+        "lexical_content_units": 247,
+        "lexical_content_translation": 239,
+        "translation": {
+          "relations": 395,
+          "hebrew_units": 398,
+          "french_units": 454,
+          "single_original_relations": 392
+        },
+        "contextual": {
+          "relations": 196,
+          "hebrew_units": 196,
+          "french_units": 204,
+          "single_original_relations": 196
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 28,
+      "additions": 2,
+      "review_blobs": [
+        "4c1ef3f510c7d7dcd3a7de83f929e47d29bc7271"
+      ],
+      "draft_blobs": [
+        "4e649b970696c320e7b5cdbdc067bcb13826b637"
+      ],
+      "verses": 22,
+      "native_verses": 22,
+      "destination": "links/alignments/macula-lsg/jeremiah/008.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.9",
+      "blob": "0a5c2a2d2196fcbebe48666ac100cd3b061e6d46",
+      "stats": {
+        "relations": 673,
+        "hebrew_units": 571,
+        "french_units": 733,
+        "lexical_content_units": 295,
+        "lexical_content_translation": 288,
+        "translation": {
+          "relations": 463,
+          "hebrew_units": 468,
+          "french_units": 528,
+          "single_original_relations": 458
+        },
+        "contextual": {
+          "relations": 210,
+          "hebrew_units": 210,
+          "french_units": 249,
+          "single_original_relations": 210
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 35,
+      "additions": 2,
+      "review_blobs": [
+        "4c1ef3f510c7d7dcd3a7de83f929e47d29bc7271",
+        "4e74b42f6a13dfd1e0dc0149e3db3a6cfb0a4459"
+      ],
+      "draft_blobs": [
+        "4e649b970696c320e7b5cdbdc067bcb13826b637",
+        "d557d40a2a544a360865da69b1b80183e9a6222b"
+      ],
+      "verses": 26,
+      "native_verses": 26,
+      "destination": "links/alignments/macula-lsg/jeremiah/009.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.10",
+      "blob": "98eb2c74d9b17bf1228b1cdde7ff91fb552a62a3",
+      "stats": {
+        "relations": 570,
+        "hebrew_units": 476,
+        "french_units": 629,
+        "lexical_content_units": 230,
+        "lexical_content_translation": 226,
+        "translation": {
+          "relations": 401,
+          "hebrew_units": 403,
+          "french_units": 454,
+          "single_original_relations": 399
+        },
+        "contextual": {
+          "relations": 169,
+          "hebrew_units": 168,
+          "french_units": 204,
+          "single_original_relations": 169
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 19,
+      "additions": 4,
+      "review_blob": "cac89b8c01d660e22d5775c8d3ef96661f6ebfb2",
+      "draft_blob": "bf84cd45f54e968afe422b4f57f755a6c09df050",
+      "verses": 25,
+      "native_verses": 25,
+      "destination": "links/alignments/macula-lsg/jeremiah/010.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.11",
+      "blob": "39f6f25a85f0605b88050b3086e3d1de575cdb54",
+      "stats": {
+        "relations": 698,
+        "hebrew_units": 593,
+        "french_units": 671,
+        "lexical_content_units": 279,
+        "lexical_content_translation": 275,
+        "translation": {
+          "relations": 466,
+          "hebrew_units": 474,
+          "french_units": 504,
+          "single_original_relations": 459
+        },
+        "contextual": {
+          "relations": 232,
+          "hebrew_units": 228,
+          "french_units": 225,
+          "single_original_relations": 232
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 20,
+      "additions": 4,
+      "review_blob": "a2640fd4351b1402d89a93bddd92b01724e32f5d",
+      "draft_blob": "0f29a4ad2a8007ea83d59fe706212246507e70af",
+      "verses": 23,
+      "native_verses": 23,
+      "destination": "links/alignments/macula-lsg/jeremiah/011.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.12",
+      "blob": "9192503103b16be70273aba85311187c84ad0094",
+      "stats": {
+        "relations": 468,
+        "hebrew_units": 389,
+        "french_units": 502,
+        "lexical_content_units": 190,
+        "lexical_content_translation": 185,
+        "translation": {
+          "relations": 320,
+          "hebrew_units": 326,
+          "french_units": 354,
+          "single_original_relations": 314
+        },
+        "contextual": {
+          "relations": 148,
+          "hebrew_units": 146,
+          "french_units": 176,
+          "single_original_relations": 147
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 10,
+      "additions": 3,
+      "review_blob": "fa51243050884793eaeb56141109b5d55a190ca2",
+      "draft_blob": "569ff8871226f2ea80835fc1eaa69c61be533537",
+      "verses": 17,
+      "native_verses": 17,
+      "destination": "links/alignments/macula-lsg/jeremiah/012.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.13",
+      "blob": "a5a15ad04ad5eae4ff34e1aeeb41b3923c9e9942",
+      "stats": {
+        "relations": 653,
+        "hebrew_units": 589,
+        "french_units": 676,
+        "lexical_content_units": 282,
+        "lexical_content_translation": 274,
+        "translation": {
+          "relations": 462,
+          "hebrew_units": 468,
+          "french_units": 526,
+          "single_original_relations": 456
+        },
+        "contextual": {
+          "relations": 191,
+          "hebrew_units": 194,
+          "french_units": 218,
+          "single_original_relations": 188
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 31,
+      "additions": 5,
+      "review_blob": "8971ae7fd2d195867db835b2aac7097721c15563",
+      "draft_blob": "34a787c297815ecc6395cb0b83e8360dd7fdead3",
+      "verses": 27,
+      "native_verses": 27,
+      "destination": "links/alignments/macula-lsg/jeremiah/013.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.14",
+      "blob": "1b6a555da9456eabf5d8879a7f7d78b5546b04de",
+      "stats": {
+        "relations": 619,
+        "hebrew_units": 541,
+        "french_units": 658,
+        "lexical_content_units": 249,
+        "lexical_content_translation": 248,
+        "translation": {
+          "relations": 448,
+          "hebrew_units": 459,
+          "french_units": 513,
+          "single_original_relations": 439
+        },
+        "contextual": {
+          "relations": 171,
+          "hebrew_units": 172,
+          "french_units": 189,
+          "single_original_relations": 170
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 19,
+      "additions": 3,
+      "review_blob": "cfe5d57ec904c9f1b1f965ce6d01db8ee32a9aee",
+      "draft_blob": "25d87657f64be52ed560bdf7ffb17304c289f21e",
+      "verses": 22,
+      "native_verses": 22,
+      "destination": "links/alignments/macula-lsg/jeremiah/014.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.15",
+      "blob": "1930061290157c826e28992ec01ca9490870d3e7",
+      "stats": {
+        "relations": 572,
+        "hebrew_units": 515,
+        "french_units": 628,
+        "lexical_content_units": 234,
+        "lexical_content_translation": 232,
+        "translation": {
+          "relations": 418,
+          "hebrew_units": 431,
+          "french_units": 473,
+          "single_original_relations": 406
+        },
+        "contextual": {
+          "relations": 154,
+          "hebrew_units": 154,
+          "french_units": 187,
+          "single_original_relations": 154
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 33,
+      "additions": 5,
+      "review_blob": "1b9daaeb783d158828f81f772dac23cc76447e4e",
+      "draft_blob": "f5a8e1fe0f5da74231ebf50c86bee7f4a952e0d6",
+      "verses": 21,
+      "native_verses": 21,
+      "destination": "links/alignments/macula-lsg/jeremiah/015.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.16",
+      "blob": "4d4efbc5de0576af139a1688949c72ddbea59c0d",
+      "stats": {
+        "relations": 655,
+        "hebrew_units": 585,
+        "french_units": 640,
+        "lexical_content_units": 244,
+        "lexical_content_translation": 241,
+        "translation": {
+          "relations": 462,
+          "hebrew_units": 472,
+          "french_units": 499,
+          "single_original_relations": 452
+        },
+        "contextual": {
+          "relations": 193,
+          "hebrew_units": 193,
+          "french_units": 197,
+          "single_original_relations": 193
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 30,
+      "additions": 2,
+      "review_blob": "224ba3216ee99b48ffd332fc0b5206adb199f93c",
+      "draft_blob": "413872e5da874085c1c4c0b42abf9b3153dd2418",
+      "verses": 21,
+      "native_verses": 21,
+      "destination": "links/alignments/macula-lsg/jeremiah/016.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.17",
+      "blob": "e2d94d2ef4f127e973b93e6924bedec29bbfa76b",
+      "stats": {
+        "relations": 736,
+        "hebrew_units": 621,
+        "french_units": 786,
+        "lexical_content_units": 311,
+        "lexical_content_translation": 308,
+        "translation": {
+          "relations": 518,
+          "hebrew_units": 523,
+          "french_units": 556,
+          "single_original_relations": 514
+        },
+        "contextual": {
+          "relations": 218,
+          "hebrew_units": 218,
+          "french_units": 259,
+          "single_original_relations": 218
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 32,
+      "additions": 2,
+      "review_blob": "2312f8ad5a18a1013a927fc4f1507a6a1f6d7571",
+      "draft_blob": "4f6f562206cf8343f3985c75f5a16c66e0435167",
+      "verses": 27,
+      "native_verses": 27,
+      "destination": "links/alignments/macula-lsg/jeremiah/017.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.18",
+      "blob": "7a4810eda10c5c9e1b22198ddfa55ca8b345c50f",
+      "stats": {
+        "relations": 558,
+        "hebrew_units": 506,
+        "french_units": 581,
+        "lexical_content_units": 246,
+        "lexical_content_translation": 242,
+        "translation": {
+          "relations": 411,
+          "hebrew_units": 421,
+          "french_units": 445,
+          "single_original_relations": 401
+        },
+        "contextual": {
+          "relations": 147,
+          "hebrew_units": 147,
+          "french_units": 172,
+          "single_original_relations": 147
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 26,
+      "additions": 7,
+      "review_blob": "7fb03136abbb0451d6e8e92e507642b48b6c2eab",
+      "draft_blob": "2d1048de81d2b4c7bffb69b257aedb04be3b3616",
+      "verses": 23,
+      "native_verses": 23,
+      "destination": "links/alignments/macula-lsg/jeremiah/018.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.19",
+      "blob": "13d3aecd64e1ac4f0a67eb598dd929a7b450e71c",
+      "stats": {
+        "relations": 504,
+        "hebrew_units": 442,
+        "french_units": 508,
+        "lexical_content_units": 211,
+        "lexical_content_translation": 209,
+        "translation": {
+          "relations": 344,
+          "hebrew_units": 350,
+          "french_units": 377,
+          "single_original_relations": 338
+        },
+        "contextual": {
+          "relations": 160,
+          "hebrew_units": 159,
+          "french_units": 175,
+          "single_original_relations": 160
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 17,
+      "additions": 5,
+      "review_blob": "2c3589e338b261cb652dc031ee8d20fc5df90445",
+      "draft_blob": "df8fcab522887ee5c3c6d90ce79dc1a9ee472b52",
+      "verses": 15,
+      "native_verses": 15,
+      "destination": "links/alignments/macula-lsg/jeremiah/019.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.20",
+      "blob": "7812201eaabc8526a17819840f3890d70bdbca28",
+      "stats": {
+        "relations": 529,
+        "hebrew_units": 453,
+        "french_units": 555,
+        "lexical_content_units": 227,
+        "lexical_content_translation": 222,
+        "translation": {
+          "relations": 363,
+          "hebrew_units": 370,
+          "french_units": 392,
+          "single_original_relations": 357
+        },
+        "contextual": {
+          "relations": 166,
+          "hebrew_units": 166,
+          "french_units": 197,
+          "single_original_relations": 166
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 21,
+      "additions": 0,
+      "review_blob": "0e7d31a623b9cd11126f15a1156db972ca55d9b8",
+      "draft_blob": "36ed6b7dbd35f3e6700295d7467447d880c31bb8",
+      "verses": 18,
+      "native_verses": 18,
+      "destination": "links/alignments/macula-lsg/jeremiah/020.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.21",
+      "blob": "1acb571db824f33377d3095fad9c196748cb3cf8",
+      "stats": {
+        "relations": 436,
+        "hebrew_units": 404,
+        "french_units": 440,
+        "lexical_content_units": 182,
+        "lexical_content_translation": 180,
+        "translation": {
+          "relations": 324,
+          "hebrew_units": 329,
+          "french_units": 351,
+          "single_original_relations": 319
+        },
+        "contextual": {
+          "relations": 112,
+          "hebrew_units": 112,
+          "french_units": 125,
+          "single_original_relations": 112
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 21,
+      "additions": 2,
+      "review_blob": "03858f22887ab476c487f74d75016e6f105e0aab",
+      "draft_blob": "bce10617e3c986bbddbdcfea130d269a796bd0cd",
+      "verses": 14,
+      "native_verses": 14,
+      "destination": "links/alignments/macula-lsg/jeremiah/021.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.22",
+      "blob": "26d405b4edef637765c752f758619544a1c73be4",
+      "stats": {
+        "relations": 775,
+        "hebrew_units": 690,
+        "french_units": 798,
+        "lexical_content_units": 335,
+        "lexical_content_translation": 328,
+        "translation": {
+          "relations": 548,
+          "hebrew_units": 558,
+          "french_units": 614,
+          "single_original_relations": 538
+        },
+        "contextual": {
+          "relations": 227,
+          "hebrew_units": 227,
+          "french_units": 242,
+          "single_original_relations": 227
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 33,
+      "additions": 0,
+      "review_blob": "3ac0775055ae084ae828d6c4a62d212f1f043928",
+      "draft_blob": "c4e288f6c0c8706924b44833050c49916a63e008",
+      "verses": 30,
+      "native_verses": 30,
+      "destination": "links/alignments/macula-lsg/jeremiah/022.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.23",
+      "blob": "79252a9eadd301be064417e1c1c96388fe652566",
+      "stats": {
+        "relations": 1016,
+        "hebrew_units": 915,
+        "french_units": 1074,
+        "lexical_content_units": 450,
+        "lexical_content_translation": 442,
+        "translation": {
+          "relations": 747,
+          "hebrew_units": 784,
+          "french_units": 822,
+          "single_original_relations": 710
+        },
+        "contextual": {
+          "relations": 269,
+          "hebrew_units": 273,
+          "french_units": 307,
+          "single_original_relations": 265
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 47,
+      "additions": 0,
+      "review_blob": "744a5470572e7c62eab0419411b04ecd9ada79e3",
+      "draft_blob": "684cb517afe31b59de2e7b234132137dea7ddeea",
+      "verses": 40,
+      "native_verses": 40,
+      "destination": "links/alignments/macula-lsg/jeremiah/023.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.24",
+      "blob": "b460c9d03927febfd4f4b69db6a06f36daba529c",
+      "stats": {
+        "relations": 321,
+        "hebrew_units": 290,
+        "french_units": 316,
+        "lexical_content_units": 134,
+        "lexical_content_translation": 132,
+        "translation": {
+          "relations": 225,
+          "hebrew_units": 228,
+          "french_units": 244,
+          "single_original_relations": 222
+        },
+        "contextual": {
+          "relations": 96,
+          "hebrew_units": 96,
+          "french_units": 106,
+          "single_original_relations": 96
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 18,
+      "additions": 0,
+      "review_blob": "9ac9de62aa2ad749dcb1c5b33b01faf88e2f9268",
+      "draft_blob": "0f6907c69e0b24f194ecdc0f963654a8e4ca46d3",
+      "verses": 10,
+      "native_verses": 10,
+      "destination": "links/alignments/macula-lsg/jeremiah/024.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.25",
+      "blob": "009c801c9aeb49ff9966e28055314f0ab820c0ef",
+      "stats": {
+        "relations": 985,
+        "hebrew_units": 925,
+        "french_units": 1020,
+        "lexical_content_units": 446,
+        "lexical_content_translation": 441,
+        "translation": {
+          "relations": 704,
+          "hebrew_units": 723,
+          "french_units": 757,
+          "single_original_relations": 685
+        },
+        "contextual": {
+          "relations": 281,
+          "hebrew_units": 285,
+          "french_units": 319,
+          "single_original_relations": 277
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 63,
+      "additions": 7,
+      "review_blob": "02d0fba46f456bd949e65a92d5faca610376cb91",
+      "draft_blob": "92f3d33476f986ef3ee460526dd956874a12b1a7",
+      "verses": 38,
+      "native_verses": 38,
+      "destination": "links/alignments/macula-lsg/jeremiah/025.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.26",
+      "blob": "56f39b2cc6f7b207233b0895ce3601a9d118b27e",
+      "stats": {
+        "relations": 715,
+        "hebrew_units": 673,
+        "french_units": 696,
+        "lexical_content_units": 325,
+        "lexical_content_translation": 320,
+        "translation": {
+          "relations": 520,
+          "hebrew_units": 538,
+          "french_units": 557,
+          "single_original_relations": 502
+        },
+        "contextual": {
+          "relations": 195,
+          "hebrew_units": 198,
+          "french_units": 201,
+          "single_original_relations": 192
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 27,
+      "additions": 4,
+      "review_blob": "dab361d30d8eb93393b36c14a5ab0a29719d4fbd",
+      "draft_blob": "b097b204a3262fb2682af480e5a90582205d2a6d",
+      "verses": 24,
+      "native_verses": 24,
+      "destination": "links/alignments/macula-lsg/jeremiah/026.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.27",
+      "blob": "72ceddf59c7d6f2a955226e0d196d7a191e19824",
+      "stats": {
+        "relations": 679,
+        "hebrew_units": 642,
+        "french_units": 684,
+        "lexical_content_units": 286,
+        "lexical_content_translation": 280,
+        "translation": {
+          "relations": 493,
+          "hebrew_units": 515,
+          "french_units": 535,
+          "single_original_relations": 472
+        },
+        "contextual": {
+          "relations": 186,
+          "hebrew_units": 190,
+          "french_units": 195,
+          "single_original_relations": 182
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 33,
+      "additions": 1,
+      "review_blob": "68dc8f3a7867c1522ca37e2733e7763e2ed6ae9a",
+      "draft_blob": "f1ebc6bc59df65e1feeaf7e08d99527b80673322",
+      "verses": 22,
+      "native_verses": 22,
+      "destination": "links/alignments/macula-lsg/jeremiah/027.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.28",
+      "blob": "04115d52d40581fa25c3852e3bcb293b6fb965c7",
+      "stats": {
+        "relations": 470,
+        "hebrew_units": 442,
+        "french_units": 478,
+        "lexical_content_units": 239,
+        "lexical_content_translation": 230,
+        "translation": {
+          "relations": 349,
+          "hebrew_units": 364,
+          "french_units": 372,
+          "single_original_relations": 337
+        },
+        "contextual": {
+          "relations": 121,
+          "hebrew_units": 120,
+          "french_units": 127,
+          "single_original_relations": 121
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 23,
+      "additions": 0,
+      "review_blob": "68fea8f9ea34e4ecb595060422c053642f21703b",
+      "draft_blob": "05331073e428fb1a5a25f0af36b18e5522a78527",
+      "verses": 17,
+      "native_verses": 17,
+      "destination": "links/alignments/macula-lsg/jeremiah/028.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.29",
+      "blob": "f7a308e7d64f5911793b5c1a9e302cc747ee6787",
+      "stats": {
+        "relations": 872,
+        "hebrew_units": 813,
+        "french_units": 907,
+        "lexical_content_units": 385,
+        "lexical_content_translation": 377,
+        "translation": {
+          "relations": 658,
+          "hebrew_units": 679,
+          "french_units": 722,
+          "single_original_relations": 637
+        },
+        "contextual": {
+          "relations": 214,
+          "hebrew_units": 216,
+          "french_units": 240,
+          "single_original_relations": 209
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 47,
+      "additions": 6,
+      "review_blob": "98149daf78196c122510262ef96c409058e62f0c",
+      "draft_blob": "dcc21e52df100574bf4091201121641323fc17c0",
+      "verses": 32,
+      "native_verses": 32,
+      "destination": "links/alignments/macula-lsg/jeremiah/029.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.30",
+      "blob": "c93bcb63931502c02d6a01aab9d1f2e6e5ee9d9a",
+      "stats": {
+        "relations": 534,
+        "hebrew_units": 510,
+        "french_units": 595,
+        "lexical_content_units": 243,
+        "lexical_content_translation": 239,
+        "translation": {
+          "relations": 407,
+          "hebrew_units": 427,
+          "french_units": 474,
+          "single_original_relations": 387
+        },
+        "contextual": {
+          "relations": 127,
+          "hebrew_units": 130,
+          "french_units": 145,
+          "single_original_relations": 124
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 42,
+      "additions": 1,
+      "review_blob": "6186c03ddb4bddf7eed7764c37f83b2b077e660b",
+      "draft_blob": "67e88500d798c4749df14677f91b23e6b714170c",
+      "verses": 24,
+      "native_verses": 24,
+      "destination": "links/alignments/macula-lsg/jeremiah/030.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.31",
+      "blob": "4014bc67d44ae754f837229fc6fe9383b4d3cc5e",
+      "stats": {
+        "relations": 971,
+        "hebrew_units": 913,
+        "french_units": 1092,
+        "lexical_content_units": 497,
+        "lexical_content_translation": 491,
+        "translation": {
+          "relations": 758,
+          "hebrew_units": 789,
+          "french_units": 870,
+          "single_original_relations": 731
+        },
+        "contextual": {
+          "relations": 213,
+          "hebrew_units": 213,
+          "french_units": 249,
+          "single_original_relations": 213
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 78,
+      "additions": 3,
+      "review_blob": "93298fa699fd052899dacd02eeb86d887570e388",
+      "draft_blob": "4ad9b2cea7cc0850925ac154f300bc52351fcf1b",
+      "verses": 40,
+      "native_verses": 40,
+      "destination": "links/alignments/macula-lsg/jeremiah/031.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.32",
+      "blob": "1f428719a7c90bcda7dd7c5ef446d1a93a6cc336",
+      "stats": {
+        "relations": 1184,
+        "hebrew_units": 1213,
+        "french_units": 1312,
+        "lexical_content_units": 542,
+        "lexical_content_translation": 533,
+        "translation": {
+          "relations": 913,
+          "hebrew_units": 958,
+          "french_units": 997,
+          "single_original_relations": 870
+        },
+        "contextual": {
+          "relations": 271,
+          "hebrew_units": 274,
+          "french_units": 340,
+          "single_original_relations": 268
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 176,
+      "additions": 4,
+      "review_blob": "de68a0e3ae4f1045d508750acb3edc7a204744d1",
+      "draft_blob": "239c9ef471027bb039a0e1423a785aa1744630d6",
+      "verses": 44,
+      "native_verses": 44,
+      "destination": "links/alignments/macula-lsg/jeremiah/032.json",
+      "threshold_exception": false
+    }
+  ],
+  "limitations": [
+    "Same-editor production and projection checks only; not an independent semantic audit. Coverage is not semantic accuracy.",
+    "No exact upstream raw-source validation or UBS dictionary sense certification.",
+    "No automated test suite execution, merge, or publication."
+  ]
+}

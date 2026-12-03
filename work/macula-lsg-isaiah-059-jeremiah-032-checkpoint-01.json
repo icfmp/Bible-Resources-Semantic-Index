@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "reconstruction_candidates_complete",
+  "status": "reconstruction_integrated_editorial_acceptance_pending",
   "cohort": "Isa.59–Jer.32",
   "source_ref": "8bfbbe402ba1d5151355fe6368f93fcea8f5ebab",
   "source_inventory": {
@@ -257,7 +257,8 @@
     "Connector reconstruction: Jeremiah 25–27 candidates created, fetched back and checked against inventories and recorded statistics. No final ledger tree integrated. Next Jer.28.",
     "Connector reconstruction: Jeremiah 28–30 candidates created, fetched back and checked against inventories and recorded statistics. No final ledger tree integrated. Next Jer.31.",
     "Connector reconstruction: Jeremiah 31–32 candidates created, fetched back and checked against inventories and recorded statistics. All 40 candidates reconstructed; final ledger tree integration pending.",
-    "Post-reconstruction editorial spot-check corrected Jer.32.35 article/construct attachment. Amended review and candidate preserved separately; lexical coverage unchanged. Active group 14 amended receipt supersedes original."
+    "Post-reconstruction editorial spot-check corrected Jer.32.35 article/construct attachment. Amended review and candidate preserved separately; lexical coverage unchanged. Active group 14 amended receipt supersedes original.",
+    "All 40 candidate ledger blobs integrated atomically with the final reconstruction receipt. Same-editor production evidence and source-projection checks; editorial acceptance pending, not independent or publication validation."
   ],
   "manual_verses": 974,
   "next_review": null,
@@ -500,5 +501,9 @@
       "path": "work/macula-lsg-jeremiah-032-compact-review-amendment-01.json",
       "group_receipt_blob": "ab27c41bbb0f293b67daa21a616aa0a976f3b76c"
     }
-  ]
+  ],
+  "reconstruction_receipt": {
+    "path": "work/macula-lsg-isaiah-059-jeremiah-032-reconstruction-01.json",
+    "sha": "6e1834aff0dead486abae3b348d018cb950f169d"
+  }
 }
