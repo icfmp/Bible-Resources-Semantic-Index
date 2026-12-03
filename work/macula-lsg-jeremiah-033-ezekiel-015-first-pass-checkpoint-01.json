@@ -12,7 +12,7 @@
   },
   "previous_complete_checkpoint": "0a81a0facc4da4eae44c1d14d1ca691457bd4694",
   "previous_session_head": "578d943dbf0ce94dce4b8d5d9786b24554d0c9fb",
-  "draft_head": "7acdc7030b5fc964bde6e963545088cd7ab74ea1",
+  "draft_head": "6884e371e97213533c2d9a3830ba0083db1eda7b",
   "drafts": [
     {
       "scope": "Jer.33",
@@ -438,28 +438,113 @@
         "translated": 116,
         "duplicate_relations": 0
       }
+    },
+    {
+      "scope": "Ezek.1",
+      "path": "work/macula-lsg-ezekiel-001-compact-manual-01.json",
+      "sha": "79b54cdba9e3a97ab2f457da4b9cf861b6b9cb2d",
+      "status": "draft_rows_complete_below_lexical_threshold",
+      "totals": {
+        "native_verses": 28,
+        "hebrew_units": 654,
+        "french_units": 736,
+        "manual_relations": 669,
+        "uncovered_hebrew_ordinals": 49,
+        "uncovered_french_ordinals": 8,
+        "lexical": 321,
+        "translated": 300,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Ezek.2",
+      "path": "work/macula-lsg-ezekiel-002-compact-manual-01.json",
+      "sha": "e67634831f33c86697d71c3d5b72c4815fa58385",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 10,
+        "hebrew_units": 232,
+        "french_units": 257,
+        "manual_relations": 235,
+        "uncovered_hebrew_ordinals": 15,
+        "uncovered_french_ordinals": 0,
+        "lexical": 91,
+        "translated": 91,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Ezek.3",
+      "path": "work/macula-lsg-ezekiel-003-compact-manual-01.json",
+      "sha": "2038451bfc7acee47e2c640e16c9b8cdadac76a6",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 27,
+        "hebrew_units": 637,
+        "french_units": 704,
+        "manual_relations": 654,
+        "uncovered_hebrew_ordinals": 57,
+        "uncovered_french_ordinals": 4,
+        "lexical": 295,
+        "translated": 286,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Ezek.4",
+      "path": "work/macula-lsg-ezekiel-004-compact-manual-01.json",
+      "sha": "8cc0f2199de5763f649298f8c5746217bf786d9c",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 418,
+        "french_units": 438,
+        "manual_relations": 420,
+        "uncovered_hebrew_ordinals": 65,
+        "uncovered_french_ordinals": 1,
+        "lexical": 194,
+        "translated": 192,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "scope": "Ezek.5",
+      "path": "work/macula-lsg-ezekiel-005-compact-manual-01.json",
+      "sha": "e5a1047002b7e4c01dfe2598d3b47971cf21d92a",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 479,
+        "french_units": 548,
+        "manual_relations": 509,
+        "uncovered_hebrew_ordinals": 42,
+        "uncovered_french_ordinals": 2,
+        "lexical": 209,
+        "translated": 208,
+        "duplicate_relations": 0
+      }
     }
   ],
   "totals": {
-    "native_verses": 689,
-    "hebrew_units": 15652,
-    "french_units": 18479,
-    "manual_relations": 16921,
-    "uncovered_hebrew_ordinals": 996,
-    "uncovered_french_ordinals": 120,
-    "lexical": 8134,
-    "translated": 7979,
+    "native_verses": 788,
+    "hebrew_units": 18072,
+    "french_units": 21162,
+    "manual_relations": 19408,
+    "uncovered_hebrew_ordinals": 1224,
+    "uncovered_french_ordinals": 135,
+    "lexical": 9244,
+    "translated": 9056,
     "duplicate_relations": 0
   },
   "session_totals": {
-    "native_verses": 154,
-    "hebrew_units": 2303,
-    "french_units": 3224,
-    "manual_relations": 2700,
-    "uncovered_hebrew_ordinals": 89,
-    "uncovered_french_ordinals": 18,
-    "lexical": 1279,
-    "translated": 1265,
+    "native_verses": 253,
+    "hebrew_units": 4723,
+    "french_units": 5907,
+    "manual_relations": 5187,
+    "uncovered_hebrew_ordinals": 317,
+    "uncovered_french_ordinals": 33,
+    "lexical": 2389,
+    "translated": 2342,
     "duplicate_relations": 0
   },
   "boundary_blockers": [
@@ -514,16 +599,17 @@
       "reason": "The final native clause of Jeremiah 38:28 opens LSG 39:1. One native verse is split between two canonical French chapters. The maintained chapter ledger contract does not yet support this representation. Keep the affected pair pending; implement and validate generic cross-target-chapter native segments before acceptance."
     }
   ],
-  "draft_chapters_with_all_rows": 25,
-  "draft_chapters_without_known_routing_blocker": 23,
+  "draft_chapters_with_all_rows": 30,
+  "draft_chapters_without_known_routing_blocker": 28,
   "review_chapters": 0,
   "reconstructed_chapters": 0,
-  "next_manual": "Ezek.1.1",
+  "next_manual": "Ezek.6.1",
   "notes": [
-    "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass."
+    "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass.",
+    "Lamentations 3:22 native first-person-plural verb differs from LSG predication; Ezekiel 3:9 second native prohibition lacks explicit LSG clause. Do not silently harmonize or inflate coverage."
   ],
   "remaining_source_preflight": {
-    "status": "Lamentations source paths, verse counts and verse content routing verified by first-pass drafts; Ezekiel chapter inventory pending.",
+    "status": "Lamentations 1–5 and Ezekiel 1–5 source paths, verse counts and verse content routing compared in first-pass drafts; Ezekiel 6–15 chapter inventory pending.",
     "chapters": [
       {
         "scope": "Lam.1",
@@ -566,5 +652,13 @@
         "count_status": "equal counts; content routing unverified"
       }
     ]
-  }
+  },
+  "lexical_threshold_blockers": [
+    {
+      "scope": "Ezek.1",
+      "translated": 300,
+      "lexical": 321,
+      "status": "below 95% provisional; investigate missing/condensed material and relation choices during review; no exception approved"
+    }
+  ]
 }
