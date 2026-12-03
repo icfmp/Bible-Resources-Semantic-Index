@@ -822,7 +822,7 @@
   ],
   "draft_chapters_with_all_rows": 40,
   "draft_chapters_without_known_routing_blocker": 38,
-  "review_chapters": 10,
+  "review_chapters": 11,
   "reconstructed_chapters": 0,
   "next_manual": null,
   "notes": [
@@ -835,7 +835,8 @@
     "Jer 37 critical review recorded; explicit target temporal encore and volitional voulut retained as additions, native deictic from there in 37:12 documented as omission, repeated king in 37:17 implicit.",
     "Jer 38–39 all verses critically reread, but neither chapter can satisfy complete inventory until cross-target-chapter representation is implemented. Inspected maintained route_inventory, make_plan and decode in macula_lsg_cohort.py: one target chapter per native verse; no cross-chapter syntax. Proposed editorial correspondences saved separately, not counted as encoded relations. Continue unaffected reviews, retain both blocked scopes for resolution; no schema change.",
     "Jer 40–41 critically reread with explicit source omissions and target expansions, including Jer 41:7 and 41:16; no remaining ordinal residuals in those chapters. Jer 41 lexical coverage is 269/282 (95.39%).",
-    "Jer 42 critically reread with chapter-wide ordinal inventory check for the 13–14 cross-verse restructuring. No ordinal residuals; lexical coverage 263/276. No change to source or schema."
+    "Jer 42 critically reread with chapter-wide ordinal inventory check for the 13–14 cross-verse restructuring. No ordinal residuals; lexical coverage 263/276. No change to source or schema.",
+    "Jer 43 critically reread: French explicit command formula 43:4 and names/referents 43:10,12 documented as additions; no ordinal residuals; lexical coverage 181/185. No source changes."
   ],
   "remaining_source_preflight": {
     "status": "All 40 chapter drafts have source projections and row inventories; Jer 38–39 cross-target-chapter fragment routing remains unresolved.",
@@ -855,7 +856,7 @@
       "status": "below 95% provisional; review required; no exception approved"
     }
   ],
-  "next_review": "Jer.43.1",
+  "next_review": "Jer.44.1",
   "first_pass_freeze": {
     "status": "all draft rows recorded; frozen for critical second pass, not accepted or reconstructed; known routing and threshold blockers remain",
     "draft_head": "44704142b04892e1041c43e48488026bb34f6990",
@@ -1071,21 +1072,41 @@
         "lexical": 276,
         "translated": 263
       }
+    },
+    {
+      "scope": "Jer.43",
+      "path": "work/macula-lsg-jeremiah-043-compact-review-01.json",
+      "sha": "071b326bf74f814c7908bc6811b8b4779fda24c3",
+      "status": "second_pass_partial_cohort",
+      "reviewed": 13,
+      "corrected": 13,
+      "totals": {
+        "native_verses": 13,
+        "hebrew_units": 358,
+        "french_units": 390,
+        "manual_relations": 376,
+        "omitted_hebrew": 41,
+        "added_french": 8,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 185,
+        "translated": 181
+      }
     }
   ],
-  "review_verses": 222,
+  "review_verses": 235,
   "review_totals": {
-    "native_verses": 222,
-    "hebrew_units": 6305,
-    "french_units": 6845,
-    "manual_relations": 6483,
-    "omitted_hebrew": 443,
-    "added_french": 26,
+    "native_verses": 235,
+    "hebrew_units": 6663,
+    "french_units": 7235,
+    "manual_relations": 6859,
+    "omitted_hebrew": 484,
+    "added_french": 34,
     "uncovered_hebrew_ordinals": 6,
     "uncovered_french_ordinals": 4,
-    "lexical": 3092,
-    "translated": 3020
+    "lexical": 3277,
+    "translated": 3201
   },
-  "review_head": "a11bca6473858b58ba0fec9c1b4fc0f411c0dfe8",
-  "review_chapters_without_known_routing_blocker": 8
+  "review_head": "201c464e1b52e933189b1e12de8fd5493eb96ccb",
+  "review_chapters_without_known_routing_blocker": 9
 }
