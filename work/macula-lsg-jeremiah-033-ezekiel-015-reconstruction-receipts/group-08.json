@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "status": "connector_reconstructed_projection_checks_only",
+  "first_pass_commit": "44704142b04892e1041c43e48488026bb34f6990",
+  "second_pass_commit": "c1257b74c9fa4486358570f23318493811e41dce",
+  "source_ref": "44704142b04892e1041c43e48488026bb34f6990",
+  "source_manifest_blobs": {
+    "lsg": "0e7b8faa225922d391446bb3ad5bcc44744ca971",
+    "macula": "224af2905118fb54adec439f3882347bda01580d"
+  },
+  "chapters": [
+    {
+      "scope": "Lam.4",
+      "path": "links/alignments/macula-lsg/lamentations/004.json",
+      "sha": "2a2b21a56fd8afcad6d1e27c6764d319167aa9ce",
+      "statistics": {
+        "relations": 436,
+        "hebrew_units": 373,
+        "french_units": 539,
+        "lexical_content_units": 221,
+        "lexical_content_translation": 214,
+        "translation": {
+          "relations": 323,
+          "hebrew_units": 326,
+          "french_units": 392,
+          "single_original_relations": 320
+        },
+        "contextual": {
+          "relations": 113,
+          "hebrew_units": 114,
+          "french_units": 154,
+          "single_original_relations": 112
+        }
+      },
+      "native_verses": 22,
+      "verses": 22,
+      "explicit_omissions": 20,
+      "explicit_additions": 2,
+      "draft_blob": "40d90336f539e9f1ed414c81fb7bc3ce1c1d16ba",
+      "review_blob": "ae3bb7e44b0d51c0bfe17a9b4c2302cc581e944b",
+      "source_projection_blobs": {
+        "macula": "853a58fd75ff86be2f71ba13acba2bd3d0c7be86",
+        "lsg": "447deb0729eda163f6304250769656aab30ad9cf"
+      }
+    },
+    {
+      "scope": "Lam.5",
+      "path": "links/alignments/macula-lsg/lamentations/005.json",
+      "sha": "bc3f934ea6c917bbe7dfc72f696b9f7fa67ec3f5",
+      "statistics": {
+        "relations": 250,
+        "hebrew_units": 215,
+        "french_units": 294,
+        "lexical_content_units": 116,
+        "lexical_content_translation": 115,
+        "translation": {
+          "relations": 182,
+          "hebrew_units": 188,
+          "french_units": 216,
+          "single_original_relations": 177
+        },
+        "contextual": {
+          "relations": 68,
+          "hebrew_units": 72,
+          "french_units": 78,
+          "single_original_relations": 64
+        }
+      },
+      "native_verses": 22,
+      "verses": 22,
+      "explicit_omissions": 8,
+      "explicit_additions": 6,
+      "draft_blob": "0abc59deecfff078d66f9b2707d510eb92656386",
+      "review_blob": "eb9af5aea35dd6cc94ddcdcc3ed380d086c76ab6",
+      "source_projection_blobs": {
+        "macula": "df5fcc48f289cdaa0b1d0b9b029051806c099ca4",
+        "lsg": "f4524cdf4c8aa3a03286f43e9e78ce4d0ecbae34"
+      }
+    }
+  ],
+  "proof": {
+    "ledger_blobs_fetched_back": true,
+    "uncovered_native": 0,
+    "uncovered_french": 0
+  },
+  "limitations": "Connector projection inventory and review statistics checked, staged blobs fetched back. No CLI/raw source validation, independent certification, acceptance or publication."
+}
