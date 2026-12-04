@@ -786,7 +786,7 @@
   },
   "progress": {
     "first_pass_complete": 40,
-    "second_pass_complete": 8,
+    "second_pass_complete": 10,
     "reconstructed": 0,
     "accepted": 0
   },
@@ -799,7 +799,7 @@
     "All 40 native chapter drafts complete and frozen. Daniel 2–7 target verse references checked for unique and complete expected coverage, including 3/4 and 5/6 boundary shifts. Full source-pin and canonical target chapter gate recomputation pending. Aramaic H/A language tags remain in source projections; Python adapter execution not verified. Critical second pass and full cohort plan/reconstruction still pending.",
     "Second-pass review decisions for Ezekiel 16–19 pinned to frozen first-pass blobs and projection hashes, with zero unaccounted occurrences under connector-side inventory checks. Formal cohort plan/draft digest binding, canonical target gate, CLI execution and reconstruction pending. No acceptance. Review files are editorial deltas, not CLI-ready envelopes."
   ],
-  "next_review_reference": "Ezek.24.1",
+  "next_review_reference": "Ezek.26.1",
   "reviews": [
     {
       "scope": "Ezek.16",
@@ -928,17 +928,49 @@
         "unaccounted_french": 0
       },
       "corrected": 40
+    },
+    {
+      "scope": "Ezek.24",
+      "path": "work/macula-lsg-ezekiel-024-review-01.json",
+      "sha": "b215f8df9677c835c37b39a32859dc2e45de71a4",
+      "totals": {
+        "native_verses": 27,
+        "lexical": 275,
+        "translated": 272,
+        "relations": 662,
+        "omissions": 33,
+        "additions": 10,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "corrected": 25
+    },
+    {
+      "scope": "Ezek.25",
+      "path": "work/macula-lsg-ezekiel-025-review-01.json",
+      "sha": "c9cfbabdbf5975b330b5c338c1345b55828692b2",
+      "totals": {
+        "native_verses": 17,
+        "lexical": 204,
+        "translated": 197,
+        "relations": 445,
+        "omissions": 26,
+        "additions": 6,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "corrected": 16
     }
   ],
   "review_totals": {
-    "native_verses": 294,
-    "lexical": 3130,
-    "translated": 3074,
-    "relations": 7413,
-    "omissions": 416,
-    "additions": 70,
+    "native_verses": 338,
+    "lexical": 3609,
+    "translated": 3543,
+    "relations": 8520,
+    "omissions": 475,
+    "additions": 86,
     "unaccounted_native": 0,
     "unaccounted_french": 0
   },
-  "review_head": "42a0788f135520c79c8044b3db356751ad6aad5a"
+  "review_head": "6149a66795f0959b65298d1490079f419aef34f1"
 }
