@@ -1,0 +1,1761 @@
+{
+  "schema_version": 1,
+  "cohort": {
+    "target_count": 40,
+    "planned_scopes": [
+      "Jer.33-52",
+      "Lam.1-5",
+      "Ezek.1-15"
+    ],
+    "scope_status": "provisional canonical cohort scope chosen to retain previous 40-chapter production cadence; full source and routing preflight not completed"
+  },
+  "chapters": 40,
+  "first_pass_commit": "44704142b04892e1041c43e48488026bb34f6990",
+  "second_pass_commit": "70e9a468d7f037c09b25065873acf8f0c91eae59",
+  "source_ref": "44704142b04892e1041c43e48488026bb34f6990",
+  "source_inventory_path": "work/macula-lsg-jeremiah-033-ezekiel-015-source-inventory-01.json",
+  "routing_input_path": "work/macula-lsg-jeremiah-033-ezekiel-015-routing-01.json",
+  "source_manifest_blobs": {
+    "macula": "224af2905118fb54adec439f3882347bda01580d",
+    "lsg": "0e7b8faa225922d391446bb3ad5bcc44744ca971"
+  },
+  "method": "Connector-only reconstruction from pinned source projections, frozen first-pass rows, active second-pass reviews and recorded amendments. Every candidate blob read back; reviewed statistics and complete projected inventories reconciled across 40 chapters. Jeremiah boundary split explicitly accounted for, with no duplicated native IDs across its pair. No CLI/raw-source execution or independent certification.",
+  "group_receipts": [
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-boundary-38-39.json",
+      "sha": "835fd8e280c3eaf2fa4e5af6d0881c84380d6813",
+      "chapters": [
+        "Jer.38",
+        "Jer.39"
+      ]
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-01.json",
+      "sha": "f93f31f562ed9e9148a0d10fced3336d5c2d48a8",
+      "chapters": [
+        "Jer.33",
+        "Jer.34"
+      ]
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-02.json",
+      "sha": "a79027b542e2ee484ae49a762138c7c23162f5dc",
+      "chapters": [
+        "Jer.35",
+        "Jer.36",
+        "Jer.37"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-03.json",
+      "sha": "c78bd35b2368dd91e43a71bbb19fb03670758d24",
+      "chapters": [
+        "Jer.40",
+        "Jer.41",
+        "Jer.42",
+        "Jer.43"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-04.json",
+      "sha": "569900a857d842fe448b76b824ebea93419cb4d7",
+      "chapters": [
+        "Jer.44",
+        "Jer.45",
+        "Jer.46"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-05.json",
+      "sha": "2fbf4472f5c773c1a5afd7481be3892a0f086bf7",
+      "chapters": [
+        "Jer.47",
+        "Jer.48",
+        "Jer.49"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-06.json",
+      "sha": "434035f465cd7aea89ce3b92d684d0e4e9c6985a",
+      "chapters": [
+        "Jer.50",
+        "Jer.51",
+        "Jer.52"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-07.json",
+      "sha": "cbc50611c41dfe01e832970c09b6bad5afef9c3e",
+      "chapters": [
+        "Lam.1",
+        "Lam.2",
+        "Lam.3"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-08.json",
+      "sha": "519f6ae52c3f63329a0be9195858e398641775a6",
+      "chapters": [
+        "Lam.4",
+        "Lam.5"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-09.json",
+      "sha": "8aa2cc745d7ec6e830559e9f1afed3f7591c0c7d",
+      "chapters": [
+        "Ezek.1",
+        "Ezek.2",
+        "Ezek.3"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-10.json",
+      "sha": "faae2364db7c1f1b2e37a95839b8aa4c6bbae152",
+      "chapters": [
+        "Ezek.4",
+        "Ezek.5",
+        "Ezek.6"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-11.json",
+      "sha": "ca8bc672fa7c03fc66fc5baa514861b54f7f0249",
+      "chapters": [
+        "Ezek.7",
+        "Ezek.8",
+        "Ezek.9"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-12.json",
+      "sha": "f09663ef66593d27e039277c7991a71b0d6f026f",
+      "chapters": [
+        "Ezek.10",
+        "Ezek.11",
+        "Ezek.12"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-13.json",
+      "sha": "bd88d8f93f6dd31f66e9fe407c558c45795de891",
+      "chapters": [
+        "Ezek.13",
+        "Ezek.14",
+        "Ezek.15"
+      ],
+      "readback_verified": true
+    }
+  ],
+  "amendments": [
+    {
+      "scope": "Ezek.1",
+      "previous_path": "work/macula-lsg-ezekiel-001-compact-review-01.json",
+      "previous_sha": "63330d945fab865a76602761af6ecfeedcd6c7a9",
+      "path": "work/macula-lsg-ezekiel-001-compact-review-02.json",
+      "sha": "9b82cf02364212f1a2b1eb67fb748d2dc7d80f5d",
+      "amended_references": [
+        "Ezek.1.4",
+        "Ezek.1.26"
+      ],
+      "previous_totals": {
+        "native_verses": 28,
+        "hebrew_units": 654,
+        "french_units": 736,
+        "manual_relations": 655,
+        "omitted_hebrew": 56,
+        "added_french": 9,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 321,
+        "translated": 304
+      },
+      "totals": {
+        "native_verses": 28,
+        "hebrew_units": 654,
+        "french_units": 736,
+        "manual_relations": 654,
+        "omitted_hebrew": 56,
+        "added_french": 9,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 321,
+        "translated": 306
+      }
+    },
+    {
+      "scope": "Ezek.3",
+      "previous_path": "work/macula-lsg-ezekiel-003-compact-review-01.json",
+      "previous_sha": "be2e5b413d6af7a7cadc0e41cea72b2179f7d49b",
+      "path": "work/macula-lsg-ezekiel-003-compact-review-02.json",
+      "sha": "45675a54da98c33f533a9f6772c40dd3d9b8a558",
+      "amended_references": [
+        "Ezek.3.16"
+      ],
+      "previous_totals": {
+        "native_verses": 27,
+        "hebrew_units": 637,
+        "french_units": 704,
+        "manual_relations": 659,
+        "omitted_hebrew": 56,
+        "added_french": 5,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 295,
+        "translated": 279
+      },
+      "totals": {
+        "native_verses": 27,
+        "hebrew_units": 637,
+        "french_units": 704,
+        "manual_relations": 661,
+        "omitted_hebrew": 56,
+        "added_french": 5,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 295,
+        "translated": 280
+      }
+    },
+    {
+      "scope": "Ezek.9",
+      "previous_path": "work/macula-lsg-ezekiel-009-compact-review-01.json",
+      "previous_sha": "23d65b12f264a32a6c2df6a13932d48a25cac688",
+      "path": "work/macula-lsg-ezekiel-009-compact-review-02.json",
+      "sha": "466f8795393206cc48b9281d7daa2cbfc1fa07a2",
+      "amended_references": [
+        "Ezek.9.2",
+        "Ezek.9.3"
+      ],
+      "previous_totals": {
+        "native_verses": 11,
+        "hebrew_units": 326,
+        "french_units": 343,
+        "manual_relations": 335,
+        "omitted_hebrew": 39,
+        "added_french": 0,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 157,
+        "translated": 148
+      },
+      "totals": {
+        "native_verses": 11,
+        "hebrew_units": 326,
+        "french_units": 343,
+        "manual_relations": 335,
+        "omitted_hebrew": 39,
+        "added_french": 0,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 157,
+        "translated": 148
+      }
+    },
+    {
+      "scope": "Ezek.10",
+      "previous_path": "work/macula-lsg-ezekiel-010-compact-review-01.json",
+      "previous_sha": "917f26e5b6148e27f2102c122a68c34f5b68789c",
+      "path": "work/macula-lsg-ezekiel-010-compact-review-02.json",
+      "sha": "a16f8845a6f0299542b7caaacf13afd2d57c8fc5",
+      "amended_references": [
+        "Ezek.10.1",
+        "Ezek.10.11",
+        "Ezek.10.13"
+      ],
+      "previous_totals": {
+        "native_verses": 22,
+        "hebrew_units": 518,
+        "french_units": 563,
+        "manual_relations": 519,
+        "omitted_hebrew": 75,
+        "added_french": 4,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 241,
+        "translated": 227
+      },
+      "totals": {
+        "native_verses": 22,
+        "hebrew_units": 518,
+        "french_units": 563,
+        "manual_relations": 516,
+        "omitted_hebrew": 75,
+        "added_french": 4,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 241,
+        "translated": 230
+      }
+    }
+  ],
+  "boundary_resolution": {
+    "tooling_commit": "328c3515bf233f603600d83f74a2d5b7d5a4a09c",
+    "receipt": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-boundary-38-39.json",
+    "receipt_sha": "835fd8e280c3eaf2fa4e5af6d0881c84380d6813",
+    "ledger_blobs": [
+      "46d248483f16a969e0383c163e6af57ba6790b18",
+      "3dfd24dc07b09795ee1b02a06ab29a537bec9547"
+    ]
+  },
+  "totals": {
+    "relations": 24240,
+    "hebrew_units": 22827,
+    "french_units": 26569,
+    "lexical_content_units": 11521,
+    "lexical_content_translation": 11253,
+    "omissions": 1759,
+    "additions": 176,
+    "verses": 987,
+    "native_decision_segments": 988,
+    "native_verses": 987,
+    "uncovered_hebrew": 0,
+    "uncovered_french": 0
+  },
+  "lexical_coverage": 0.9767381303706275,
+  "minimum": "Ezek.9",
+  "lexical_threshold_exceptions": [
+    {
+      "scope": "Ezek.3",
+      "path": "work/macula-lsg-ezekiel-003-lexical-exception-approval-01.json",
+      "commit": "5a220a260bfeba82852e598f8f7f0d901a534411",
+      "active_review_blob": "45675a54da98c33f533a9f6772c40dd3d9b8a558",
+      "translated": 280,
+      "lexical": 295,
+      "approval_blob": "2d30ea943c32a888db91190025dab31064f04b7f",
+      "coverage_percent": 94.91525423728814
+    },
+    {
+      "scope": "Ezek.9",
+      "path": "work/macula-lsg-ezekiel-009-lexical-exception-approval-01.json",
+      "commit": "9b2bcba978fa8d9d9717b64dc5b840ec28aa31a9",
+      "active_review_blob": "466f8795393206cc48b9281d7daa2cbfc1fa07a2",
+      "translated": 148,
+      "lexical": 157,
+      "approval_blob": "09ede165c1b1dd54c9aa30f520fd897ea80dfea2",
+      "coverage_percent": 94.26751592356688
+    }
+  ],
+  "chapters_reconstructed": [
+    {
+      "scope": "Jer.33",
+      "blob": "d4cdeddfdf3e770b0dd7d36baf2053b361602351",
+      "stats": {
+        "relations": 712,
+        "hebrew_units": 639,
+        "french_units": 785,
+        "lexical_content_units": 314,
+        "lexical_content_translation": 312,
+        "translation": {
+          "relations": 520,
+          "hebrew_units": 543,
+          "french_units": 586,
+          "single_original_relations": 504
+        },
+        "contextual": {
+          "relations": 192,
+          "hebrew_units": 196,
+          "french_units": 226,
+          "single_original_relations": 187
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 29,
+      "additions": 5,
+      "review_blob": "798a86fe4699128cd2bf37ecc46781fb541d8221",
+      "draft_blob": "8ff35a8b9d1c48d0ec3e3344213161c86987867a",
+      "verses": 26,
+      "native_verses": 26,
+      "native_segments": 26,
+      "destination": "links/alignments/macula-lsg/jeremiah/033.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.34",
+      "blob": "7f620c98898b8facfc36f71d6e9f678fca79bb77",
+      "stats": {
+        "relations": 694,
+        "hebrew_units": 664,
+        "french_units": 759,
+        "lexical_content_units": 320,
+        "lexical_content_translation": 315,
+        "translation": {
+          "relations": 543,
+          "hebrew_units": 564,
+          "french_units": 596,
+          "single_original_relations": 525
+        },
+        "contextual": {
+          "relations": 151,
+          "hebrew_units": 153,
+          "french_units": 187,
+          "single_original_relations": 149
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 50,
+      "additions": 1,
+      "review_blob": "7da94f33ee1a765566a6fe877e3d8e131b284365",
+      "draft_blob": "f1de8ee6fe3d4e9e02d0514f66a0970c4929db5c",
+      "verses": 22,
+      "native_verses": 22,
+      "native_segments": 22,
+      "destination": "links/alignments/macula-lsg/jeremiah/034.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.35",
+      "blob": "0623e123d7e0dddbd6af86faef4f4484ce3e512c",
+      "stats": {
+        "relations": 571,
+        "hebrew_units": 525,
+        "french_units": 631,
+        "lexical_content_units": 275,
+        "lexical_content_translation": 273,
+        "translation": {
+          "relations": 424,
+          "hebrew_units": 457,
+          "french_units": 475,
+          "single_original_relations": 397
+        },
+        "contextual": {
+          "relations": 147,
+          "hebrew_units": 146,
+          "french_units": 179,
+          "single_original_relations": 146
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 37,
+      "additions": 0,
+      "review_blob": "fdd6ac9ec48d74afe6f2ef4a5896812f546fb760",
+      "draft_blob": "3ef1d4c984bd43edf722039d52b1423ee813deb9",
+      "verses": 19,
+      "native_verses": 19,
+      "native_segments": 19,
+      "destination": "links/alignments/macula-lsg/jeremiah/035.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.36",
+      "blob": "f45fca0a94655a971176c75b590ecea6adacee15",
+      "stats": {
+        "relations": 942,
+        "hebrew_units": 947,
+        "french_units": 971,
+        "lexical_content_units": 474,
+        "lexical_content_translation": 462,
+        "translation": {
+          "relations": 727,
+          "hebrew_units": 768,
+          "french_units": 764,
+          "single_original_relations": 692
+        },
+        "contextual": {
+          "relations": 215,
+          "hebrew_units": 216,
+          "french_units": 247,
+          "single_original_relations": 214
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 93,
+      "additions": 9,
+      "review_blob": "a2d16f36decdb1db5e30cd364d20ef325747fa54",
+      "draft_blob": "4e352f0c511537253d72d861a081b044ffec0657",
+      "verses": 32,
+      "native_verses": 32,
+      "native_segments": 32,
+      "destination": "links/alignments/macula-lsg/jeremiah/036.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.37",
+      "blob": "acb2065829b335ea8692e0d925976ac43cd43b35",
+      "stats": {
+        "relations": 518,
+        "hebrew_units": 512,
+        "french_units": 546,
+        "lexical_content_units": 253,
+        "lexical_content_translation": 248,
+        "translation": {
+          "relations": 397,
+          "hebrew_units": 429,
+          "french_units": 441,
+          "single_original_relations": 370
+        },
+        "contextual": {
+          "relations": 121,
+          "hebrew_units": 121,
+          "french_units": 129,
+          "single_original_relations": 121
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 28,
+      "additions": 2,
+      "review_blob": "e7daaef6dce7a84c46e3de0daa815edf93b58f49",
+      "draft_blob": "221fe6581f1ab20666d45063e61bf52320d88065",
+      "verses": 21,
+      "native_verses": 21,
+      "native_segments": 21,
+      "destination": "links/alignments/macula-lsg/jeremiah/037.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.38",
+      "blob": "46d248483f16a969e0383c163e6af57ba6790b18",
+      "stats": {
+        "relations": 818,
+        "hebrew_units": 840,
+        "french_units": 866,
+        "lexical_content_units": 373,
+        "lexical_content_translation": 366,
+        "translation": {
+          "relations": 628,
+          "hebrew_units": 683,
+          "french_units": 703,
+          "single_original_relations": 585
+        },
+        "contextual": {
+          "relations": 190,
+          "hebrew_units": 193,
+          "french_units": 207,
+          "single_original_relations": 186
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 65,
+      "additions": 0,
+      "review_blob": "fef38c566816e349dc636f9d1b64c8b08dc296e2",
+      "draft_blob": "a9e3ed3df03f523e2fa258bd2915784632420ac7",
+      "verses": 28,
+      "native_verses": 28,
+      "native_segments": 28,
+      "destination": "links/alignments/macula-lsg/jeremiah/038.json",
+      "threshold_exception": false,
+      "native_segments_manifest": [
+        {
+          "blob": "b7ca3d62b915ca1c682f3afa170d2b091a71f9a5",
+          "native_chapter": 38,
+          "native_first": 1,
+          "native_last": 27,
+          "lsg_first": 1,
+          "lsg_last": 27
+        },
+        {
+          "blob": "b7ca3d62b915ca1c682f3afa170d2b091a71f9a5",
+          "native_chapter": 38,
+          "native_first": 28,
+          "native_last": 28,
+          "lsg_first": 28,
+          "lsg_last": 28,
+          "native_ordinals": [
+            1,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "Jer.39",
+      "blob": "3dfd24dc07b09795ee1b02a06ab29a537bec9547",
+      "stats": {
+        "relations": 485,
+        "hebrew_units": 471,
+        "french_units": 499,
+        "lexical_content_units": 248,
+        "lexical_content_translation": 241,
+        "translation": {
+          "relations": 351,
+          "hebrew_units": 386,
+          "french_units": 377,
+          "single_original_relations": 323
+        },
+        "contextual": {
+          "relations": 134,
+          "hebrew_units": 135,
+          "french_units": 145,
+          "single_original_relations": 133
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 36,
+      "additions": 0,
+      "review_blob": "1431d6305585389f133ca1817d21da07fca821de",
+      "draft_blob": "e10c2c857c27861603c1d086f1abd59a4f30b9b3",
+      "verses": 18,
+      "native_verses": 19,
+      "native_segments": 19,
+      "destination": "links/alignments/macula-lsg/jeremiah/039.json",
+      "threshold_exception": false,
+      "native_segments_manifest": [
+        {
+          "blob": "b7ca3d62b915ca1c682f3afa170d2b091a71f9a5",
+          "native_chapter": 38,
+          "native_first": 28,
+          "native_last": 28,
+          "lsg_first": 1,
+          "lsg_last": 1,
+          "native_ordinals": [
+            13,
+            18
+          ]
+        },
+        {
+          "blob": "b1daec923221529e9c08e87c33495d354a86ea33",
+          "native_chapter": 39,
+          "native_first": 1,
+          "native_last": 18,
+          "lsg_first": 1,
+          "lsg_last": 18
+        }
+      ]
+    },
+    {
+      "scope": "Jer.40",
+      "blob": "237e07d0b904eb594ddd0ee4c292b73949894c85",
+      "stats": {
+        "relations": 573,
+        "hebrew_units": 566,
+        "french_units": 596,
+        "lexical_content_units": 277,
+        "lexical_content_translation": 273,
+        "translation": {
+          "relations": 440,
+          "hebrew_units": 478,
+          "french_units": 487,
+          "single_original_relations": 412
+        },
+        "contextual": {
+          "relations": 133,
+          "hebrew_units": 135,
+          "french_units": 140,
+          "single_original_relations": 132
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 40,
+      "additions": 1,
+      "review_blob": "ee97b451b0cceacf11799452562b267ad69d52aa",
+      "draft_blob": "4b5c72b56c88d17d310f1e9aa7e61706568e08bf",
+      "verses": 16,
+      "native_verses": 16,
+      "native_segments": 16,
+      "destination": "links/alignments/macula-lsg/jeremiah/040.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.41",
+      "blob": "79a8ed0d6763e0368850a1205e228fe4a525ddf5",
+      "stats": {
+        "relations": 532,
+        "hebrew_units": 520,
+        "french_units": 550,
+        "lexical_content_units": 282,
+        "lexical_content_translation": 269,
+        "translation": {
+          "relations": 392,
+          "hebrew_units": 415,
+          "french_units": 427,
+          "single_original_relations": 371
+        },
+        "contextual": {
+          "relations": 140,
+          "hebrew_units": 141,
+          "french_units": 150,
+          "single_original_relations": 139
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 41,
+      "additions": 6,
+      "review_blob": "97b218d83ac631103e89a16639fcdf659ef50016",
+      "draft_blob": "4b0cdf0d370cb0b367b955438fdc95202eab2033",
+      "verses": 18,
+      "native_verses": 18,
+      "native_segments": 18,
+      "destination": "links/alignments/macula-lsg/jeremiah/041.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.42",
+      "blob": "807fdab82b5e824418294c73f849eab41650523f",
+      "stats": {
+        "relations": 641,
+        "hebrew_units": 621,
+        "french_units": 642,
+        "lexical_content_units": 276,
+        "lexical_content_translation": 263,
+        "translation": {
+          "relations": 473,
+          "hebrew_units": 510,
+          "french_units": 509,
+          "single_original_relations": 437
+        },
+        "contextual": {
+          "relations": 168,
+          "hebrew_units": 174,
+          "french_units": 179,
+          "single_original_relations": 162
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 26,
+      "additions": 2,
+      "review_blob": "9e21bcba4a8a64493e83545c7d1db1dce51bce1e",
+      "draft_blob": "83610fd23c3bc68a6b43e0477fac40b56142c030",
+      "verses": 22,
+      "native_verses": 22,
+      "native_segments": 22,
+      "destination": "links/alignments/macula-lsg/jeremiah/042.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.43",
+      "blob": "b3b3f39f4ff0241df06c937aa26156d1d7e09e08",
+      "stats": {
+        "relations": 376,
+        "hebrew_units": 358,
+        "french_units": 390,
+        "lexical_content_units": 185,
+        "lexical_content_translation": 181,
+        "translation": {
+          "relations": 283,
+          "hebrew_units": 289,
+          "french_units": 294,
+          "single_original_relations": 277
+        },
+        "contextual": {
+          "relations": 93,
+          "hebrew_units": 94,
+          "french_units": 101,
+          "single_original_relations": 92
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 41,
+      "additions": 8,
+      "review_blob": "071b326bf74f814c7908bc6811b8b4779fda24c3",
+      "draft_blob": "21f29eb795d88aa54faa0a63bab6f8aa8f46928f",
+      "verses": 13,
+      "native_verses": 13,
+      "native_segments": 13,
+      "destination": "links/alignments/macula-lsg/jeremiah/043.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.44",
+      "blob": "3ebfa03b41135dfcf1ba0343f25738ae5bf0c6e8",
+      "stats": {
+        "relations": 1045,
+        "hebrew_units": 996,
+        "french_units": 1143,
+        "lexical_content_units": 476,
+        "lexical_content_translation": 460,
+        "translation": {
+          "relations": 764,
+          "hebrew_units": 806,
+          "french_units": 830,
+          "single_original_relations": 727
+        },
+        "contextual": {
+          "relations": 281,
+          "hebrew_units": 283,
+          "french_units": 356,
+          "single_original_relations": 277
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 73,
+      "additions": 17,
+      "review_blob": "4056d76b83048e17fc30b41a05a697934b15abc5",
+      "draft_blob": "e75d400886ceeb1584dc919d8d3eb5f273f64aaa",
+      "verses": 30,
+      "native_verses": 30,
+      "native_segments": 30,
+      "destination": "links/alignments/macula-lsg/jeremiah/044.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.45",
+      "blob": "54a6987798086ecb37cc7bc578f03a23e2c057dd",
+      "stats": {
+        "relations": 128,
+        "hebrew_units": 123,
+        "french_units": 130,
+        "lexical_content_units": 62,
+        "lexical_content_translation": 60,
+        "translation": {
+          "relations": 100,
+          "hebrew_units": 103,
+          "french_units": 106,
+          "single_original_relations": 97
+        },
+        "contextual": {
+          "relations": 28,
+          "hebrew_units": 28,
+          "french_units": 28,
+          "single_original_relations": 28
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 13,
+      "additions": 0,
+      "review_blob": "a0d43ad510b8220c3dcf3687a2332bac37f452eb",
+      "draft_blob": "c8cf14e2e23c034e6be270efae9bfabdc020074a",
+      "verses": 5,
+      "native_verses": 5,
+      "native_segments": 5,
+      "destination": "links/alignments/macula-lsg/jeremiah/045.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.46",
+      "blob": "519de4619f279fec3b1d8142dde2ae18a499c351",
+      "stats": {
+        "relations": 648,
+        "hebrew_units": 587,
+        "french_units": 732,
+        "lexical_content_units": 323,
+        "lexical_content_translation": 318,
+        "translation": {
+          "relations": 498,
+          "hebrew_units": 510,
+          "french_units": 550,
+          "single_original_relations": 485
+        },
+        "contextual": {
+          "relations": 150,
+          "hebrew_units": 150,
+          "french_units": 184,
+          "single_original_relations": 150
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 51,
+      "additions": 12,
+      "review_blob": "4fe0c71461c559b6477ac2ef464ebc7b415a74b6",
+      "draft_blob": "75572a31b13b1423ffb3239316fe1405390aefb9",
+      "verses": 28,
+      "native_verses": 28,
+      "native_segments": 28,
+      "destination": "links/alignments/macula-lsg/jeremiah/046.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.47",
+      "blob": "b059d11fb03ae6c98d92f1d43183ba564f0acae7",
+      "stats": {
+        "relations": 159,
+        "hebrew_units": 144,
+        "french_units": 186,
+        "lexical_content_units": 83,
+        "lexical_content_translation": 82,
+        "translation": {
+          "relations": 121,
+          "hebrew_units": 124,
+          "french_units": 143,
+          "single_original_relations": 118
+        },
+        "contextual": {
+          "relations": 38,
+          "hebrew_units": 38,
+          "french_units": 47,
+          "single_original_relations": 38
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 11,
+      "additions": 1,
+      "review_blob": "b710bc4b9bab45969d9093897a3f82a3699fa28c",
+      "draft_blob": "0670841fb62c176b3747c60b10bf09ad1dcb3715",
+      "verses": 7,
+      "native_verses": 7,
+      "native_segments": 7,
+      "destination": "links/alignments/macula-lsg/jeremiah/047.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.48",
+      "blob": "cf003f2bbe5af37b7ffcb7717e7218dc782a51f3",
+      "stats": {
+        "relations": 880,
+        "hebrew_units": 822,
+        "french_units": 1028,
+        "lexical_content_units": 465,
+        "lexical_content_translation": 455,
+        "translation": {
+          "relations": 687,
+          "hebrew_units": 714,
+          "french_units": 773,
+          "single_original_relations": 661
+        },
+        "contextual": {
+          "relations": 193,
+          "hebrew_units": 196,
+          "french_units": 262,
+          "single_original_relations": 190
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 68,
+      "additions": 8,
+      "review_blob": "320c8ed92c076805379f43bc5b9a0d88b30740db",
+      "draft_blob": "3e3f052b5dfa61b40bc61aca80c3a4195b7f55d8",
+      "verses": 47,
+      "native_verses": 47,
+      "native_segments": 47,
+      "destination": "links/alignments/macula-lsg/jeremiah/048.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.49",
+      "blob": "de3883294d69668bd563dfa1136a260c2b009358",
+      "stats": {
+        "relations": 922,
+        "hebrew_units": 844,
+        "french_units": 1011,
+        "lexical_content_units": 463,
+        "lexical_content_translation": 453,
+        "translation": {
+          "relations": 696,
+          "hebrew_units": 723,
+          "french_units": 778,
+          "single_original_relations": 671
+        },
+        "contextual": {
+          "relations": 226,
+          "hebrew_units": 230,
+          "french_units": 266,
+          "single_original_relations": 222
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 45,
+      "additions": 2,
+      "review_blob": "8b5990a5b20b010cfb655b5d7dfa63a497dddc04",
+      "draft_blob": "9cfeca7a73d41467bb4a89b93df4272b32f36471",
+      "verses": 39,
+      "native_verses": 39,
+      "native_segments": 39,
+      "destination": "links/alignments/macula-lsg/jeremiah/049.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.50",
+      "blob": "309a21d4f989cd106568b000d22afda7cca90036",
+      "stats": {
+        "relations": 1086,
+        "hebrew_units": 985,
+        "french_units": 1219,
+        "lexical_content_units": 532,
+        "lexical_content_translation": 523,
+        "translation": {
+          "relations": 813,
+          "hebrew_units": 850,
+          "french_units": 914,
+          "single_original_relations": 781
+        },
+        "contextual": {
+          "relations": 273,
+          "hebrew_units": 280,
+          "french_units": 339,
+          "single_original_relations": 266
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 62,
+      "additions": 5,
+      "review_blob": "1b94ef4025d2e26d3d824b4c006a10f3b69b575c",
+      "draft_blob": "45e88658f0970a34b2e4a2dff7b61b63dda07a00",
+      "verses": 46,
+      "native_verses": 46,
+      "native_segments": 46,
+      "destination": "links/alignments/macula-lsg/jeremiah/050.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.51",
+      "blob": "c1f39e3e2689b13c35637bd622a5cb20a50ecea7",
+      "stats": {
+        "relations": 1471,
+        "hebrew_units": 1309,
+        "french_units": 1656,
+        "lexical_content_units": 710,
+        "lexical_content_translation": 696,
+        "translation": {
+          "relations": 1091,
+          "hebrew_units": 1119,
+          "french_units": 1199,
+          "single_original_relations": 1065
+        },
+        "contextual": {
+          "relations": 380,
+          "hebrew_units": 383,
+          "french_units": 479,
+          "single_original_relations": 377
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 95,
+      "additions": 16,
+      "review_blob": "1c6b485a36c5521bf6793b6f6be6803d6620cdc1",
+      "draft_blob": "5f3e90b3ba994ee34ae09af460b9b34660deee0d",
+      "verses": 64,
+      "native_verses": 64,
+      "native_segments": 64,
+      "destination": "links/alignments/macula-lsg/jeremiah/051.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Jer.52",
+      "blob": "34160d7f9cd3e0f7c475e406ea4b971b450b89e1",
+      "stats": {
+        "relations": 887,
+        "hebrew_units": 876,
+        "french_units": 915,
+        "lexical_content_units": 464,
+        "lexical_content_translation": 450,
+        "translation": {
+          "relations": 642,
+          "hebrew_units": 679,
+          "french_units": 669,
+          "single_original_relations": 617
+        },
+        "contextual": {
+          "relations": 245,
+          "hebrew_units": 249,
+          "french_units": 281,
+          "single_original_relations": 242
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 91,
+      "additions": 14,
+      "review_blob": "ed9ce3ace4e691fe2e3ae25fbeb43addd7d787bf",
+      "draft_blob": "2e8b037102eedfc0f9ef8fcb267e482671b451fe",
+      "verses": 34,
+      "native_verses": 34,
+      "native_segments": 34,
+      "destination": "links/alignments/macula-lsg/jeremiah/052.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Lam.1",
+      "blob": "ac0d3c75544c3317bf92eddaef659b2c6b5985b8",
+      "stats": {
+        "relations": 616,
+        "hebrew_units": 553,
+        "french_units": 709,
+        "lexical_content_units": 299,
+        "lexical_content_translation": 293,
+        "translation": {
+          "relations": 466,
+          "hebrew_units": 490,
+          "french_units": 541,
+          "single_original_relations": 443
+        },
+        "contextual": {
+          "relations": 150,
+          "hebrew_units": 155,
+          "french_units": 183,
+          "single_original_relations": 145
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 16,
+      "additions": 10,
+      "review_blob": "4b1806d6df313aa070f9cc9788a5a29ce1805b9c",
+      "draft_blob": "f738cadafaf59fad3ceada4d736f743748febe17",
+      "verses": 22,
+      "native_verses": 22,
+      "native_segments": 22,
+      "destination": "links/alignments/macula-lsg/lamentations/001.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Lam.2",
+      "blob": "8080ce9f2a8f72580b7daf19d3e24b0dc497edd3",
+      "stats": {
+        "relations": 678,
+        "hebrew_units": 569,
+        "french_units": 823,
+        "lexical_content_units": 331,
+        "lexical_content_translation": 327,
+        "translation": {
+          "relations": 500,
+          "hebrew_units": 517,
+          "french_units": 592,
+          "single_original_relations": 483
+        },
+        "contextual": {
+          "relations": 178,
+          "hebrew_units": 178,
+          "french_units": 242,
+          "single_original_relations": 178
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 24,
+      "additions": 3,
+      "review_blob": "13de9f5f7420a6202888c54b9beda6b1f4a3a745",
+      "draft_blob": "d7314b218e80e1a234a7082037ddef85ef13e73c",
+      "verses": 22,
+      "native_verses": 22,
+      "native_segments": 22,
+      "destination": "links/alignments/macula-lsg/lamentations/002.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Lam.3",
+      "blob": "3ce0d8a69ea2d4aff9648a8d36b9663044a4dda2",
+      "stats": {
+        "relations": 718,
+        "hebrew_units": 593,
+        "french_units": 859,
+        "lexical_content_units": 312,
+        "lexical_content_translation": 307,
+        "translation": {
+          "relations": 517,
+          "hebrew_units": 535,
+          "french_units": 567,
+          "single_original_relations": 500
+        },
+        "contextual": {
+          "relations": 201,
+          "hebrew_units": 204,
+          "french_units": 305,
+          "single_original_relations": 198
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 22,
+      "additions": 3,
+      "review_blob": "a80990347271cc5953e2155354a098ebd8261197",
+      "draft_blob": "ebaddeb96f2ee87aaa76d0ca5df7270f83fb4bcc",
+      "verses": 66,
+      "native_verses": 66,
+      "native_segments": 66,
+      "destination": "links/alignments/macula-lsg/lamentations/003.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Lam.4",
+      "blob": "2a2b21a56fd8afcad6d1e27c6764d319167aa9ce",
+      "stats": {
+        "relations": 436,
+        "hebrew_units": 373,
+        "french_units": 539,
+        "lexical_content_units": 221,
+        "lexical_content_translation": 214,
+        "translation": {
+          "relations": 323,
+          "hebrew_units": 326,
+          "french_units": 392,
+          "single_original_relations": 320
+        },
+        "contextual": {
+          "relations": 113,
+          "hebrew_units": 114,
+          "french_units": 154,
+          "single_original_relations": 112
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 20,
+      "additions": 2,
+      "review_blob": "ae3bb7e44b0d51c0bfe17a9b4c2302cc581e944b",
+      "draft_blob": "40d90336f539e9f1ed414c81fb7bc3ce1c1d16ba",
+      "verses": 22,
+      "native_verses": 22,
+      "native_segments": 22,
+      "destination": "links/alignments/macula-lsg/lamentations/004.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Lam.5",
+      "blob": "bc3f934ea6c917bbe7dfc72f696b9f7fa67ec3f5",
+      "stats": {
+        "relations": 250,
+        "hebrew_units": 215,
+        "french_units": 294,
+        "lexical_content_units": 116,
+        "lexical_content_translation": 115,
+        "translation": {
+          "relations": 182,
+          "hebrew_units": 188,
+          "french_units": 216,
+          "single_original_relations": 177
+        },
+        "contextual": {
+          "relations": 68,
+          "hebrew_units": 72,
+          "french_units": 78,
+          "single_original_relations": 64
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 8,
+      "additions": 6,
+      "review_blob": "eb9af5aea35dd6cc94ddcdcc3ed380d086c76ab6",
+      "draft_blob": "0abc59deecfff078d66f9b2707d510eb92656386",
+      "verses": 22,
+      "native_verses": 22,
+      "native_segments": 22,
+      "destination": "links/alignments/macula-lsg/lamentations/005.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.1",
+      "blob": "251afe8e73f0cfe056cf728d8098bd80c151475a",
+      "stats": {
+        "relations": 654,
+        "hebrew_units": 654,
+        "french_units": 736,
+        "lexical_content_units": 321,
+        "lexical_content_translation": 306,
+        "translation": {
+          "relations": 491,
+          "hebrew_units": 533,
+          "french_units": 545,
+          "single_original_relations": 454
+        },
+        "contextual": {
+          "relations": 163,
+          "hebrew_units": 169,
+          "french_units": 205,
+          "single_original_relations": 157
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 56,
+      "additions": 9,
+      "review_blob": "9b82cf02364212f1a2b1eb67fb748d2dc7d80f5d",
+      "draft_blob": "79b54cdba9e3a97ab2f457da4b9cf861b6b9cb2d",
+      "verses": 28,
+      "native_verses": 28,
+      "native_segments": 28,
+      "destination": "links/alignments/macula-lsg/ezekiel/001.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.2",
+      "blob": "31c679e53dee90aba56a49f8534c12ac1937a789",
+      "stats": {
+        "relations": 235,
+        "hebrew_units": 232,
+        "french_units": 257,
+        "lexical_content_units": 91,
+        "lexical_content_translation": 91,
+        "translation": {
+          "relations": 185,
+          "hebrew_units": 201,
+          "french_units": 210,
+          "single_original_relations": 169
+        },
+        "contextual": {
+          "relations": 50,
+          "hebrew_units": 53,
+          "french_units": 56,
+          "single_original_relations": 47
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 15,
+      "additions": 0,
+      "review_blob": "2e1ed39021d98bb3e82e019b6cbc1cebffd46ab8",
+      "draft_blob": "e67634831f33c86697d71c3d5b72c4815fa58385",
+      "verses": 10,
+      "native_verses": 10,
+      "native_segments": 10,
+      "destination": "links/alignments/macula-lsg/ezekiel/002.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.3",
+      "blob": "7d66206d1da6ce3b3733ec54ace9ab4cbf1d49d7",
+      "stats": {
+        "relations": 661,
+        "hebrew_units": 637,
+        "french_units": 704,
+        "lexical_content_units": 295,
+        "lexical_content_translation": 280,
+        "translation": {
+          "relations": 497,
+          "hebrew_units": 526,
+          "french_units": 534,
+          "single_original_relations": 468
+        },
+        "contextual": {
+          "relations": 164,
+          "hebrew_units": 168,
+          "french_units": 193,
+          "single_original_relations": 160
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 56,
+      "additions": 5,
+      "review_blob": "45675a54da98c33f533a9f6772c40dd3d9b8a558",
+      "draft_blob": "2038451bfc7acee47e2c640e16c9b8cdadac76a6",
+      "verses": 27,
+      "native_verses": 27,
+      "native_segments": 27,
+      "destination": "links/alignments/macula-lsg/ezekiel/003.json",
+      "threshold_exception": true
+    },
+    {
+      "scope": "Ezek.4",
+      "blob": "fcd858974ad89d6b9d15cee37a3a91d09a89904b",
+      "stats": {
+        "relations": 422,
+        "hebrew_units": 418,
+        "french_units": 438,
+        "lexical_content_units": 194,
+        "lexical_content_translation": 190,
+        "translation": {
+          "relations": 299,
+          "hebrew_units": 309,
+          "french_units": 315,
+          "single_original_relations": 289
+        },
+        "contextual": {
+          "relations": 123,
+          "hebrew_units": 132,
+          "french_units": 146,
+          "single_original_relations": 114
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 65,
+      "additions": 1,
+      "review_blob": "cc745e32d984f01abc1622c1b6d85d196b977c0f",
+      "draft_blob": "8cc0f2199de5763f649298f8c5746217bf786d9c",
+      "verses": 17,
+      "native_verses": 17,
+      "native_segments": 17,
+      "destination": "links/alignments/macula-lsg/ezekiel/004.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.5",
+      "blob": "804ab19cf21ff19e8253b059d594632875ee1803",
+      "stats": {
+        "relations": 507,
+        "hebrew_units": 479,
+        "french_units": 548,
+        "lexical_content_units": 209,
+        "lexical_content_translation": 208,
+        "translation": {
+          "relations": 379,
+          "hebrew_units": 392,
+          "french_units": 410,
+          "single_original_relations": 366
+        },
+        "contextual": {
+          "relations": 128,
+          "hebrew_units": 133,
+          "french_units": 152,
+          "single_original_relations": 123
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 42,
+      "additions": 5,
+      "review_blob": "1c11ce3e5f1e5dcc364798777332914a2aced05b",
+      "draft_blob": "e5a1047002b7e4c01dfe2598d3b47971cf21d92a",
+      "verses": 17,
+      "native_verses": 17,
+      "native_segments": 17,
+      "destination": "links/alignments/macula-lsg/ezekiel/005.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.6",
+      "blob": "5af007e0cdc9f51415812c6255c9fb68f0f77478",
+      "stats": {
+        "relations": 356,
+        "hebrew_units": 353,
+        "french_units": 395,
+        "lexical_content_units": 169,
+        "lexical_content_translation": 166,
+        "translation": {
+          "relations": 287,
+          "hebrew_units": 298,
+          "french_units": 315,
+          "single_original_relations": 277
+        },
+        "contextual": {
+          "relations": 69,
+          "hebrew_units": 72,
+          "french_units": 90,
+          "single_original_relations": 67
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 30,
+      "additions": 0,
+      "review_blob": "6c08a82b7b74acaba0c15db3e2738b33be973aeb",
+      "draft_blob": "900f251014a0b2c97832aaa133708e20c7a26d50",
+      "verses": 14,
+      "native_verses": 14,
+      "native_segments": 14,
+      "destination": "links/alignments/macula-lsg/ezekiel/006.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.7",
+      "blob": "3bcb0a7dcb5bfecba6f35e852f7921e0d09fd6e3",
+      "stats": {
+        "relations": 594,
+        "hebrew_units": 561,
+        "french_units": 657,
+        "lexical_content_units": 269,
+        "lexical_content_translation": 266,
+        "translation": {
+          "relations": 467,
+          "hebrew_units": 486,
+          "french_units": 506,
+          "single_original_relations": 449
+        },
+        "contextual": {
+          "relations": 127,
+          "hebrew_units": 127,
+          "french_units": 162,
+          "single_original_relations": 127
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 48,
+      "additions": 1,
+      "review_blob": "46c6ac9107d0f410934baaef6a8722583195a8b1",
+      "draft_blob": "3798518cf61b8d12eeb4cbbf4235d6078d5784da",
+      "verses": 27,
+      "native_verses": 27,
+      "native_segments": 27,
+      "destination": "links/alignments/macula-lsg/ezekiel/007.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.8",
+      "blob": "11360d4dacb76767033f3a5f684d06572f7305a3",
+      "stats": {
+        "relations": 526,
+        "hebrew_units": 502,
+        "french_units": 559,
+        "lexical_content_units": 249,
+        "lexical_content_translation": 241,
+        "translation": {
+          "relations": 390,
+          "hebrew_units": 413,
+          "french_units": 405,
+          "single_original_relations": 368
+        },
+        "contextual": {
+          "relations": 136,
+          "hebrew_units": 137,
+          "french_units": 166,
+          "single_original_relations": 135
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 53,
+      "additions": 5,
+      "review_blob": "d5a2ea06fb76e4ed5efe56c31029948b201301c7",
+      "draft_blob": "9732a615ccdae7f8372dee9b5ef3de023132aab9",
+      "verses": 18,
+      "native_verses": 18,
+      "native_segments": 18,
+      "destination": "links/alignments/macula-lsg/ezekiel/008.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.9",
+      "blob": "e6f0683a4e5106f84ab76a1f0d80aa2ed5074b9d",
+      "stats": {
+        "relations": 335,
+        "hebrew_units": 326,
+        "french_units": 343,
+        "lexical_content_units": 157,
+        "lexical_content_translation": 148,
+        "translation": {
+          "relations": 247,
+          "hebrew_units": 256,
+          "french_units": 259,
+          "single_original_relations": 239
+        },
+        "contextual": {
+          "relations": 88,
+          "hebrew_units": 90,
+          "french_units": 100,
+          "single_original_relations": 86
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 39,
+      "additions": 0,
+      "review_blob": "466f8795393206cc48b9281d7daa2cbfc1fa07a2",
+      "draft_blob": "fed231fa931a7b25730a4eae3df7f0c1c3dc8e2f",
+      "verses": 11,
+      "native_verses": 11,
+      "native_segments": 11,
+      "destination": "links/alignments/macula-lsg/ezekiel/009.json",
+      "threshold_exception": true
+    },
+    {
+      "scope": "Ezek.10",
+      "blob": "15315331ca846402cb404b69145a5505a13c53e0",
+      "stats": {
+        "relations": 516,
+        "hebrew_units": 518,
+        "french_units": 563,
+        "lexical_content_units": 241,
+        "lexical_content_translation": 230,
+        "translation": {
+          "relations": 394,
+          "hebrew_units": 403,
+          "french_units": 416,
+          "single_original_relations": 388
+        },
+        "contextual": {
+          "relations": 122,
+          "hebrew_units": 126,
+          "french_units": 158,
+          "single_original_relations": 118
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 75,
+      "additions": 4,
+      "review_blob": "a16f8845a6f0299542b7caaacf13afd2d57c8fc5",
+      "draft_blob": "4a60210f61cd3437584864b0d796ef443cec2cb5",
+      "verses": 22,
+      "native_verses": 22,
+      "native_segments": 22,
+      "destination": "links/alignments/macula-lsg/ezekiel/010.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.11",
+      "blob": "2317c8a3ad711995d041114380aa5f9ed7229155",
+      "stats": {
+        "relations": 586,
+        "hebrew_units": 560,
+        "french_units": 615,
+        "lexical_content_units": 262,
+        "lexical_content_translation": 258,
+        "translation": {
+          "relations": 440,
+          "hebrew_units": 479,
+          "french_units": 468,
+          "single_original_relations": 404
+        },
+        "contextual": {
+          "relations": 146,
+          "hebrew_units": 149,
+          "french_units": 170,
+          "single_original_relations": 143
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 39,
+      "additions": 2,
+      "review_blob": "3a153fc6c6868468b07b1b8dc77773f99afc6291",
+      "draft_blob": "16559e035bfcad5bae913b80996b89dd0d605473",
+      "verses": 25,
+      "native_verses": 25,
+      "native_segments": 25,
+      "destination": "links/alignments/macula-lsg/ezekiel/011.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.12",
+      "blob": "dc4331f68fe3cda129f13a59af4e542e3839ca4c",
+      "stats": {
+        "relations": 646,
+        "hebrew_units": 614,
+        "french_units": 706,
+        "lexical_content_units": 300,
+        "lexical_content_translation": 292,
+        "translation": {
+          "relations": 493,
+          "hebrew_units": 522,
+          "french_units": 535,
+          "single_original_relations": 465
+        },
+        "contextual": {
+          "relations": 153,
+          "hebrew_units": 162,
+          "french_units": 185,
+          "single_original_relations": 144
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 50,
+      "additions": 5,
+      "review_blob": "7664993251b8826f3c624b93e36aaf64d02b3d71",
+      "draft_blob": "da2834b3ca77abff56095df1f62e0109a6259ba2",
+      "verses": 28,
+      "native_verses": 28,
+      "native_segments": 28,
+      "destination": "links/alignments/macula-lsg/ezekiel/012.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.13",
+      "blob": "8d8a9c609fe76d2cb533c39afdf0f2bb65448809",
+      "stats": {
+        "relations": 611,
+        "hebrew_units": 547,
+        "french_units": 688,
+        "lexical_content_units": 269,
+        "lexical_content_translation": 264,
+        "translation": {
+          "relations": 457,
+          "hebrew_units": 484,
+          "french_units": 502,
+          "single_original_relations": 432
+        },
+        "contextual": {
+          "relations": 154,
+          "hebrew_units": 155,
+          "french_units": 191,
+          "single_original_relations": 153
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 39,
+      "additions": 5,
+      "review_blob": "b6125ffffd7fcb93a4e2e210166404f92b12865a",
+      "draft_blob": "27d744ec75dc681beaff0ab7036b1a15444fddbe",
+      "verses": 23,
+      "native_verses": 23,
+      "native_segments": 23,
+      "destination": "links/alignments/macula-lsg/ezekiel/013.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.14",
+      "blob": "58cfc8b1e3cac719beb2fd55be6fe833ada24ba0",
+      "stats": {
+        "relations": 637,
+        "hebrew_units": 614,
+        "french_units": 697,
+        "lexical_content_units": 283,
+        "lexical_content_translation": 281,
+        "translation": {
+          "relations": 486,
+          "hebrew_units": 530,
+          "french_units": 529,
+          "single_original_relations": 444
+        },
+        "contextual": {
+          "relations": 151,
+          "hebrew_units": 154,
+          "french_units": 183,
+          "single_original_relations": 147
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 52,
+      "additions": 1,
+      "review_blob": "860720f8bcbb87b6cb9ee695e8896be389ef6393",
+      "draft_blob": "46182e0d8e8d793285d480cfa54910790891841e",
+      "verses": 23,
+      "native_verses": 23,
+      "native_segments": 23,
+      "destination": "links/alignments/macula-lsg/ezekiel/014.json",
+      "threshold_exception": false
+    },
+    {
+      "scope": "Ezek.15",
+      "blob": "e2b01664a75b9867bf909d8d178ac622e24cf853",
+      "stats": {
+        "relations": 168,
+        "hebrew_units": 160,
+        "french_units": 184,
+        "lexical_content_units": 78,
+        "lexical_content_translation": 76,
+        "translation": {
+          "relations": 129,
+          "hebrew_units": 138,
+          "french_units": 140,
+          "single_original_relations": 120
+        },
+        "contextual": {
+          "relations": 39,
+          "hebrew_units": 39,
+          "french_units": 48,
+          "single_original_relations": 39
+        }
+      },
+      "missingH": [],
+      "missingF": [],
+      "omissions": 15,
+      "additions": 0,
+      "review_blob": "84f66f1a484e6ec1527f49b773bad6925430da15",
+      "draft_blob": "2acb8fd5a0a58e41843f493750e7024b9f4d4434",
+      "verses": 8,
+      "native_verses": 8,
+      "native_segments": 8,
+      "destination": "links/alignments/macula-lsg/ezekiel/015.json",
+      "threshold_exception": false
+    }
+  ],
+  "limitations": [
+    "Same-editor production and projection checks only; coverage is not semantic accuracy.",
+    "Generic native-slice code and regression fixtures authored but not Python-execution-validated.",
+    "Exact upstream OSIS/XML, UBS senses, independent audit, merge and publication remain pending."
+  ]
+}
