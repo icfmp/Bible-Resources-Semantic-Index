@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed as disjoint native slices; 2/40 staged projection ledgers, no cohort acceptance",
+  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed; 4/40 staged projection ledgers, no cohort acceptance",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -832,7 +832,7 @@
   "draft_chapters_with_all_rows": 40,
   "draft_chapters_without_known_routing_blocker": 38,
   "review_chapters": 40,
-  "reconstructed_chapters": 2,
+  "reconstructed_chapters": 4,
   "next_manual": null,
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass.",
@@ -857,7 +857,8 @@
     "Ezekiel 1–5 critical review recorded; Ezek 1 and 3 remain below 95% after review, no exception; all ordinals accounted for in reviewed chapters. No reconstruction or acceptance.",
     "Ezekiel 6–15 critical review recorded; all 987 native verses of cohort reread. Ezek 8:2 explicit native fire vs LSG man divergence documented. Ezek 9 and 10 below threshold after review; no exception approved. Jer 38–39 cross-chapter routing remains unresolved. No reconstruction or acceptance.",
     "Individual residual audit of Ezekiel 1, 3, 9 and 10: 56 originally nontranslated lexical IDs examined; six additional occurrences translated by justified compound or speech/idiom groups; 50 still contextual or omitted, including 24 individually documented in two approved exceptions. Original review blobs preserved. No threshold relaxation elsewhere.",
-    "Jeremiah 38:28–39:1 boundary resolved in staged connector reconstruction, preserving all 1,311 unique native IDs across two chapters and 1,365 French token positions. Two source omissions and three translation relations account for the original residual. Generic plan/validator code and regression fixtures committed, not Python-execution-validated. Raw-source gate pending."
+    "Jeremiah 38:28–39:1 boundary resolved in staged connector reconstruction, preserving all 1,311 unique native IDs across two chapters and 1,365 French token positions. Two source omissions and three translation relations account for the original residual. Generic plan/validator code and regression fixtures committed, not Python-execution-validated. Raw-source gate pending.",
+    "Jeremiah 33–34 staged and fetched back after connector disconnection during attempted 33–35 group. No unrecorded blob treated as completed."
   ],
   "remaining_source_preflight": {
     "status": "All 40 chapter drafts have source projections and row inventories; Jer 38–39 cross-target-chapter fragment routing remains unresolved.",
@@ -1726,7 +1727,7 @@
   "review_head": "092d0835ff2a699407c24aeb325359455b4aa6a0",
   "review_chapters_without_known_routing_blocker": 40,
   "review_lexical_threshold_blockers": [],
-  "next_action": "Jer.33–37 (Jer.38–39 already staged), then Jer.40–Ezek.15",
+  "next_action": "Jer.35–37, then Jer.40–Ezek.15 (Jer.33–34 and Jer.38–39 staged).",
   "lexical_exception_approvals": [
     {
       "scope": "Ezek.3",
@@ -1909,9 +1910,17 @@
         "Jer.38",
         "Jer.39"
       ]
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-01.json",
+      "sha": "f93f31f562ed9e9148a0d10fced3336d5c2d48a8",
+      "chapters": [
+        "Jer.33",
+        "Jer.34"
+      ]
     }
   ],
-  "reconstruction_next": "Jer.33–37 (Jer.38–39 already staged), then Jer.40–Ezek.15",
+  "reconstruction_next": "Jer.35–37, then Jer.40–Ezek.15 (Jer.33–34 and Jer.38–39 staged).",
   "boundary_review_totals_adjustment": {
     "relations": 3,
     "omitted_hebrew": 2,
