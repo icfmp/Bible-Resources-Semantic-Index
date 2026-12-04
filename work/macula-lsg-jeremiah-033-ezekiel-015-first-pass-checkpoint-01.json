@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed; 20/40 staged projection ledgers, no cohort acceptance",
+  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed; 31/40 staged projection ledgers, no cohort acceptance",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -832,7 +832,7 @@
   "draft_chapters_with_all_rows": 40,
   "draft_chapters_without_known_routing_blocker": 38,
   "review_chapters": 40,
-  "reconstructed_chapters": 20,
+  "reconstructed_chapters": 31,
   "next_manual": null,
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass.",
@@ -1727,7 +1727,7 @@
   "review_head": "092d0835ff2a699407c24aeb325359455b4aa6a0",
   "review_chapters_without_known_routing_blocker": 40,
   "review_lexical_threshold_blockers": [],
-  "next_action": "Lam.1–5, Ezek.1–15",
+  "next_action": "Ezek.7–15",
   "lexical_exception_approvals": [
     {
       "scope": "Ezek.3",
@@ -1969,9 +1969,48 @@
         "Jer.52"
       ],
       "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-07.json",
+      "sha": "cbc50611c41dfe01e832970c09b6bad5afef9c3e",
+      "chapters": [
+        "Lam.1",
+        "Lam.2",
+        "Lam.3"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-08.json",
+      "sha": "519f6ae52c3f63329a0be9195858e398641775a6",
+      "chapters": [
+        "Lam.4",
+        "Lam.5"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-09.json",
+      "sha": "8aa2cc745d7ec6e830559e9f1afed3f7591c0c7d",
+      "chapters": [
+        "Ezek.1",
+        "Ezek.2",
+        "Ezek.3"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-10.json",
+      "sha": "faae2364db7c1f1b2e37a95839b8aa4c6bbae152",
+      "chapters": [
+        "Ezek.4",
+        "Ezek.5",
+        "Ezek.6"
+      ],
+      "readback_verified": true
     }
   ],
-  "reconstruction_next": "Lam.1–5, Ezek.1–15",
+  "reconstruction_next": "Ezek.7–15",
   "boundary_review_totals_adjustment": {
     "relations": 3,
     "omitted_hebrew": 2,
