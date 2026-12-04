@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed; 4/40 staged projection ledgers, no cohort acceptance",
+  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed; 11/40 staged projection ledgers, no cohort acceptance",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -832,7 +832,7 @@
   "draft_chapters_with_all_rows": 40,
   "draft_chapters_without_known_routing_blocker": 38,
   "review_chapters": 40,
-  "reconstructed_chapters": 4,
+  "reconstructed_chapters": 11,
   "next_manual": null,
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass.",
@@ -1727,7 +1727,7 @@
   "review_head": "092d0835ff2a699407c24aeb325359455b4aa6a0",
   "review_chapters_without_known_routing_blocker": 40,
   "review_lexical_threshold_blockers": [],
-  "next_action": "Jer.35–37, then Jer.40–Ezek.15 (Jer.33–34 and Jer.38–39 staged).",
+  "next_action": "Jer.44–52, Lam.1–5, Ezek.1–15",
   "lexical_exception_approvals": [
     {
       "scope": "Ezek.3",
@@ -1918,9 +1918,30 @@
         "Jer.33",
         "Jer.34"
       ]
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-02.json",
+      "sha": "a79027b542e2ee484ae49a762138c7c23162f5dc",
+      "chapters": [
+        "Jer.35",
+        "Jer.36",
+        "Jer.37"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-03.json",
+      "sha": "c78bd35b2368dd91e43a71bbb19fb03670758d24",
+      "chapters": [
+        "Jer.40",
+        "Jer.41",
+        "Jer.42",
+        "Jer.43"
+      ],
+      "readback_verified": true
     }
   ],
-  "reconstruction_next": "Jer.35–37, then Jer.40–Ezek.15 (Jer.33–34 and Jer.38–39 staged).",
+  "reconstruction_next": "Jer.44–52, Lam.1–5, Ezek.1–15",
   "boundary_review_totals_adjustment": {
     "relations": 3,
     "omitted_hebrew": 2,
