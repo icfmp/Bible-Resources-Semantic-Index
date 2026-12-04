@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "status": "manual first pass Daniel 1 complete; cohort critical second pass pending; projection-only checks",
+  "routing": "identity for reviewed verses; full cohort routing preflight pending",
+  "chapters": [
+    {
+      "scope": "Dan.1",
+      "source_lsg_sha256": "7e7bc69f36945fae71d33a57ab14bedb19227da22628b3f113b9e4d854e70186",
+      "source_lsg_projection_blob": "3e3aac12ccd92514f40af051e8b777596ee2bd96",
+      "source_macula_blob": "2b2c9592b9ee44ef48e62a43364fbd7e3b21080d",
+      "source_macula_projection_blob": "569666afefc1d8834ec70d3b0a4cb5559cb0dbe1",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 21,
+        "hebrew_units": 504,
+        "french_units": 539,
+        "manual_relations": 378,
+        "uncovered_hebrew_ordinals": 43,
+        "uncovered_french_ordinals": 77,
+        "lexical": 250,
+        "translated": 243,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Dan.1.1",
+          "manual_map": "1:1;2:3;3:2;4:4;5:5;6:7;7:8;8:10;9:15;10:11;11:12;12:14;13:17;14:18;15:19;16-17~19",
+          "unresolved_hebrew": [],
+          "unresolved_french": [
+            6,
+            9,
+            13,
+            16
+          ]
+        },
+        "2": {
+          "french_target": "Dan.1.2",
+          "manual_map": "2:3;3-4:2;5:4;6:6;7:5;9:7;10:8;11:10;12:11;13-14:12-14;15:15;16:18;17-18:19-20;20:22;21:23-24;22:25-26;23:28;24:29-31;25:34;26:33;27~35;28-30:36;31:37;32:38-40;33:42;34:45;35:44",
+          "unresolved_hebrew": [
+            1,
+            8,
+            19
+          ],
+          "unresolved_french": [
+            1,
+            9,
+            16,
+            17,
+            21,
+            27,
+            32,
+            41,
+            43
+          ],
+          "note": "Nebuchadnezzar supplied as subject in French; preserve repeated vessel and deity expressions."
+        },
+        "3": {
+          "french_target": "Dan.1.3",
+          "manual_map": "2:3-4;3-4:1-2;5:5;6:6;7:7;8:10;9:9;10-11:11;12:12-13;13:14;14:15;16:16;17:17;18-19:18;20:19;21:20;22-23:21-22",
+          "unresolved_hebrew": [
+            1,
+            15
+          ],
+          "unresolved_french": [
+            8
+          ]
+        },
+        "4": {
+          "french_target": "Dan.1.4",
+          "manual_map": "1:2-3;2~4;3:4;4-5~4;6~5;7:5-6;9:7;10:8-9;12:10;13:11;14~12;15:12;16~13;17:10;18:13;19:14;20:10;21:15;23~16;24:16;25-26~16;27:17;28:18;29:19;30:21;31:22;32:23;33:24;34:25;35:28;36:25-26;37:29-30;38:31;39:33;40:35",
+          "unresolved_hebrew": [
+            8,
+            11,
+            22
+          ],
+          "unresolved_french": [
+            1,
+            20,
+            27,
+            32,
+            34
+          ],
+          "note": "Multiple native knowledge expressions compressed into French three nouns; review group boundaries."
+        },
+        "5": {
+          "french_target": "Dan.1.5",
+          "manual_map": "2:4;3-4:3;5-6:1-2;7:8-9;8:7;9-11:5-6;12:10;13-14:11;15-16:12-14;17:15;18:16;19:17;20:20;21:19;22~21;23-24:23;25:22;26:26;27:25;29-30:27-28;31:29;32:31-33;33-34~32;35-36:34-35",
+          "unresolved_hebrew": [
+            1,
+            28
+          ],
+          "unresolved_french": [
+            18,
+            24,
+            30
+          ]
+        },
+        "6": {
+          "french_target": "Dan.1.6",
+          "manual_map": "2:1-3;3-4:4-5;5:6;6:8;7:10;8:11;9:12;10:13;11:14;12:15",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": [
+            7,
+            9
+          ]
+        },
+        "7": {
+          "french_target": "Dan.1.7",
+          "manual_map": "2:6;3-4:5;5:2;6-7:3-4;8:7-8;10:11;11:9;12:10;13:13;15:14;16:15;17:18;19:19;20:20;21:23;22:24;23:25;24:26;25-26:28",
+          "unresolved_hebrew": [
+            1,
+            9,
+            14,
+            18
+          ],
+          "unresolved_french": [
+            1,
+            12,
+            16,
+            17,
+            21,
+            22,
+            27
+          ]
+        },
+        "8": {
+          "french_target": "Dan.1.8",
+          "manual_map": "2-6:1-2;7:3;8:4-5;9:6-7;10:8;11:10;12-13:11-12;14:13;15:14;16:16;17:20;18:18-19;19:21;20:23;21~24;22:25;23-24:26-27;25:28;26:29-30;27:33-34",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": [
+            9,
+            15,
+            17,
+            22,
+            31,
+            32
+          ],
+          "note": "Heart idiom rendered résolut; French expands second reflexive clause."
+        },
+        "9": {
+          "french_target": "Dan.1.9",
+          "manual_map": "2:2-3;3-4:1;6:5;7:4;8:6;9:7;10-11:8;12-13:9;14:11;15-16:12-13",
+          "unresolved_hebrew": [
+            1,
+            5
+          ],
+          "unresolved_french": [
+            10
+          ]
+        },
+        "10": {
+          "french_target": "Dan.1.10",
+          "manual_map": "2:5;3:2;4-5:3-4;6:6;7:7;8:9;9:8;11:11;12:10;13-14:12-13;15:14;16:15-16;18:21;19:19;20:22;22:23;23~23;24~24;25-26:25;27:26;29:28;30:27;31:29-30;32:31;33-34:33-35;35~36;36:36;37:38;38:37;40:40;42:42;43:41;44-46:43-45",
+          "unresolved_hebrew": [
+            1,
+            10,
+            17,
+            21,
+            28,
+            39,
+            41
+          ],
+          "unresolved_french": [
+            1,
+            17,
+            18,
+            20,
+            32,
+            39
+          ],
+          "note": "Food and drink nouns rendered verbal clauses; final guilt idiom rendered exposer la tête."
+        },
+        "11": {
+          "french_target": "Dan.1.11",
+          "manual_map": "1:1;2:3;3:2;4:4;5-6:5;7:6-7;8:12-13;9:9;10-11:10-11;12:14-16;13:17;14:19;15:21;16:22;17:23",
+          "unresolved_hebrew": [],
+          "unresolved_french": [
+            8,
+            18,
+            20
+          ]
+        },
+        "12": {
+          "french_target": "Dan.1.12",
+          "manual_map": "1:1;4:3;5:2;6:6;7:5;8:7;9:10;10-11:9;12-14:11-12;16:13-14;17:15;18:16-17;20:18-19",
+          "unresolved_hebrew": [
+            2,
+            3,
+            15,
+            19
+          ],
+          "unresolved_french": [
+            4,
+            8
+          ]
+        },
+        "13": {
+          "french_target": "Dan.1.13",
+          "manual_map": "2:2;3-5~1;6:5;7:4;8:6;9:7;10-11:8-10;12-13:11-12;15:14;16-17:15-16;18:17;19:23;20:24-25;21:26-28;22:19;23:20;24:22;25:21",
+          "unresolved_hebrew": [
+            1,
+            14
+          ],
+          "unresolved_french": [
+            3,
+            13,
+            18
+          ]
+        },
+        "14": {
+          "french_target": "Dan.1.14",
+          "manual_map": "2:3;3-4:2;5-7:4-6;8-9~4;10:7;11:9;12:8;13:12;14:11",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": [
+            1,
+            10
+          ]
+        },
+        "15": {
+          "french_target": "Dan.1.15",
+          "manual_map": "2-3:1-3;4:5;5:4;6:7;7:9;8:6;9:8;10:10;11-12:11-12;13:13;14:14;15-16:15-17;17-18:18-19;20:21;21-22:22-23",
+          "unresolved_hebrew": [
+            1,
+            19
+          ],
+          "unresolved_french": [
+            20
+          ]
+        },
+        "16": {
+          "french_target": "Dan.1.16",
+          "manual_map": "3-4:1;5:2;7:4;8~4;9:5;10:7;11:8-11;12:9;13:12;14:15;15-16:14;17:16-17",
+          "unresolved_hebrew": [
+            1,
+            2,
+            6
+          ],
+          "unresolved_french": [
+            3,
+            6,
+            13
+          ]
+        },
+        "17": {
+          "french_target": "Dan.1.17",
+          "manual_map": "2-3:6-7;4-5:4;6:5;7~5;8:2;9-10:3;11-12:1;13:8-10;14~11;15:11-12;16:13;17:14;18:16;19:17;20:18-20;21:21;22:22;23:23;24:24;25:24;26:26;27:27;28:30",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": [
+            15,
+            25,
+            28,
+            29
+          ],
+          "note": "Review wisdom and knowledge distinctions and all quantifiers."
+        },
+        "18": {
+          "french_target": "Dan.1.18",
+          "manual_map": "2-4:1-2;5-6~2;7~3;8:3;9-10:5-6;11-12:7-11;13:9;15:17;16:16;17:13;18-19:14-15;20-21:18;22:19",
+          "unresolved_hebrew": [
+            1,
+            14
+          ],
+          "unresolved_french": [
+            4,
+            12
+          ]
+        },
+        "19": {
+          "french_target": "Dan.1.19",
+          "manual_map": "2:3;3-4:4-5;5-6:1-2;7:6;8:13,16;9:15;10:7;11:8;12~9-11;13:17;14:18;15:19;16:20;17:21;18:22;19~23;20:24-28;21-22~27-28;23-24:29-30",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": [
+            12,
+            14
+          ]
+        },
+        "20": {
+          "french_target": "Dan.1.20",
+          "manual_map": "2:2;3:4;4:7-9;5:11-12;6:15;7:19;8-9:18;10-11:16-17;13:22;14:21;15:23;16:24;17:25-26;18:27;19-20:28-29;21-22:31;23:32;24:34;25:35;26:37;27:36",
+          "unresolved_hebrew": [
+            1,
+            12
+          ],
+          "unresolved_french": [
+            1,
+            3,
+            5,
+            6,
+            10,
+            13,
+            14,
+            20,
+            30,
+            33
+          ],
+          "note": "French explanatory first relative clause expands native wisdom phrase."
+        },
+        "21": {
+          "french_target": "Dan.1.21",
+          "manual_map": "1:1;2:2;3:3;4:4;5:7;6:6;7:8;8:10;9-10:9",
+          "unresolved_hebrew": [],
+          "unresolved_french": [
+            5
+          ]
+        }
+      }
+    }
+  ],
+  "next_native_reference": null,
+  "notes": [
+    "Draft only; ordinal bounds and inventory checked against committed projections using connector-side code; no Python CLI executed, no source changes or acceptance.",
+    "Provisional cohort Ezek.16–48, Dan.1–7; full source and routing preflight pending."
+  ]
+}
