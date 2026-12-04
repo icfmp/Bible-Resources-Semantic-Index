@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "partial connector-side second editorial pass, residuals pending",
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
   "scope": "Dan.1",
   "frozen_checkpoint_commit": "aff5fdd4b3443d536dcbb1807961d8eaff81c2a6",
   "frozen_draft_path": "work/macula-lsg-daniel-001-compact-manual-01.json",
@@ -221,6 +221,12 @@
           "ordinals": "1,12",
           "note": "Native waw is not separately expressed in the French wording; expressed conjunctions remain mapped."
         }
+      ],
+      "additions": [
+        {
+          "ordinals": "13",
+          "note": "French inserts coordination before the second relative clause in the expanded sentence."
+        }
       ]
     },
     "Dan.1.21": {
@@ -241,15 +247,8 @@
     "translated": 243,
     "relations": 449,
     "omissions": 32,
-    "additions": 2,
+    "additions": 3,
     "unaccounted_native": 0,
-    "unaccounted_french": 1
-  },
-  "problems": [
-    {
-      "key": "Dan.1.20",
-      "target": 13,
-      "word": "et"
-    }
-  ]
+    "unaccounted_french": 0
+  }
 }
