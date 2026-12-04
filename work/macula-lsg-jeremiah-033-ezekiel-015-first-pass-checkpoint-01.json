@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed; 31/40 staged projection ledgers, no cohort acceptance",
+  "status": "critical second pass complete; all 40 candidate ledgers reconstructed and fetched back; cohort-wide reconciliation and integration pending",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -832,7 +832,7 @@
   "draft_chapters_with_all_rows": 40,
   "draft_chapters_without_known_routing_blocker": 38,
   "review_chapters": 40,
-  "reconstructed_chapters": 31,
+  "reconstructed_chapters": 40,
   "next_manual": null,
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass.",
@@ -1727,7 +1727,7 @@
   "review_head": "092d0835ff2a699407c24aeb325359455b4aa6a0",
   "review_chapters_without_known_routing_blocker": 40,
   "review_lexical_threshold_blockers": [],
-  "next_action": "Ezek.7–15",
+  "next_action": "Cohort-wide reconciliation and atomic integration",
   "lexical_exception_approvals": [
     {
       "scope": "Ezek.3",
@@ -2008,9 +2008,39 @@
         "Ezek.6"
       ],
       "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-11.json",
+      "sha": "ca8bc672fa7c03fc66fc5baa514861b54f7f0249",
+      "chapters": [
+        "Ezek.7",
+        "Ezek.8",
+        "Ezek.9"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-12.json",
+      "sha": "f09663ef66593d27e039277c7991a71b0d6f026f",
+      "chapters": [
+        "Ezek.10",
+        "Ezek.11",
+        "Ezek.12"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-13.json",
+      "sha": "bd88d8f93f6dd31f66e9fe407c558c45795de891",
+      "chapters": [
+        "Ezek.13",
+        "Ezek.14",
+        "Ezek.15"
+      ],
+      "readback_verified": true
     }
   ],
-  "reconstruction_next": "Ezek.7–15",
+  "reconstruction_next": "Cohort-wide reconciliation and atomic integration",
   "boundary_review_totals_adjustment": {
     "relations": 3,
     "omitted_hebrew": 2,
