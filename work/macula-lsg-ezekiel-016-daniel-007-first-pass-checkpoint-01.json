@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "partial_first_pass",
+  "status": "All 40 connector-side critical review records present; formal plan binding, reconstruction and acceptance pending.",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -786,7 +786,7 @@
   },
   "progress": {
     "first_pass_complete": 40,
-    "second_pass_complete": 38,
+    "second_pass_complete": 40,
     "reconstructed": 0,
     "accepted": 0
   },
@@ -799,7 +799,7 @@
     "All 40 native chapter drafts complete and frozen. Daniel 2–7 target verse references checked for unique and complete expected coverage, including 3/4 and 5/6 boundary shifts. Full source-pin and canonical target chapter gate recomputation pending. Aramaic H/A language tags remain in source projections; Python adapter execution not verified. Critical second pass and full cohort plan/reconstruction still pending.",
     "Second-pass review decisions for Ezekiel 16–19 pinned to frozen first-pass blobs and projection hashes, with zero unaccounted occurrences under connector-side inventory checks. Formal cohort plan/draft digest binding, canonical target gate, CLI execution and reconstruction pending. No acceptance. Review files are editorial deltas, not CLI-ready envelopes."
   ],
-  "next_review_reference": "Dan.6.1",
+  "next_review_reference": null,
   "reviews": [
     {
       "scope": "Ezek.16",
@@ -1408,17 +1408,50 @@
         "unaccounted_french": 0
       },
       "corrected": 25
+    },
+    {
+      "scope": "Dan.6",
+      "path": "work/macula-lsg-daniel-006-review-01.json",
+      "sha": "dcac8bb5be44e37192210ccd1b82d17474b7deec",
+      "totals": {
+        "native_verses": 29,
+        "lexical": 406,
+        "translated": 394,
+        "relations": 876,
+        "omissions": 19,
+        "additions": 3,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "corrected": 28
+    },
+    {
+      "scope": "Dan.7",
+      "path": "work/macula-lsg-daniel-007-review-01.json",
+      "sha": "10dfd1874478c2d5668fbe81fcb1fbecb499f2ed",
+      "totals": {
+        "native_verses": 28,
+        "lexical": 383,
+        "translated": 368,
+        "relations": 855,
+        "omissions": 18,
+        "additions": 2,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "corrected": 24
     }
   ],
   "review_totals": {
-    "native_verses": 1142,
-    "lexical": 13520,
-    "translated": 13193,
-    "relations": 29844,
-    "omissions": 1438,
-    "additions": 280,
+    "native_verses": 1199,
+    "lexical": 14309,
+    "translated": 13955,
+    "relations": 31575,
+    "omissions": 1475,
+    "additions": 285,
     "unaccounted_native": 0,
     "unaccounted_french": 0
   },
-  "review_head": "2bbf1ff46446836ecfcea526dbd4ace378541b8c"
+  "review_head": "09ca556bec7e479aa251ad35c3cc8985701817a3",
+  "next_action": "Resolve noted semantic consistency issues and reconstruct final chapter artifacts from frozen drafts and reviewed deltas, preserving source and target pins."
 }
