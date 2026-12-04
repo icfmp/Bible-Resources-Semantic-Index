@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "critical second pass complete across all 40 chapters; unresolved routing and lexical threshold blockers; no reconstruction or acceptance",
+  "status": "critical second pass complete; lexical gates resolved by justified amendments and two chapter-specific delegated exceptions; cross-chapter routing remains pending; no reconstruction or acceptance",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -846,7 +846,8 @@
     "Jer 51–52 critical review saved, including explicit French additions, date expressions, repeated words and numerical distinctions. All Jeremiah draft rows of this cohort reread; Jer 38–39 routing blocker remains. No reconstruction, no source changes.",
     "Lamentations 1–5 critical review recorded. Native/LSG subject divergence Lam 3:22, emphatic repetitions, supplied Lord in 3:28, supplied yoke in 5:5, and interrogative recasting in 5:22 documented. No residual ordinals in this book; no reconstruction or acceptance.",
     "Ezekiel 1–5 critical review recorded; Ezek 1 and 3 remain below 95% after review, no exception; all ordinals accounted for in reviewed chapters. No reconstruction or acceptance.",
-    "Ezekiel 6–15 critical review recorded; all 987 native verses of cohort reread. Ezek 8:2 explicit native fire vs LSG man divergence documented. Ezek 9 and 10 below threshold after review; no exception approved. Jer 38–39 cross-chapter routing remains unresolved. No reconstruction or acceptance."
+    "Ezekiel 6–15 critical review recorded; all 987 native verses of cohort reread. Ezek 8:2 explicit native fire vs LSG man divergence documented. Ezek 9 and 10 below threshold after review; no exception approved. Jer 38–39 cross-chapter routing remains unresolved. No reconstruction or acceptance.",
+    "Individual residual audit of Ezekiel 1, 3, 9 and 10: 56 originally nontranslated lexical IDs examined; six additional occurrences translated by justified compound or speech/idiom groups; 50 still contextual or omitted, including 24 individually documented in two approved exceptions. Original review blobs preserved. No threshold relaxation elsewhere."
   ],
   "remaining_source_preflight": {
     "status": "All 40 chapter drafts have source projections and row inventories; Jer 38–39 cross-target-chapter fragment routing remains unresolved.",
@@ -1385,8 +1386,8 @@
     },
     {
       "scope": "Ezek.1",
-      "path": "work/macula-lsg-ezekiel-001-compact-review-01.json",
-      "sha": "63330d945fab865a76602761af6ecfeedcd6c7a9",
+      "path": "work/macula-lsg-ezekiel-001-compact-review-02.json",
+      "sha": "9b82cf02364212f1a2b1eb67fb748d2dc7d80f5d",
       "status": "second_pass_partial_cohort",
       "reviewed": 28,
       "corrected": 28,
@@ -1394,15 +1395,15 @@
         "native_verses": 28,
         "hebrew_units": 654,
         "french_units": 736,
-        "manual_relations": 655,
+        "manual_relations": 654,
         "omitted_hebrew": 56,
         "added_french": 9,
         "uncovered_hebrew_ordinals": 0,
         "uncovered_french_ordinals": 0,
         "lexical": 321,
-        "translated": 304
+        "translated": 306
       },
-      "threshold_status": "below_95_percent_no_exception"
+      "threshold_status": "meets_95_percent"
     },
     {
       "scope": "Ezek.2",
@@ -1427,8 +1428,8 @@
     },
     {
       "scope": "Ezek.3",
-      "path": "work/macula-lsg-ezekiel-003-compact-review-01.json",
-      "sha": "be2e5b413d6af7a7cadc0e41cea72b2179f7d49b",
+      "path": "work/macula-lsg-ezekiel-003-compact-review-02.json",
+      "sha": "45675a54da98c33f533a9f6772c40dd3d9b8a558",
       "status": "second_pass_partial_cohort",
       "reviewed": 27,
       "corrected": 26,
@@ -1436,13 +1437,13 @@
         "native_verses": 27,
         "hebrew_units": 637,
         "french_units": 704,
-        "manual_relations": 659,
+        "manual_relations": 661,
         "omitted_hebrew": 56,
         "added_french": 5,
         "uncovered_hebrew_ordinals": 0,
         "uncovered_french_ordinals": 0,
         "lexical": 295,
-        "translated": 279
+        "translated": 280
       },
       "threshold_status": "below_95_percent_no_exception"
     },
@@ -1553,8 +1554,8 @@
     },
     {
       "scope": "Ezek.9",
-      "path": "work/macula-lsg-ezekiel-009-compact-review-01.json",
-      "sha": "23d65b12f264a32a6c2df6a13932d48a25cac688",
+      "path": "work/macula-lsg-ezekiel-009-compact-review-02.json",
+      "sha": "466f8795393206cc48b9281d7daa2cbfc1fa07a2",
       "status": "second_pass_partial_cohort",
       "reviewed": 11,
       "corrected": 10,
@@ -1574,8 +1575,8 @@
     },
     {
       "scope": "Ezek.10",
-      "path": "work/macula-lsg-ezekiel-010-compact-review-01.json",
-      "sha": "917f26e5b6148e27f2102c122a68c34f5b68789c",
+      "path": "work/macula-lsg-ezekiel-010-compact-review-02.json",
+      "sha": "a16f8845a6f0299542b7caaacf13afd2d57c8fc5",
       "status": "second_pass_partial_cohort",
       "reviewed": 22,
       "corrected": 19,
@@ -1583,15 +1584,15 @@
         "native_verses": 22,
         "hebrew_units": 518,
         "french_units": 563,
-        "manual_relations": 519,
+        "manual_relations": 516,
         "omitted_hebrew": 75,
         "added_french": 4,
         "uncovered_hebrew_ordinals": 0,
         "uncovered_french_ordinals": 0,
         "lexical": 241,
-        "translated": 227
+        "translated": 230
       },
-      "threshold_status": "below_95_percent_no_exception"
+      "threshold_status": "meets_95_percent"
     },
     {
       "scope": "Ezek.11",
@@ -1704,37 +1705,190 @@
     "native_verses": 987,
     "hebrew_units": 22827,
     "french_units": 26569,
-    "manual_relations": 24239,
+    "manual_relations": 24237,
     "omitted_hebrew": 1757,
     "added_french": 176,
     "uncovered_hebrew_ordinals": 6,
     "uncovered_french_ordinals": 4,
     "lexical": 11521,
-    "translated": 11245
+    "translated": 11251
   },
   "review_head": "092d0835ff2a699407c24aeb325359455b4aa6a0",
   "review_chapters_without_known_routing_blocker": 38,
-  "review_lexical_threshold_blockers": [
-    {
-      "scope": "Ezek.1",
-      "translated": 304,
-      "lexical": 321
-    },
+  "review_lexical_threshold_blockers": [],
+  "next_action": "Resolve Jeremiah 38:28–39:1 generic cross-target-chapter native segmentation, then reconstruct with approved lexical evidence.",
+  "lexical_exception_approvals": [
     {
       "scope": "Ezek.3",
-      "translated": 279,
+      "path": "work/macula-lsg-ezekiel-003-lexical-exception-approval-01.json",
+      "commit": "5a220a260bfeba82852e598f8f7f0d901a534411",
+      "active_review_blob": "45675a54da98c33f533a9f6772c40dd3d9b8a558",
+      "translated": 280,
       "lexical": 295
     },
     {
       "scope": "Ezek.9",
+      "path": "work/macula-lsg-ezekiel-009-lexical-exception-approval-01.json",
+      "commit": "9b2bcba978fa8d9d9717b64dc5b840ec28aa31a9",
+      "active_review_blob": "466f8795393206cc48b9281d7daa2cbfc1fa07a2",
       "translated": 148,
       "lexical": 157
+    }
+  ],
+  "review_amendments": [
+    {
+      "scope": "Ezek.1",
+      "previous_path": "work/macula-lsg-ezekiel-001-compact-review-01.json",
+      "previous_sha": "63330d945fab865a76602761af6ecfeedcd6c7a9",
+      "path": "work/macula-lsg-ezekiel-001-compact-review-02.json",
+      "sha": "9b82cf02364212f1a2b1eb67fb748d2dc7d80f5d",
+      "amended_references": [
+        "Ezek.1.4",
+        "Ezek.1.26"
+      ],
+      "previous_totals": {
+        "native_verses": 28,
+        "hebrew_units": 654,
+        "french_units": 736,
+        "manual_relations": 655,
+        "omitted_hebrew": 56,
+        "added_french": 9,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 321,
+        "translated": 304
+      },
+      "totals": {
+        "native_verses": 28,
+        "hebrew_units": 654,
+        "french_units": 736,
+        "manual_relations": 654,
+        "omitted_hebrew": 56,
+        "added_french": 9,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 321,
+        "translated": 306
+      }
+    },
+    {
+      "scope": "Ezek.3",
+      "previous_path": "work/macula-lsg-ezekiel-003-compact-review-01.json",
+      "previous_sha": "be2e5b413d6af7a7cadc0e41cea72b2179f7d49b",
+      "path": "work/macula-lsg-ezekiel-003-compact-review-02.json",
+      "sha": "45675a54da98c33f533a9f6772c40dd3d9b8a558",
+      "amended_references": [
+        "Ezek.3.16"
+      ],
+      "previous_totals": {
+        "native_verses": 27,
+        "hebrew_units": 637,
+        "french_units": 704,
+        "manual_relations": 659,
+        "omitted_hebrew": 56,
+        "added_french": 5,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 295,
+        "translated": 279
+      },
+      "totals": {
+        "native_verses": 27,
+        "hebrew_units": 637,
+        "french_units": 704,
+        "manual_relations": 661,
+        "omitted_hebrew": 56,
+        "added_french": 5,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 295,
+        "translated": 280
+      }
+    },
+    {
+      "scope": "Ezek.9",
+      "previous_path": "work/macula-lsg-ezekiel-009-compact-review-01.json",
+      "previous_sha": "23d65b12f264a32a6c2df6a13932d48a25cac688",
+      "path": "work/macula-lsg-ezekiel-009-compact-review-02.json",
+      "sha": "466f8795393206cc48b9281d7daa2cbfc1fa07a2",
+      "amended_references": [
+        "Ezek.9.2",
+        "Ezek.9.3"
+      ],
+      "previous_totals": {
+        "native_verses": 11,
+        "hebrew_units": 326,
+        "french_units": 343,
+        "manual_relations": 335,
+        "omitted_hebrew": 39,
+        "added_french": 0,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 157,
+        "translated": 148
+      },
+      "totals": {
+        "native_verses": 11,
+        "hebrew_units": 326,
+        "french_units": 343,
+        "manual_relations": 335,
+        "omitted_hebrew": 39,
+        "added_french": 0,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 157,
+        "translated": 148
+      }
     },
     {
       "scope": "Ezek.10",
-      "translated": 227,
-      "lexical": 241
+      "previous_path": "work/macula-lsg-ezekiel-010-compact-review-01.json",
+      "previous_sha": "917f26e5b6148e27f2102c122a68c34f5b68789c",
+      "path": "work/macula-lsg-ezekiel-010-compact-review-02.json",
+      "sha": "a16f8845a6f0299542b7caaacf13afd2d57c8fc5",
+      "amended_references": [
+        "Ezek.10.1",
+        "Ezek.10.11",
+        "Ezek.10.13"
+      ],
+      "previous_totals": {
+        "native_verses": 22,
+        "hebrew_units": 518,
+        "french_units": 563,
+        "manual_relations": 519,
+        "omitted_hebrew": 75,
+        "added_french": 4,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 241,
+        "translated": 227
+      },
+      "totals": {
+        "native_verses": 22,
+        "hebrew_units": 518,
+        "french_units": 563,
+        "manual_relations": 516,
+        "omitted_hebrew": 75,
+        "added_french": 4,
+        "uncovered_hebrew_ordinals": 0,
+        "uncovered_french_ordinals": 0,
+        "lexical": 241,
+        "translated": 230
+      }
     }
   ],
-  "next_action": "Resolve Jer 38:28–39:1 routing and individually examine below-threshold lexical occurrences in Ezekiel 1, 3, 9 and 10; reconstruct only when applicable gates are met."
+  "review_lexical_threshold_exceptions": [
+    {
+      "scope": "Ezek.3",
+      "translated": 280,
+      "lexical": 295,
+      "approval_path": "work/macula-lsg-ezekiel-003-lexical-exception-approval-01.json"
+    },
+    {
+      "scope": "Ezek.9",
+      "translated": 148,
+      "lexical": 157,
+      "approval_path": "work/macula-lsg-ezekiel-009-lexical-exception-approval-01.json"
+    }
+  ]
 }
