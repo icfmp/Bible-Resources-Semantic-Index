@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "status": "connector_reconstructed_projection_checks_only",
+  "first_pass_commit": "44704142b04892e1041c43e48488026bb34f6990",
+  "second_pass_commit": "3c412159adc5485237133f7dbf4dc33bf17c8d6d",
+  "source_ref": "44704142b04892e1041c43e48488026bb34f6990",
+  "source_manifest_blobs": {
+    "lsg": "0e7b8faa225922d391446bb3ad5bcc44744ca971",
+    "macula": "224af2905118fb54adec439f3882347bda01580d"
+  },
+  "chapters": [
+    {
+      "scope": "Jer.33",
+      "path": "links/alignments/macula-lsg/jeremiah/033.json",
+      "sha": "d4cdeddfdf3e770b0dd7d36baf2053b361602351",
+      "statistics": {
+        "relations": 712,
+        "hebrew_units": 639,
+        "french_units": 785,
+        "lexical_content_units": 314,
+        "lexical_content_translation": 312,
+        "translation": {
+          "relations": 520,
+          "hebrew_units": 543,
+          "french_units": 586,
+          "single_original_relations": 504
+        },
+        "contextual": {
+          "relations": 192,
+          "hebrew_units": 196,
+          "french_units": 226,
+          "single_original_relations": 187
+        }
+      },
+      "native_verses": 26,
+      "verses": 26,
+      "explicit_omissions": 29,
+      "explicit_additions": 5,
+      "draft_blob": "8ff35a8b9d1c48d0ec3e3344213161c86987867a",
+      "review_blob": "798a86fe4699128cd2bf37ecc46781fb541d8221"
+    },
+    {
+      "scope": "Jer.34",
+      "path": "links/alignments/macula-lsg/jeremiah/034.json",
+      "sha": "7f620c98898b8facfc36f71d6e9f678fca79bb77",
+      "statistics": {
+        "relations": 694,
+        "hebrew_units": 664,
+        "french_units": 759,
+        "lexical_content_units": 320,
+        "lexical_content_translation": 315,
+        "translation": {
+          "relations": 543,
+          "hebrew_units": 564,
+          "french_units": 596,
+          "single_original_relations": 525
+        },
+        "contextual": {
+          "relations": 151,
+          "hebrew_units": 153,
+          "french_units": 187,
+          "single_original_relations": 149
+        }
+      },
+      "native_verses": 22,
+      "verses": 22,
+      "explicit_omissions": 50,
+      "explicit_additions": 1,
+      "draft_blob": "f1de8ee6fe3d4e9e02d0514f66a0970c4929db5c",
+      "review_blob": "7da94f33ee1a765566a6fe877e3d8e131b284365"
+    }
+  ],
+  "proof": {
+    "unique_native_ids": 1303,
+    "duplicate_native_ids": 0,
+    "uncovered_native": 0,
+    "uncovered_french": 0,
+    "ledger_blobs_fetched_back": true
+  },
+  "limitations": "Connector projection and review statistics checked, staged blobs fetched back. No Python CLI or raw-source validation, independent certification, acceptance, or publication."
+}
