@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "status": "second_pass_partial_cohort",
+  "first_pass_commit": "44704142b04892e1041c43e48488026bb34f6990",
+  "draft_blobs": [
+    "2acb8fd5a0a58e41843f493750e7024b9f4d4434"
+  ],
+  "source_pins": {
+    "lsg": "704902a435d4b769c9234facc50acc727c48dd87",
+    "macula": "2799187d0a88531677240688640a01db51785023",
+    "native": "45686e0a32f06378c94d188555b0a2f2ca552327"
+  },
+  "reviewed": [
+    "Ezek.15.1",
+    "Ezek.15.2",
+    "Ezek.15.3",
+    "Ezek.15.4",
+    "Ezek.15.5",
+    "Ezek.15.6",
+    "Ezek.15.7",
+    "Ezek.15.8"
+  ],
+  "corrections": {
+    "Ezek.15.1": {
+      "map": "2:6-7;3:2;3~1,3;4:4;5-6:5;7:8;8:10;8~9",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening conjunction implicit."
+        }
+      ],
+      "additions": []
+    },
+    "Ezek.15.3": {
+      "map": "2:1;3-4:2-3;5:4;6:5;7:6;8~7;9:8;10~10;11:10;12-13:9;14:12;14~11;15:13;16:15;17-18:14;19:18;20:17;20~16",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Interrogative particle implicit in French question."
+        }
+      ],
+      "additions": []
+    },
+    "Ezek.15.4": {
+      "map": "1:1;2:5;4:6;5:4;5~2-3;6:7;7:9;7~8;9:15;10:16;10~14;11:12;12:13;13:10;14:11;15:17;16:19;16~18;18:20;20:22;20~21;21:23;22:24-25",
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Article implicit in au feu."
+        },
+        {
+          "ordinals": "8",
+          "note": "Direct-object marker unexpressed."
+        },
+        {
+          "ordinals": "17",
+          "note": "Possessive suffix implicit in le milieu."
+        },
+        {
+          "ordinals": "19",
+          "note": "Interrogative particle implicit in French question."
+        }
+      ],
+      "additions": [],
+      "note": "Native useful for work rendered bon à quelque chose."
+    },
+    "Ezek.15.5": {
+      "map": "1:1;2:2;3:3;4~2;5:4;6:6,8;7:7;7~5;9:9;10-11:10-12;12:14;12~13;13:16;14:15;15:17;16:20;16~18-19;18:23;18~21-22;19~22;20~24;21:25",
+      "omissions": [
+        {
+          "ordinals": "8",
+          "note": "Predicative preposition implicit in French direct-object syntax."
+        },
+        {
+          "ordinals": "17",
+          "note": "Conjunction implicit at sentence boundary."
+        }
+      ],
+      "additions": [],
+      "note": "Native comparative construction expanded into question about remaining usefulness."
+    },
+    "Ezek.15.6": {
+      "map": "1-2:1-2;3:3;4:4;5-6:6;5~5;7:7;8-9:8;10:10;10~9,11;11:12;12:13;13:14;14:16;14~15,17;15:18;16:19;17:22;18:24;18~23;19:20-21;20:25;22:26;23:27;24:29;24~28;25:30;26:32;26~31;28:34;28~33,35;29:36",
+      "omissions": [
+        {
+          "ordinals": "21",
+          "note": "Article implicit in au feu."
+        },
+        {
+          "ordinals": "27",
+          "note": "Direct-object marker unexpressed."
+        }
+      ],
+      "additions": []
+    },
+    "Ezek.15.7": {
+      "map": "2:2;2~1;4:4;5:3;6:5;7:6;8:10;9~10;10:11;11:8-9;11~7;12:12;13:13;14:14;15:16;16:15;17:17;18:19;18~18;19:20;20:21;20~22;21:23;22:24;23:26;24:25;26:28;27:27;28:29;29:30",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening conjunction implicit."
+        },
+        {
+          "ordinals": "3,25",
+          "note": "Direct-object markers unexpressed."
+        }
+      ],
+      "additions": []
+    },
+    "Ezek.15.8": {
+      "map": "2:2;2~1;4:3;5:4;6:6;6~5;7:7-8;8:9-11;9~11;10:12;11-12:14;11~13;13:15",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening conjunction implicit."
+        },
+        {
+          "ordinals": "3",
+          "note": "Direct-object marker unexpressed."
+        }
+      ],
+      "additions": [],
+      "note": "Native cognate infidelity noun reinforces finite verb; French expresses a single predicate."
+    }
+  },
+  "notes": {
+    "Ezek.15.2": "Both native wood occurrences separately represented; comparative question expanded by French."
+  },
+  "totals": {
+    "native_verses": 8,
+    "hebrew_units": 160,
+    "french_units": 184,
+    "manual_relations": 168,
+    "omitted_hebrew": 15,
+    "added_french": 0,
+    "uncovered_hebrew_ordinals": 0,
+    "uncovered_french_ordinals": 0,
+    "lexical": 78,
+    "translated": 76
+  },
+  "threshold_status": "meets_95_percent",
+  "limitations": "Same-editor critical reread; connector-side ordinal and inventory inspection only; no CLI, reconstruction or independent certification."
+}
