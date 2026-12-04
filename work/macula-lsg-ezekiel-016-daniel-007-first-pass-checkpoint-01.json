@@ -10,7 +10,7 @@
     "scope_status": "provisional canonical cohort scope; full source and routing preflight not completed"
   },
   "previous_complete_checkpoint": "1fcb3df07fb2be1c7812fc6237505b31b368c771",
-  "draft_head": "3490c7cd759bcfa90e179fc3871e6cf402319247",
+  "draft_head": "bcd266c55ba4351f3c96c94cd33be71cacbba872",
   "drafts": [
     {
       "scope": "Ezek.16",
@@ -638,26 +638,45 @@
       },
       "source_lsg_projection_blob": "787be4d9c2d3596130d9f4d680a03c88374612d3",
       "source_macula_projection_blob": "d336019e502927adcca7397ab9a955d9a501aafa"
+    },
+    {
+      "scope": "Dan.1",
+      "path": "work/macula-lsg-daniel-001-compact-manual-01.json",
+      "sha": "888e6bbb72e6564a267873f554d19b0ed10d0e34",
+      "status": "draft_rows_complete",
+      "totals": {
+        "native_verses": 21,
+        "hebrew_units": 504,
+        "french_units": 539,
+        "manual_relations": 378,
+        "uncovered_hebrew_ordinals": 43,
+        "uncovered_french_ordinals": 77,
+        "lexical": 250,
+        "translated": 243,
+        "duplicate_relations": 0
+      },
+      "source_lsg_projection_blob": "3e3aac12ccd92514f40af051e8b777596ee2bd96",
+      "source_macula_projection_blob": "569666afefc1d8834ec70d3b0a4cb5559cb0dbe1"
     }
   ],
   "totals": {
-    "native_verses": 975,
-    "hebrew_units": 22707,
-    "french_units": 26791,
-    "manual_relations": 23896,
-    "uncovered_hebrew_ordinals": 2091,
-    "uncovered_french_ordinals": 707,
-    "lexical": 11294,
-    "translated": 11082,
+    "native_verses": 996,
+    "hebrew_units": 23211,
+    "french_units": 27330,
+    "manual_relations": 24274,
+    "uncovered_hebrew_ordinals": 2134,
+    "uncovered_french_ordinals": 784,
+    "lexical": 11544,
+    "translated": 11325,
     "duplicate_relations": 0
   },
   "progress": {
-    "first_pass_complete": 33,
+    "first_pass_complete": 34,
     "second_pass_complete": 0,
     "reconstructed": 0,
     "accepted": 0
   },
-  "next_native_reference": "Dan.1.1",
+  "next_native_reference": "Dan.2.1",
   "notes": [
     "All 16 draft references reconciled, new 10 fetched back; ordinal bounds and duplicate relation checks recorded at drafting. No Python execution, acceptance, or publication.",
     "Keep the 40-chapter scope; do not begin the second pass before all first-pass drafts are complete. Unresolved ordinals and provisional coverage are not acceptance evidence.",
