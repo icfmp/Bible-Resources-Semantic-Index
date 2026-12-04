@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "status": "connector_reconstructed_projection_checks_only",
+  "first_pass_commit": "44704142b04892e1041c43e48488026bb34f6990",
+  "second_pass_commit": "c1257b74c9fa4486358570f23318493811e41dce",
+  "source_ref": "44704142b04892e1041c43e48488026bb34f6990",
+  "source_manifest_blobs": {
+    "lsg": "0e7b8faa225922d391446bb3ad5bcc44744ca971",
+    "macula": "224af2905118fb54adec439f3882347bda01580d"
+  },
+  "chapters": [
+    {
+      "scope": "Lam.1",
+      "path": "links/alignments/macula-lsg/lamentations/001.json",
+      "sha": "ac0d3c75544c3317bf92eddaef659b2c6b5985b8",
+      "statistics": {
+        "relations": 616,
+        "hebrew_units": 553,
+        "french_units": 709,
+        "lexical_content_units": 299,
+        "lexical_content_translation": 293,
+        "translation": {
+          "relations": 466,
+          "hebrew_units": 490,
+          "french_units": 541,
+          "single_original_relations": 443
+        },
+        "contextual": {
+          "relations": 150,
+          "hebrew_units": 155,
+          "french_units": 183,
+          "single_original_relations": 145
+        }
+      },
+      "native_verses": 22,
+      "verses": 22,
+      "explicit_omissions": 16,
+      "explicit_additions": 10,
+      "draft_blob": "f738cadafaf59fad3ceada4d736f743748febe17",
+      "review_blob": "4b1806d6df313aa070f9cc9788a5a29ce1805b9c",
+      "source_projection_blobs": {
+        "macula": "9385a2086cbef2babff6f52d96c7eae69a488f32",
+        "lsg": "e281fb985b15712c9dc3ecbcc0c47acc7a25aa42"
+      }
+    },
+    {
+      "scope": "Lam.2",
+      "path": "links/alignments/macula-lsg/lamentations/002.json",
+      "sha": "8080ce9f2a8f72580b7daf19d3e24b0dc497edd3",
+      "statistics": {
+        "relations": 678,
+        "hebrew_units": 569,
+        "french_units": 823,
+        "lexical_content_units": 331,
+        "lexical_content_translation": 327,
+        "translation": {
+          "relations": 500,
+          "hebrew_units": 517,
+          "french_units": 592,
+          "single_original_relations": 483
+        },
+        "contextual": {
+          "relations": 178,
+          "hebrew_units": 178,
+          "french_units": 242,
+          "single_original_relations": 178
+        }
+      },
+      "native_verses": 22,
+      "verses": 22,
+      "explicit_omissions": 24,
+      "explicit_additions": 3,
+      "draft_blob": "d7314b218e80e1a234a7082037ddef85ef13e73c",
+      "review_blob": "13de9f5f7420a6202888c54b9beda6b1f4a3a745",
+      "source_projection_blobs": {
+        "macula": "672c5e25f764a0b986c4517788336d4525aa41dd",
+        "lsg": "23ecf5ffa1ede90f3cf72c5c9f17c9a14978f1e0"
+      }
+    },
+    {
+      "scope": "Lam.3",
+      "path": "links/alignments/macula-lsg/lamentations/003.json",
+      "sha": "3ce0d8a69ea2d4aff9648a8d36b9663044a4dda2",
+      "statistics": {
+        "relations": 718,
+        "hebrew_units": 593,
+        "french_units": 859,
+        "lexical_content_units": 312,
+        "lexical_content_translation": 307,
+        "translation": {
+          "relations": 517,
+          "hebrew_units": 535,
+          "french_units": 567,
+          "single_original_relations": 500
+        },
+        "contextual": {
+          "relations": 201,
+          "hebrew_units": 204,
+          "french_units": 305,
+          "single_original_relations": 198
+        }
+      },
+      "native_verses": 66,
+      "verses": 66,
+      "explicit_omissions": 22,
+      "explicit_additions": 3,
+      "draft_blob": "ebaddeb96f2ee87aaa76d0ca5df7270f83fb4bcc",
+      "review_blob": "a80990347271cc5953e2155354a098ebd8261197",
+      "source_projection_blobs": {
+        "macula": "0db08bae1b6de87b5eff3c513a79064f99a96852",
+        "lsg": "ebfac8df753a21ecb45b5a9c3a722f7f97d28d47"
+      }
+    }
+  ],
+  "proof": {
+    "ledger_blobs_fetched_back": true,
+    "uncovered_native": 0,
+    "uncovered_french": 0
+  },
+  "limitations": "Connector projection inventory and review statistics checked, staged blobs fetched back. No CLI/raw source validation, independent certification, acceptance or publication."
+}
