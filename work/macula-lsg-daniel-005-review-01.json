@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "partial connector-side second editorial pass, residuals pending",
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
   "scope": "Dan.5",
   "frozen_checkpoint_commit": "aff5fdd4b3443d536dcbb1807961d8eaff81c2a6",
   "frozen_draft_path": "work/macula-lsg-daniel-005-compact-manual-01.json",
@@ -169,6 +169,12 @@
           "ordinals": "1,7",
           "note": "Native waw is not separately expressed in the French wording; expressed conjunctions remain mapped."
         }
+      ],
+      "additions": [
+        {
+          "ordinals": "21",
+          "note": "French explicit copula fut in nominal dwelling clause."
+        }
       ]
     },
     "Dan.5.23": {
@@ -221,15 +227,8 @@
     "translated": 395,
     "relations": 959,
     "omissions": 14,
-    "additions": 2,
+    "additions": 3,
     "unaccounted_native": 0,
-    "unaccounted_french": 1
-  },
-  "problems": [
-    {
-      "key": "Dan.5.21",
-      "target": 21,
-      "word": "fut"
-    }
-  ]
+    "unaccounted_french": 0
+  }
 }
