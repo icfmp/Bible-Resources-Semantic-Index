@@ -70,16 +70,27 @@ def validate(ledger, hebrew, french, macula_extra=()):
         span = set(range(lf, ll + 1))
         require(not span.intersection(target_only), "Target-only verse overlaps native segment")
         covered.update(span)
+        bounds = segment.get("native_ordinals")
+        if "native_ordinals" in segment:
+            require(nf == nl and lf == ll and isinstance(bounds, list) and len(bounds) == 2
+                    and all(type(x) is int for x in bounds)
+                    and 1 <= bounds[0] <= bounds[1], "Invalid partial native segment bounds")
         native_verses = set()
+        ordinal = 0
         root = ET.fromstring(data)
         for node in root.iter("w"):
             ref = node.get("ref", "")
             m = re.search(r" (\d+):(\d+)!", ref)
             if m and int(m.group(1)) == nc and nf <= int(m.group(2)) <= nl:
+                ordinal += 1
+                if bounds is not None and not bounds[0] <= ordinal <= bounds[1]:
+                    continue
                 key = node.get(XML_ID)
                 require(key and key not in original, "Invalid/duplicate source identifier")
                 original[key] = node.get("pos")
                 native_verses.add(int(m.group(2)))
+        if bounds is not None:
+            require(bounds[1] <= ordinal, "Partial native segment exceeds source verse")
         require(native_verses == set(range(nf, nl + 1)), "Incomplete native segment")
     require(covered | target_only == set(range(first, last + 1)), "Target segment inventory mismatch")
     require(bool(original), "No source words")

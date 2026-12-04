@@ -256,6 +256,48 @@ class CohortTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "target-only"):
             self.report({**self.rows, "Gen.1.1": "1:2,2.1;2~1"}, set(self.rows), set())
 
+    def test_split_native_boundary(self):
+        self.chapter(2, {"1": "Suite."}, {1: [("e", "noun")]})
+        routing = {"identity_default": True, "split_routes": {
+            "Gen.1.2": [{"native_ordinals": [1, 1], "target": "Gen.1.2"},
+                        {"native_ordinals": [2, 2], "target": "Gen.2.1"}]}}
+        # Both chapters have full target inventories; each native ID belongs to one slice.
+        self.plan = cohort.make_plan(["Gen.1", "Gen.2"], routing)
+        self.put(self.plan_path, self.plan)
+        self.plan, self.f, self.h, self.routes = cohort.load_plan(self.plan_path)
+        self.assertEqual([w[0] for w in self.h["Gen.1.2#2-2"]], ["d"])
+        self.assertEqual(cohort.select_refs(self.h, ["Gen.1"]),
+                         ["Gen.1.1", "Gen.1.2#1-1", "Gen.1.2#2-2"])
+        self.rows = {"Gen.1.1": "1:2;2~1", "Gen.1.2#1-1": "1:1-2",
+                     "Gen.1.2#2-2": "1:1", "Gen.2.1": "1:1"}
+        self.draft = cohort.draft_envelope(self.plan, self.rows)
+        report, ledgers = self.report(self.rows, set(self.rows), set())
+        self.assertEqual(report["native_verses"], 3)
+        self.assertEqual(report["native_segments"], 4)
+        self.assertEqual(report["eligible_chapters"], 2)
+        self.assertEqual(ledgers["Gen.1"]["sources"]["macula"]["segments"][-1]["native_ordinals"], [1, 1])
+        self.assertEqual(ledgers["Gen.2"]["sources"]["macula"]["segments"][0]["native_ordinals"], [2, 2])
+        ids = [h for ledger in ledgers.values() for row in ledger["relations"] for h in row["hebrew"]]
+        self.assertEqual(sorted(ids), ["a", "b", "c", "d", "e"])
+        with self.assertRaises(ValueError):
+            cohort.decode("Gen.1.2#2-2", "2:1", self.f, self.h, self.routes)
+        for parts in ([{"native_ordinals": [1, 2], "target": "Gen.1.2"},
+                       {"native_ordinals": [2, 2], "target": "Gen.2.1"}],
+                      [{"native_ordinals": [1, 1], "target": "Gen.1.2"},
+                       {"native_ordinals": [3, 3], "target": "Gen.2.1"}],
+                      [{"native_ordinals": [1, 1], "target": "Gen.1.2"},
+                       {"native_ordinals": [2, 3], "target": "Gen.2.1"}],
+                      [{"native_ordinals": [1, 1], "target": "Gen.1.2"},
+                       {"native_ordinals": [2, 2], "target": "Exod.1.1"}]):
+            with self.assertRaises(ValueError):
+                cohort.make_plan(["Gen.1", "Gen.2"], {**routing, "split_routes": {"Gen.1.2": parts}})
+        with self.assertRaises(ValueError):
+            cohort.make_plan(["Gen.1", "Gen.2"], {**routing, "routes": {"Gen.1.2": "Gen.1.2"}})
+        tampered = {**self.plan, "targets": {**self.routes, "Gen.1.2#2-2": "Gen.1.2"}}
+        self.put(self.plan_path, tampered)
+        with self.assertRaisesRegex(ValueError, "Split targets"):
+            cohort.load_plan(self.plan_path)
+
     def test_shared_boundary_route(self):
         self.chapter(2, {"1": "Mot."}, {1: [("e", "noun")]})
         # The target inventory must remain complete; an unmapped verse is rejected.

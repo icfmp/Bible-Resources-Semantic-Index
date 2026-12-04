@@ -78,6 +78,25 @@ For example, the known Deuteronomy boundary can be expressed by mapping
 Deut.28.69 to Deut.29.1 and Deut.29.1–28 individually to Deut.29.2–29.
 Do not rely on an undocumented automatic shift. Shared target boundaries
 are permitted; an unexplained missing target inventory is rejected.
+For a native verse whose disjoint word ranges belong to different target
+chapters, use explicit `split_routes` instead of a whole-verse route:
+`{"split_routes":{"Book.1.9":[{"native_ordinals":[1,4],"target":"Book.1.9"},{"native_ordinals":[5,8],"target":"Book.2.1"}]}}`
+(illustrative). Each declared partition must cover the original verse's
+entire ordinal inventory in order, without gaps or overlaps, and must
+name distinct existing target verses in the same book. The plan retains
+the original verse identity and source pins. Internal decision keys such
+as `Book.1.9#5-8` refer to that original slice; H ordinals in its packet
+and map are local to the slice (1–4), while reconstructed relations use
+the original native IDs unchanged. All slices must be drafted and reviewed.
+Reports distinguish original native verse counts from decision segment
+counts when split routing is used. Scopes for packets remain native scopes.
+The ledger remains chapter-scoped: a partial source segment has optional
+`native_ordinals: [first,last]` with a single native and target verse.
+The raw-source validator verifies that slice against exact XML word order;
+the cohort plan guarantees the cross-ledger partition. This implementation
+and its regression fixtures are authored, not Python-execution-validated.
+A single relation spanning different target chapters remains unsupported;
+do not split a semantic group merely to make it fit.
 For an entire LSG verse genuinely absent from the pinned native source,
 declare `target_only` in the routing JSON as a mapping of full target
 references to nonempty editorial evidence notes. Review the source and
@@ -133,10 +152,10 @@ execution-validated by Python or the raw-source validator.
 
 Ordinals are 1-based; commas indicate discontinuous occurrences and hyphens
 inclusive ranges. A target such as 2.3-4 identifies tokens in verse 2 of
-the **routed LSG chapter**. Cross-chapter routing of complete native verses
-is supported; an individual relation spanning two target chapters is not
-yet represented by the chapter ledger contract. Stop and record such a case
-instead of flattening or guessing. For declared target-only verses, the
+the **routed LSG chapter**. Cross-chapter routing of complete native verses and explicit disjoint
+native slices is supported by the plan contract; an individual relation
+spanning two target chapters is not represented by the chapter ledger
+contract. Stop and record such a case instead of flattening or guessing. For declared target-only verses, the
 reconstructor generates standalone additions for all exact French token
 positions, with the pinned evidence note. The ledger records
 `target_only_verses` (target verse number as a string → evidence note).
@@ -166,7 +185,11 @@ Resume the current interrupted cohort without redoing Joshua 11–12:
 
 Legacy import checks exact projection and native blob identities and target
 routing, imports only manual_map rows, and does not convert an unresolved
-ordinal into an accepted omission. In particular, Josh.12.4 remains to be
+ordinal into an accepted omission. A partitioned legacy row is rejected
+unless `--skip-partitioned-legacy` is explicitly supplied. In that case
+supply separate slice-local decisions with `--decisions`, preserving the
+frozen original row and reviewed evidence as migration provenance; no
+automatic ordinal renumbering or editorial acceptance occurs. In particular, Josh.12.4 remains to be
 decided editorially. Keep the existing cohort checkpoint and candidate
 preparation files; they are not review evidence.
 

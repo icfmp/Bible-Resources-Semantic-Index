@@ -73,6 +73,51 @@ def split_ref(ref):
     return scope, int(v)
 
 
+def native_ref_parts(ref):
+    """Return original scope, verse and optional inclusive native ordinal bounds."""
+    base, sep, suffix = ref.partition("#")
+    scope, verse = split_ref(base)
+    if not sep:
+        return scope, verse, None
+    m = re.fullmatch(r"([1-9]\d*)-([1-9]\d*)", suffix)
+    require(m and int(m[1]) <= int(m[2]), f"Invalid native slice key: {ref}")
+    return scope, verse, (int(m[1]), int(m[2]))
+
+
+def partition_native(native, split_routes):
+    """Split only explicitly declared verses, preserving every exact native ID."""
+    require(isinstance(split_routes, dict) and set(split_routes) <= set(native),
+            "Unknown or invalid split native route")
+    sliced, routes = {}, {}
+    for ref, words in native.items():
+        if ref not in split_routes:
+            sliced[ref] = words
+            continue
+        parts = split_routes[ref]
+        require(isinstance(parts, list) and len(parts) >= 2,
+                f"{ref}: split requires multiple explicit parts")
+        next_ordinal, target_set = 1, set()
+        for part in parts:
+            require(isinstance(part, dict) and set(part) == {"native_ordinals", "target"},
+                    f"{ref}: invalid split part")
+            bounds, target = part["native_ordinals"], part["target"]
+            require(isinstance(bounds, list) and len(bounds) == 2 and
+                    all(type(x) is int for x in bounds), f"{ref}: invalid ordinal bounds")
+            first, last = bounds
+            require(first == next_ordinal and first <= last <= len(words),
+                    f"{ref}: split gap, overlap or invalid bounds")
+            require(isinstance(target, str), f"{ref}: invalid split target")
+            split_ref(target)
+            require(target not in target_set, f"{ref}: repeated split target")
+            target_set.add(target)
+            key = f"{ref}#{first}-{last}"
+            sliced[key] = words[first - 1:last]
+            routes[key] = target
+            next_ordinal = last + 1
+        require(next_ordinal == len(words) + 1, f"{ref}: incomplete split inventory")
+    return sliced, routes
+
+
 def expand_scopes(specs):
     result = []
     for spec in specs:
@@ -141,7 +186,7 @@ def route_inventory(french, native, routes, identity_default, target_only=None):
         require(target is not None, f"Explicit route required: {ref}")
         scope, v = split_ref(target)
         require(scope in french and v in french[scope], f"Target missing: {ref} -> {target}")
-        require(split_ref(ref)[0].split(".")[0] == scope.split(".")[0],
+        require(native_ref_parts(ref)[0].split(".")[0] == scope.split(".")[0],
                 f"Cross-book route not supported: {ref}")
         targets[ref] = target
     expected = {f"{s}.{v}" for s, verses in french.items() for v in verses}
@@ -161,13 +206,21 @@ def make_plan(chapters, routing):
     french, native, pins = corpus(chapters, native_chapters)
     target_only = routing.get("target_only", {})
     require(isinstance(target_only, dict), "Invalid target-only declarations")
-    targets = route_inventory(french, native, routing.get("routes", {}),
+    split_routes = routing.get("split_routes", {})
+    routes = routing.get("routes", {})
+    require(isinstance(routes, dict) and set(routes) <= set(native),
+            "Unknown or invalid native route")
+    native, split_targets = partition_native(native, split_routes)
+    require(not set(routes).intersection(split_routes), "Conflicting whole and split routes")
+    targets = route_inventory(french, native, {**routes, **split_targets},
                               routing.get("identity_default") is True, target_only)
     plan = {"schema_version": SCHEMA, "language": "hebrew", "chapters": chapters,
             "native_chapters": native_chapters, "source_pins": pins,
             "targets": targets, "status": "prepared_not_aligned"}
     if target_only:
         plan["target_only"] = target_only
+    if split_routes:
+        plan["split_routes"] = split_routes
     return plan
 
 
@@ -182,6 +235,9 @@ def load_plan(path):
     require(pins == plan["source_pins"], "Pinned projection or manifest changed")
     target_only = plan.get("target_only", {})
     require(isinstance(target_only, dict), "Invalid target-only declarations")
+    native, split_targets = partition_native(native, plan.get("split_routes", {}))
+    require(all(plan["targets"].get(k) == v for k, v in split_targets.items()),
+            "Split targets differ from pinned declarations")
     targets = route_inventory(french, native, plan["targets"], False, target_only)
     return plan, french, native, targets
 
@@ -222,8 +278,8 @@ def select_refs(native, scopes):
     if not scopes:
         return list(native)
     selected = set(expand_scopes(scopes))
-    require(selected <= {split_ref(r)[0] for r in native}, "Unknown selected scope")
-    return [r for r in native if split_ref(r)[0] in selected]
+    require(selected <= {native_ref_parts(r)[0] for r in native}, "Unknown selected scope")
+    return [r for r in native if native_ref_parts(r)[0] in selected]
 
 
 def normalize_row(value):
@@ -306,7 +362,7 @@ def load_draft(path, plan, french, native, targets):
     return draft
 
 
-def legacy_rows(paths, plan, native, targets):
+def legacy_rows(paths, plan, native, targets, skip_partitioned=False):
     rows = {}
     for path in paths:
         data = read(path)
@@ -318,6 +374,9 @@ def legacy_rows(paths, plan, native, targets):
                 if "manual_map" not in row:
                     continue
                 ref = f"{scope}.{verse}"
+                if ref in plan.get("split_routes", {}):
+                    require(skip_partitioned, f"{ref}: explicit migration to split decisions required")
+                    continue
                 target = row["french_target"]
                 require(ref in native and target == targets[ref], f"Legacy route mismatch: {ref}")
                 fp = plan["source_pins"]["lsg"][split_ref(target)[0]]
@@ -479,7 +538,9 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets,
             exception = validate_lexical_exception(scope, lexical_exceptions[scope],
                                                    lexical, translated, contextual, omitted)
         eligible = complete and (threshold_met or exception is not None)
-        reports[scope] = {"native_verses": len(refs), "drafted": sum(r in effective for r in refs),
+        reports[scope] = {"native_verses": len({r.partition("#")[0] for r in refs}),
+                          **({"native_segments": len(refs)} if plan.get("split_routes") else {}),
+                          "drafted": sum(r in effective for r in refs),
                           "reviewed": sum(r in reviewed for r in refs), "changed": sum(r in changed for r in refs),
                           "statistics": stats, "lexical_coverage": coverage,
                           "unaccounted_hebrew": missing_h, "unaccounted_french": missing_f,
@@ -491,14 +552,20 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets,
         if not eligible:
             continue
         segments = []
-        for ref in sorted(refs, key=lambda x: (split_ref(targets[x])[1], plan["native_chapters"].index(split_ref(x)[0]), split_ref(x)[1])):
-            ns, nv = split_ref(ref)
+        for ref in sorted(refs, key=lambda x: (split_ref(targets[x])[1],
+                          plan["native_chapters"].index(native_ref_parts(x)[0]),
+                          native_ref_parts(x)[1], native_ref_parts(x)[2] or (0, 0))):
+            ns, nv, bounds = native_ref_parts(ref)
             _, nc = split_scope(ns)
             _, fv = split_ref(targets[ref])
             pin = plan["source_pins"]["macula"][ns]
             seg = {"blob": pin["upstream_blob"], "native_chapter": nc,
                    "native_first": nv, "native_last": nv, "lsg_first": fv, "lsg_last": fv}
-            if segments and segments[-1]["blob"] == seg["blob"] and segments[-1]["native_chapter"] == nc and segments[-1]["native_last"]+1 == nv and segments[-1]["lsg_last"]+1 == fv:
+            if bounds is not None:
+                seg["native_ordinals"] = list(bounds)
+            if (segments and bounds is None and "native_ordinals" not in segments[-1]
+                    and segments[-1]["blob"] == seg["blob"] and segments[-1]["native_chapter"] == nc
+                    and segments[-1]["native_last"]+1 == nv and segments[-1]["lsg_last"]+1 == fv):
                 segments[-1]["native_last"] = nv
                 segments[-1]["lsg_last"] = fv
             else:
@@ -531,7 +598,9 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets,
         ledgers[scope] = ledger
     return {"schema_version": SCHEMA, "plan_sha256": digest(plan), "draft_sha256": digest(draft),
             "status": "projection_checks_only_not_independent_audit_or_publication",
-            "chapters": reports, "native_verses": len(native), "drafted": len(draft["rows"]),
+            "chapters": reports, "native_verses": len({r.partition("#")[0] for r in native}),
+            **({"native_segments": len(native)} if plan.get("split_routes") else {}),
+            "drafted": len(draft["rows"]),
             "reviewed": len(reviewed), "corrected": len(changed),
             "eligible_chapters": len(ledgers), "remaining_first_pass": [r for r in native if r not in draft["rows"]],
             "remaining_review": [r for r in native if r not in reviewed]}, ledgers
@@ -593,6 +662,8 @@ def main():
         elif cmd == "draft":
             p.add_argument("--base")
             p.add_argument("--legacy", action="append", default=[])
+            p.add_argument("--skip-partitioned-legacy", action="store_true",
+                           help="Explicitly omit legacy whole rows that require separate split decisions")
             p.add_argument("--decisions", action="append", default=[])
             p.add_argument("--out", required=True)
         else:
@@ -613,7 +684,8 @@ def main():
     plan, french, native, targets = load_plan(args.plan)
     if args.cmd == "draft":
         rows = dict(load_draft(args.base, plan, french, native, targets)["rows"]) if args.base else {}
-        for ref, row in legacy_rows(args.legacy, plan, native, targets).items():
+        for ref, row in legacy_rows(args.legacy, plan, native, targets,
+                                    args.skip_partitioned_legacy).items():
             require(ref not in rows, f"Duplicate imported decision: {ref}")
             rows[ref] = row
         for path in args.decisions:

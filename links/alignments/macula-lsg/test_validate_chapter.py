@@ -39,6 +39,25 @@ class ValidateChapterTest(unittest.TestCase):
         self.assertEqual(module.validate(self.d, self.h, self.f, (extra,)),
                          self.d["statistics"])
 
+    def test_partial_native_segment(self):
+        self.h = b'<chapter><w xml:id="a" ref="GEN 1:1!1" pos="noun">x</w><w xml:id="b" ref="GEN 1:1!2" pos="noun">y</w></chapter>'
+        self.d["sources"]["macula"]["blob"] = module.git_blob(self.h)
+        segment = {"blob": module.git_blob(self.h), "native_chapter": 1,
+                   "native_first": 1, "native_last": 1, "lsg_first": 1, "lsg_last": 1,
+                   "native_ordinals": [2, 2]}
+        self.d["sources"]["macula"]["segments"] = [segment]
+        self.d["relations"][0]["hebrew"] = ["b"]
+        self.assertEqual(module.validate(self.d, self.h, self.f), self.d["statistics"])
+        for bounds in ([0, 2], [2, 3], [2, 1], [True, 2], None):
+            bad = copy.deepcopy(self.d)
+            bad["sources"]["macula"]["segments"][0]["native_ordinals"] = bounds
+            with self.assertRaises(ValueError):
+                module.validate(bad, self.h, self.f)
+        bad = copy.deepcopy(self.d)
+        bad["relations"][0]["hebrew"] = ["a"]
+        with self.assertRaisesRegex(ValueError, "Unknown MACULA ID"):
+            module.validate(bad, self.h, self.f)
+
     def test_explicit_target_addition(self):
         self.f = self.f.replace(b"Mot", b"Mot plus")
         self.d["sources"]["lsg"].update(
