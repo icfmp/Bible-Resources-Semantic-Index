@@ -786,7 +786,7 @@
   },
   "progress": {
     "first_pass_complete": 40,
-    "second_pass_complete": 0,
+    "second_pass_complete": 4,
     "reconstructed": 0,
     "accepted": 0
   },
@@ -796,7 +796,85 @@
     "Keep the 40-chapter scope; do not begin the second pass before all first-pass drafts are complete. Unresolved ordinals and provisional coverage are not acceptance evidence.",
     "Ezek.24.24 includes explicit qualified targets in LSG 24.23; verify same-chapter routing and chapter-wide inventory at reconstruction. Full source inventory preflight attempted but connector exceeded per-call limit; no full inventory receipt produced.",
     "Ezek.41.15 includes qualified targets in LSG 41.16; chapter-wide target inventory checked. Ezek.42 provisional lexical coverage 216/228, below threshold; critical review pending, no exception approved.",
-    "All 40 native chapter drafts complete and frozen. Daniel 2–7 target verse references checked for unique and complete expected coverage, including 3/4 and 5/6 boundary shifts. Full source-pin and canonical target chapter gate recomputation pending. Aramaic H/A language tags remain in source projections; Python adapter execution not verified. Critical second pass and full cohort plan/reconstruction still pending."
+    "All 40 native chapter drafts complete and frozen. Daniel 2–7 target verse references checked for unique and complete expected coverage, including 3/4 and 5/6 boundary shifts. Full source-pin and canonical target chapter gate recomputation pending. Aramaic H/A language tags remain in source projections; Python adapter execution not verified. Critical second pass and full cohort plan/reconstruction still pending.",
+    "Second-pass review decisions for Ezekiel 16–19 pinned to frozen first-pass blobs and projection hashes, with zero unaccounted occurrences under connector-side inventory checks. Formal cohort plan/draft digest binding, canonical target gate, CLI execution and reconstruction pending. No acceptance. Review files are editorial deltas, not CLI-ready envelopes."
   ],
-  "next_review_reference": "Ezek.16.1"
+  "next_review_reference": "Ezek.20.1",
+  "reviews": [
+    {
+      "scope": "Ezek.16",
+      "path": "work/macula-lsg-ezekiel-016-review-01.json",
+      "sha": "17cc01cd11fd701f6871f1ed635a629cc318e333",
+      "totals": {
+        "native_verses": 63,
+        "lexical": 621,
+        "translated": 607,
+        "relations": 1581,
+        "omissions": 120,
+        "additions": 6,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "corrected": 54
+    },
+    {
+      "scope": "Ezek.17",
+      "path": "work/macula-lsg-ezekiel-017-review-01.json",
+      "sha": "7c54bbe6e4c160525d797a795490337949de4bb5",
+      "totals": {
+        "native_verses": 24,
+        "lexical": 303,
+        "translated": 301,
+        "relations": 680,
+        "omissions": 32,
+        "additions": 5,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "corrected": 20
+    },
+    {
+      "scope": "Ezek.18",
+      "path": "work/macula-lsg-ezekiel-018-review-01.json",
+      "sha": "bbfc67e22e10760d07be7844ea07692a0876ae15",
+      "totals": {
+        "native_verses": 32,
+        "lexical": 355,
+        "translated": 340,
+        "relations": 802,
+        "omissions": 43,
+        "additions": 8,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "corrected": 27
+    },
+    {
+      "scope": "Ezek.19",
+      "path": "work/macula-lsg-ezekiel-019-review-01.json",
+      "sha": "f70cec8e72dfac17f0ec838fef9c8bc2dce803bf",
+      "totals": {
+        "native_verses": 14,
+        "lexical": 136,
+        "translated": 133,
+        "relations": 305,
+        "omissions": 18,
+        "additions": 12,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "corrected": 11
+    }
+  ],
+  "review_totals": {
+    "native_verses": 133,
+    "lexical": 1415,
+    "translated": 1381,
+    "relations": 3368,
+    "omissions": 213,
+    "additions": 31,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  },
+  "review_head": "3fe12af93e846ebe934bffcf892842043b8604b0"
 }
