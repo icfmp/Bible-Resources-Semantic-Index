@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "status": "connector_reconstructed_projection_checks_only",
+  "first_pass_commit": "44704142b04892e1041c43e48488026bb34f6990",
+  "second_pass_commit": "fca674abc33aefc8958b9202a85134d1b77918b5",
+  "source_ref": "44704142b04892e1041c43e48488026bb34f6990",
+  "tooling_commit": "328c3515bf233f603600d83f74a2d5b7d5a4a09c",
+  "source_manifest_blobs": {
+    "lsg": "0e7b8faa225922d391446bb3ad5bcc44744ca971",
+    "macula": "224af2905118fb54adec439f3882347bda01580d"
+  },
+  "chapters": [
+    {
+      "scope": "Jer.38",
+      "path": "links/alignments/macula-lsg/jeremiah/038.json",
+      "sha": "46d248483f16a969e0383c163e6af57ba6790b18",
+      "statistics": {
+        "relations": 818,
+        "hebrew_units": 840,
+        "french_units": 866,
+        "lexical_content_units": 373,
+        "lexical_content_translation": 366,
+        "translation": {
+          "relations": 628,
+          "hebrew_units": 683,
+          "french_units": 703,
+          "single_original_relations": 585
+        },
+        "contextual": {
+          "relations": 190,
+          "hebrew_units": 193,
+          "french_units": 207,
+          "single_original_relations": 186
+        }
+      },
+      "native_verses": 28,
+      "native_segments": 28,
+      "verses": 28,
+      "explicit_omissions": 65,
+      "explicit_additions": 0,
+      "draft_blob": "a9e3ed3df03f523e2fa258bd2915784632420ac7",
+      "review_blob": "fef38c566816e349dc636f9d1b64c8b08dc296e2",
+      "native_segments_manifest": [
+        {
+          "blob": "b7ca3d62b915ca1c682f3afa170d2b091a71f9a5",
+          "native_chapter": 38,
+          "native_first": 1,
+          "native_last": 27,
+          "lsg_first": 1,
+          "lsg_last": 27
+        },
+        {
+          "blob": "b7ca3d62b915ca1c682f3afa170d2b091a71f9a5",
+          "native_chapter": 38,
+          "native_first": 28,
+          "native_last": 28,
+          "lsg_first": 28,
+          "lsg_last": 28,
+          "native_ordinals": [
+            1,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "Jer.39",
+      "path": "links/alignments/macula-lsg/jeremiah/039.json",
+      "sha": "3dfd24dc07b09795ee1b02a06ab29a537bec9547",
+      "statistics": {
+        "relations": 485,
+        "hebrew_units": 471,
+        "french_units": 499,
+        "lexical_content_units": 248,
+        "lexical_content_translation": 241,
+        "translation": {
+          "relations": 351,
+          "hebrew_units": 386,
+          "french_units": 377,
+          "single_original_relations": 323
+        },
+        "contextual": {
+          "relations": 134,
+          "hebrew_units": 135,
+          "french_units": 145,
+          "single_original_relations": 133
+        }
+      },
+      "native_verses": 19,
+      "native_segments": 19,
+      "verses": 18,
+      "explicit_omissions": 36,
+      "explicit_additions": 0,
+      "draft_blob": "e10c2c857c27861603c1d086f1abd59a4f30b9b3",
+      "review_blob": "1431d6305585389f133ca1817d21da07fca821de",
+      "native_segments_manifest": [
+        {
+          "blob": "b7ca3d62b915ca1c682f3afa170d2b091a71f9a5",
+          "native_chapter": 38,
+          "native_first": 28,
+          "native_last": 28,
+          "lsg_first": 1,
+          "lsg_last": 1,
+          "native_ordinals": [
+            13,
+            18
+          ]
+        },
+        {
+          "blob": "b1daec923221529e9c08e87c33495d354a86ea33",
+          "native_chapter": 39,
+          "native_first": 1,
+          "native_last": 18,
+          "lsg_first": 1,
+          "lsg_last": 18
+        }
+      ]
+    }
+  ],
+  "migration": {
+    "native_reference": "Jer.38.28",
+    "split_routes": {
+      "Jer.38.28": [
+        {
+          "native_ordinals": [
+            1,
+            12
+          ],
+          "target": "Jer.38.28"
+        },
+        {
+          "native_ordinals": [
+            13,
+            18
+          ],
+          "target": "Jer.39.1"
+        }
+      ]
+    },
+    "slice_local_decisions": {
+      "Jer.38.28#1-12": {
+        "map": "2:2;3:1;4:3;5:5;5~4,6;6:7;7:8;8:9;9:10;10~11;11:13;11~12,14;12:15",
+        "omissions": [
+          {
+            "ordinals": "1",
+            "note": "Opening conjunction implicit."
+          }
+        ],
+        "additions": []
+      },
+      "Jer.38.28#13-18": {
+        "map": "3-4:1;5:3-4;6:2",
+        "omissions": [
+          {
+            "ordinals": "1-2",
+            "note": "Opening conjunction and event formula absorbed by French temporal subordinate clause."
+          }
+        ],
+        "additions": []
+      }
+    },
+    "native_ids": [
+      "o240380280101",
+      "o240380280102",
+      "o240380280111",
+      "o240380280112",
+      "o240380280121",
+      "o240380280131"
+    ],
+    "target_tuples": [
+      [
+        1,
+        1,
+        0,
+        7
+      ],
+      [
+        1,
+        2,
+        8,
+        17
+      ],
+      [
+        1,
+        3,
+        18,
+        21
+      ],
+      [
+        1,
+        4,
+        22,
+        27
+      ]
+    ],
+    "review_evidence": {
+      "path": "work/macula-lsg-jeremiah-038-compact-review-01.json",
+      "sha": "fef38c566816e349dc636f9d1b64c8b08dc296e2",
+      "peer_path": "work/macula-lsg-jeremiah-039-compact-review-01.json",
+      "peer_sha": "1431d6305585389f133ca1817d21da07fca821de",
+      "proposal": {
+        "status": "editorial evidence only, not encoded or accepted",
+        "native_reference": "Jer.38.28",
+        "target_reference": "Jer.39.1",
+        "target_projection_blob": "07240609be4f8ebaafd03438275ba1c9dac8e72c",
+        "source_projection_blob": "d7cce2e5d7171d189924a9b5fd5a642be527e3f5",
+        "proposed_relations": [
+          {
+            "kind": "translation",
+            "hebrew_ordinals": [
+              15,
+              16
+            ],
+            "target_ordinals": [
+              1
+            ]
+          },
+          {
+            "kind": "translation",
+            "hebrew_ordinals": [
+              17
+            ],
+            "target_ordinals": [
+              3,
+              4
+            ]
+          },
+          {
+            "kind": "translation",
+            "hebrew_ordinals": [
+              18
+            ],
+            "target_ordinals": [
+              2
+            ]
+          }
+        ],
+        "proposed_omissions": [
+          {
+            "ordinals": "13-14",
+            "note": "Opening conjunction and event formula absorbed by French temporal subordinate clause."
+          }
+        ],
+        "note": "Target ordinals refer to LSG 39:1, not 38:28. Preserve native verse identity and source IDs; these decisions cannot yet be serialized in the maintained chapter-scoped ledger."
+      }
+    },
+    "source_projection_blobs": {
+      "native": "d7cce2e5d7171d189924a9b5fd5a642be527e3f5",
+      "target": "07240609be4f8ebaafd03438275ba1c9dac8e72c"
+    }
+  },
+  "proof": {
+    "unique_native_ids": 1311,
+    "original_native_verses": 46,
+    "native_decision_segments": 47,
+    "duplicate_native_ids": 0,
+    "uncovered_native": 0,
+    "uncovered_french": 0,
+    "ledger_blobs_fetched_back": true
+  },
+  "limitations": "Connector reconstruction and readback checks of projected sources only. CLI and raw-source validator extensions authored with regression fixtures, not execution-tested. No independent certification, acceptance, or publication."
+}
