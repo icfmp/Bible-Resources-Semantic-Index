@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed; 11/40 staged projection ledgers, no cohort acceptance",
+  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed; 20/40 staged projection ledgers, no cohort acceptance",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -832,7 +832,7 @@
   "draft_chapters_with_all_rows": 40,
   "draft_chapters_without_known_routing_blocker": 38,
   "review_chapters": 40,
-  "reconstructed_chapters": 11,
+  "reconstructed_chapters": 20,
   "next_manual": null,
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass.",
@@ -1727,7 +1727,7 @@
   "review_head": "092d0835ff2a699407c24aeb325359455b4aa6a0",
   "review_chapters_without_known_routing_blocker": 40,
   "review_lexical_threshold_blockers": [],
-  "next_action": "Jer.44–52, Lam.1–5, Ezek.1–15",
+  "next_action": "Lam.1–5, Ezek.1–15",
   "lexical_exception_approvals": [
     {
       "scope": "Ezek.3",
@@ -1939,9 +1939,39 @@
         "Jer.43"
       ],
       "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-04.json",
+      "sha": "569900a857d842fe448b76b824ebea93419cb4d7",
+      "chapters": [
+        "Jer.44",
+        "Jer.45",
+        "Jer.46"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-05.json",
+      "sha": "2fbf4472f5c773c1a5afd7481be3892a0f086bf7",
+      "chapters": [
+        "Jer.47",
+        "Jer.48",
+        "Jer.49"
+      ],
+      "readback_verified": true
+    },
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-06.json",
+      "sha": "434035f465cd7aea89ce3b92d684d0e4e9c6985a",
+      "chapters": [
+        "Jer.50",
+        "Jer.51",
+        "Jer.52"
+      ],
+      "readback_verified": true
     }
   ],
-  "reconstruction_next": "Jer.44–52, Lam.1–5, Ezek.1–15",
+  "reconstruction_next": "Lam.1–5, Ezek.1–15",
   "boundary_review_totals_adjustment": {
     "relations": 3,
     "omitted_hebrew": 2,
