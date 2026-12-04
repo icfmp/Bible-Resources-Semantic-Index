@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "partial connector-side second editorial pass, residuals pending",
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
   "scope": "Ezek.47",
   "frozen_checkpoint_commit": "aff5fdd4b3443d536dcbb1807961d8eaff81c2a6",
   "frozen_draft_path": "work/macula-lsg-ezekiel-047-compact-manual-01.json",
@@ -155,7 +155,7 @@
       ]
     },
     "Ezek.47.8": {
-      "map": "2:3;3-4:2;5-6:5;7-8:4;9:6;10:7;11:8;12:9;14:10;16:11;17:12;18:13;19:14;20:15;21:16;22-24:17-19;25-28:24-26;30:21-23;32:32-33;33-34:27-28;2~1;13~10;30~20",
+      "map": "2:3;3-4:2;5-6:5;7-8:4;9:6;10:7;11:8;12:9;14:10;16:11;17:12;18:13;19:14;20:15;21:16;22-24:17-19;25-28:24-26;30:21-23;32:32-33;33-34:27-28;2~1;13~10;30~20;29~20",
       "omissions": [
         {
           "ordinals": "1,15,31",
@@ -191,7 +191,7 @@
       ]
     },
     "Ezek.47.10": {
-      "map": "3:3-4;4:5;5:6;6:1-2;7:8;8-9:9;11:10;12-13:11;14:13;15-16:14-15;17:16-18;18-20:21-23;21~18;22:19-20;23~20;24:24;25:25-26;26:28;27:30;29:29;30:35;31:34;3~7;14~12;25~27;28~29;30~31-33",
+      "map": "3:3-4;4:5;5:6;6:1-2;7:8;8-9:9;11:10;12-13:11;14,17:13;15-16:14-15;18-20:21-23;21:16-18;22:19-20;23~20;24:24;25:25-26;26:28;27:30;29:29;30:35;31:34;3~7;14~12;25~27;28~29;30~31-33",
       "omissions": [
         {
           "ordinals": "2",
@@ -313,7 +313,7 @@
       ]
     },
     "Ezek.47.22": {
-      "map": "2~1;3:3,6-8;4-5:2;6-7:4-5;8-9:9-10;10:11;11:12;12-13:13-14;14-15:15-16;16:17;17:18;18:20;19:21;20:22;21:23-24;22:25;23:26;24:28;26~29-31;27-28~29-30;29:32;30:33;31:34;32:36;33:37;34-35:43-44;36:39-41;37-38:42;39:45;40~45;41:47;42:48;17~19;23~27;32~35;36~38;41~46",
+      "map": "2~1;3:3,6-8;4-5:2;6-7:4-5;8-9:9-10;10:11;11:12;12-13:13-14;14-15:15-16;16:17;17:18;18:20;19:21;20:22;21:23-24;22:25;23:26;24:28;26~29-31;27-28~29-30;29:32;30:33;31:34;32:36;33:37;34-35:43-44;36:39-41;37-38:42;39-40:45;41:47;42:48;17~19;23~27;32~35;36~38;41~46",
       "omissions": [
         {
           "ordinals": "1,25",
@@ -339,28 +339,20 @@
     "Ezek.47.3": "Water depth expressed by an explicit French possession clause.",
     "Ezek.47.4": "Two repeated measuring acts; French supplies units and depth predicates.",
     "Ezek.47.8": "French supplies the sea as the source of the waters in the last clause.",
-    "Ezek.47.10": "Opening existence formula omitted; fishing places and net spreading rendered idiomatically.",
+    "Ezek.47.10": "The native nominal net-spreading clause (14,17) is rendered jointly by the French finite predicate. The following existence verb (21) supplies il y aura in the fish clause, not the preceding net-spreading clause.",
     "Ezek.47.13": "Joseph's portions are plural in the native source; French specifies two.",
     "Ezek.47.17": "Tsaphon is retained as printed in the pinned LSG.",
     "Ezek.47.18": "Northern is explicitly supplied by French; directional repetitions retained contextually.",
-    "Ezek.47.22": "Native they shall be to you as native-born is recast as a French recognition predicate."
+    "Ezek.47.22": "Native they shall be to you as native-born is recast as a French recognition predicate. The compound בתוך jointly renders parmi in the final allocation clause."
   },
   "totals": {
     "native_verses": 23,
     "lexical": 286,
-    "translated": 271,
-    "relations": 514,
+    "translated": 273,
+    "relations": 513,
     "omissions": 38,
     "additions": 17,
-    "unaccounted_native": 1,
+    "unaccounted_native": 0,
     "unaccounted_french": 0
-  },
-  "problems": [
-    {
-      "key": "Ezek.47.8",
-      "source": 29,
-      "word": "הַ",
-      "lemma": "הַ"
-    }
-  ]
+  }
 }
