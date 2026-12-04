@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "critical second pass complete; all 40 candidate ledgers reconstructed and fetched back; cohort-wide reconciliation and integration pending",
+  "status": "production_cohort_complete",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -833,7 +833,7 @@
   "draft_chapters_without_known_routing_blocker": 38,
   "review_chapters": 40,
   "reconstructed_chapters": 40,
-  "next_manual": null,
+  "next_manual": "Ezek.16.1",
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass.",
     "Lamentations 3:22 native first-person-plural verb differs from LSG predication; Ezekiel 3:9 second native prohibition lacks explicit LSG clause. Do not silently harmonize or inflate coverage.",
@@ -858,7 +858,8 @@
     "Ezekiel 6–15 critical review recorded; all 987 native verses of cohort reread. Ezek 8:2 explicit native fire vs LSG man divergence documented. Ezek 9 and 10 below threshold after review; no exception approved. Jer 38–39 cross-chapter routing remains unresolved. No reconstruction or acceptance.",
     "Individual residual audit of Ezekiel 1, 3, 9 and 10: 56 originally nontranslated lexical IDs examined; six additional occurrences translated by justified compound or speech/idiom groups; 50 still contextual or omitted, including 24 individually documented in two approved exceptions. Original review blobs preserved. No threshold relaxation elsewhere.",
     "Jeremiah 38:28–39:1 boundary resolved in staged connector reconstruction, preserving all 1,311 unique native IDs across two chapters and 1,365 French token positions. Two source omissions and three translation relations account for the original residual. Generic plan/validator code and regression fixtures committed, not Python-execution-validated. Raw-source gate pending.",
-    "Jeremiah 33–34 staged and fetched back after connector disconnection during attempted 33–35 group. No unrecorded blob treated as completed."
+    "Jeremiah 33–34 staged and fetched back after connector disconnection during attempted 33–35 group. No unrecorded blob treated as completed.",
+    "All forty candidates integrated in one verified commit; 43 new blobs (40 ledgers, source inventory, routing argument and cohort receipt); existing source and ledger blobs unchanged. No Python CLI or raw-source validation, independent audit, merge or publication."
   ],
   "remaining_source_preflight": {
     "status": "All 40 chapter drafts have source projections and row inventories; Jer 38–39 cross-target-chapter fragment routing remains unresolved.",
@@ -1727,7 +1728,7 @@
   "review_head": "092d0835ff2a699407c24aeb325359455b4aa6a0",
   "review_chapters_without_known_routing_blocker": 40,
   "review_lexical_threshold_blockers": [],
-  "next_action": "Cohort-wide reconciliation and atomic integration",
+  "next_action": "Next production cohort, starting Ezekiel 16",
   "lexical_exception_approvals": [
     {
       "scope": "Ezek.3",
@@ -2040,7 +2041,7 @@
       "readback_verified": true
     }
   ],
-  "reconstruction_next": "Cohort-wide reconciliation and atomic integration",
+  "reconstruction_next": null,
   "boundary_review_totals_adjustment": {
     "relations": 3,
     "omitted_hebrew": 2,
@@ -2048,5 +2049,31 @@
     "uncovered_hebrew_ordinals": -6,
     "uncovered_french_ordinals": -4,
     "receipt_sha": "835fd8e280c3eaf2fa4e5af6d0881c84380d6813"
+  },
+  "source_ref": "44704142b04892e1041c43e48488026bb34f6990",
+  "source_inventory": {
+    "path": "work/macula-lsg-jeremiah-033-ezekiel-015-source-inventory-01.json",
+    "sha": "fa88c3ed4b2995be374ebcb015e464d75d3d2dcf"
+  },
+  "routing_input": {
+    "path": "work/macula-lsg-jeremiah-033-ezekiel-015-routing-01.json",
+    "sha": "b3c991a18311ea2a1d97a366b100b7373f635f63",
+    "format": "routing argument for maintained cohort CLI, inspected and connector reconstructed, not Python-execution-validated"
+  },
+  "reconstruction_receipt": {
+    "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-01.json",
+    "sha": "87a186f155e5b2d97d1d82649893f771258974ae"
+  },
+  "next_reconstruction": null,
+  "editorial_acceptance": {
+    "basis": "Two recorded same-editor editorial passes, verified reconstruction and readback of all 40 ledgers, complete accounted-for projected inventories and per-chapter lexical gates (38 meet default threshold, 2 explicit delegated exceptions). Generic boundary split reconstructed and partition checked. Same-editor production gate only under maintained method and owner decision; independent audit is complementary and publication is separate.",
+    "integration_commit": "d87f0f961c0fb66fa89cc9ccb5259a477b201d76",
+    "independent_audit": false,
+    "publication_authorized": false,
+    "next_canonical_chapter": "Ezek.16",
+    "lexical_exceptions": [
+      "Ezek.3",
+      "Ezek.9"
+    ]
   }
 }
