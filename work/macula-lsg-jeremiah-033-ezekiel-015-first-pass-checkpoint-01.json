@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "critical second pass complete; lexical gates resolved by justified amendments and two chapter-specific delegated exceptions; cross-chapter routing remains pending; no reconstruction or acceptance",
+  "status": "critical second pass complete; lexical gates resolved; boundary reconstructed as disjoint native slices; 2/40 staged projection ledgers, no cohort acceptance",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -765,7 +765,7 @@
           27
         ]
       ],
-      "status": "unresolved; not source omission or target addition",
+      "status": "resolved in staged projection reconstruction; CLI and raw XML/OSIS validation pending",
       "reason": "The final native clause of Jeremiah 38:28 opens LSG 39:1. One native verse is split between two canonical French chapters. The maintained chapter ledger contract does not yet support this representation. Keep the affected pair pending; implement and validate generic cross-target-chapter native segments before acceptance.",
       "review_evidence": {
         "path": "work/macula-lsg-jeremiah-038-compact-review-01.json",
@@ -817,13 +817,22 @@
           ],
           "note": "Target ordinals refer to LSG 39:1, not 38:28. Preserve native verse identity and source IDs; these decisions cannot yet be serialized in the maintained chapter-scoped ledger."
         }
+      },
+      "resolution": {
+        "tooling_commit": "328c3515bf233f603600d83f74a2d5b7d5a4a09c",
+        "receipt": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-boundary-38-39.json",
+        "receipt_sha": "835fd8e280c3eaf2fa4e5af6d0881c84380d6813",
+        "ledger_blobs": [
+          "46d248483f16a969e0383c163e6af57ba6790b18",
+          "3dfd24dc07b09795ee1b02a06ab29a537bec9547"
+        ]
       }
     }
   ],
   "draft_chapters_with_all_rows": 40,
   "draft_chapters_without_known_routing_blocker": 38,
   "review_chapters": 40,
-  "reconstructed_chapters": 0,
+  "reconstructed_chapters": 2,
   "next_manual": null,
   "notes": [
     "Draft lexical counts are provisional and not evidence of semantic acceptance. No source modifications; no Python CLI or publication validation. The split must be represented generically, never as an invented source omission/target addition. Complete all 40 first-pass scopes and freeze before beginning critical comparative second pass.",
@@ -847,7 +856,8 @@
     "Lamentations 1–5 critical review recorded. Native/LSG subject divergence Lam 3:22, emphatic repetitions, supplied Lord in 3:28, supplied yoke in 5:5, and interrogative recasting in 5:22 documented. No residual ordinals in this book; no reconstruction or acceptance.",
     "Ezekiel 1–5 critical review recorded; Ezek 1 and 3 remain below 95% after review, no exception; all ordinals accounted for in reviewed chapters. No reconstruction or acceptance.",
     "Ezekiel 6–15 critical review recorded; all 987 native verses of cohort reread. Ezek 8:2 explicit native fire vs LSG man divergence documented. Ezek 9 and 10 below threshold after review; no exception approved. Jer 38–39 cross-chapter routing remains unresolved. No reconstruction or acceptance.",
-    "Individual residual audit of Ezekiel 1, 3, 9 and 10: 56 originally nontranslated lexical IDs examined; six additional occurrences translated by justified compound or speech/idiom groups; 50 still contextual or omitted, including 24 individually documented in two approved exceptions. Original review blobs preserved. No threshold relaxation elsewhere."
+    "Individual residual audit of Ezekiel 1, 3, 9 and 10: 56 originally nontranslated lexical IDs examined; six additional occurrences translated by justified compound or speech/idiom groups; 50 still contextual or omitted, including 24 individually documented in two approved exceptions. Original review blobs preserved. No threshold relaxation elsewhere.",
+    "Jeremiah 38:28–39:1 boundary resolved in staged connector reconstruction, preserving all 1,311 unique native IDs across two chapters and 1,365 French token positions. Two source omissions and three translation relations account for the original residual. Generic plan/validator code and regression fixtures committed, not Python-execution-validated. Raw-source gate pending."
   ],
   "remaining_source_preflight": {
     "status": "All 40 chapter drafts have source projections and row inventories; Jer 38–39 cross-target-chapter fragment routing remains unresolved.",
@@ -1705,18 +1715,18 @@
     "native_verses": 987,
     "hebrew_units": 22827,
     "french_units": 26569,
-    "manual_relations": 24237,
-    "omitted_hebrew": 1757,
+    "manual_relations": 24240,
+    "omitted_hebrew": 1759,
     "added_french": 176,
-    "uncovered_hebrew_ordinals": 6,
-    "uncovered_french_ordinals": 4,
+    "uncovered_hebrew_ordinals": 0,
+    "uncovered_french_ordinals": 0,
     "lexical": 11521,
-    "translated": 11251
+    "translated": 11253
   },
   "review_head": "092d0835ff2a699407c24aeb325359455b4aa6a0",
-  "review_chapters_without_known_routing_blocker": 38,
+  "review_chapters_without_known_routing_blocker": 40,
   "review_lexical_threshold_blockers": [],
-  "next_action": "Resolve Jeremiah 38:28–39:1 generic cross-target-chapter native segmentation, then reconstruct with approved lexical evidence.",
+  "next_action": "Jer.33–37 (Jer.38–39 already staged), then Jer.40–Ezek.15",
   "lexical_exception_approvals": [
     {
       "scope": "Ezek.3",
@@ -1890,5 +1900,24 @@
       "lexical": 157,
       "approval_path": "work/macula-lsg-ezekiel-009-lexical-exception-approval-01.json"
     }
-  ]
+  ],
+  "reconstruction_receipts": [
+    {
+      "path": "work/macula-lsg-jeremiah-033-ezekiel-015-reconstruction-receipts/group-boundary-38-39.json",
+      "sha": "835fd8e280c3eaf2fa4e5af6d0881c84380d6813",
+      "chapters": [
+        "Jer.38",
+        "Jer.39"
+      ]
+    }
+  ],
+  "reconstruction_next": "Jer.33–37 (Jer.38–39 already staged), then Jer.40–Ezek.15",
+  "boundary_review_totals_adjustment": {
+    "relations": 3,
+    "omitted_hebrew": 2,
+    "translated": 2,
+    "uncovered_hebrew_ordinals": -6,
+    "uncovered_french_ordinals": -4,
+    "receipt_sha": "835fd8e280c3eaf2fa4e5af6d0881c84380d6813"
+  }
 }
