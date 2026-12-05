@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "status": "manual first pass native Joel 3 complete; cohort first pass incomplete; critical second pass pending; projection-only checks",
+  "routing": "Native Joel.3.1–5 -> LSG Joel.2.28–32; every verse pair compared",
+  "chapters": [
+    {
+      "scope": "Joel.3",
+      "source_lsg_sha256": "5489c6bbd0e265e6b1d4892c2b15038258a115d6d98cd7975f8c372e545983f9",
+      "source_lsg_projection_blob": "a7d55f11615bc5f7781ffc981010a7dc23427f1e",
+      "source_macula_blob": "6c459b54cc2ffe383cdad07d7e3d8959be74eee9",
+      "source_macula_projection_blob": "2d57c45f7da0f4fdbb8eda4b5ebd66188c941f77",
+      "additional_target_projections": [],
+      "primary_target_scope": "Joel.2",
+      "totals": {
+        "native_verses": 5,
+        "hebrew_units": 110,
+        "french_units": 116,
+        "manual_relations": 114,
+        "uncovered_hebrew_ordinals": 8,
+        "uncovered_french_ordinals": 1,
+        "lexical": 55,
+        "translated": 54,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Joel.2.28",
+          "manual_map": "2~1;3:1;4:2;5:4;5~3;6~6;7:6;8:5;9:7;10:8;11:9;13:15;14:11;15:10;16:12;17:14;18:13;19:17;20:16;21:20;21~19;22:18;24:23-24;25:22;26:26;26~25;27:18,26",
+          "unresolved_hebrew": [
+            1,
+            12,
+            23
+          ],
+          "unresolved_french": [
+            21
+          ]
+        },
+        "2": {
+          "french_target": "Joel.2.29",
+          "manual_map": "2:1;3:2;4:3;5:4;6:5;7:6;8:7;9:8;10:9;11~10;12:11;13~10;14:10-11;15:13;15~12;16~15;17:15;18:14",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": []
+        },
+        "3": {
+          "french_target": "Joel.2.30",
+          "manual_map": "2:2-3;2~1;3:5;3~4;4:6;5:7;6:8;7:9;8:10;9:11;10:12;11:14;11~13;13:16;13~15;14:17;15:19;15~18,20;16:21",
+          "unresolved_hebrew": [
+            1,
+            12
+          ],
+          "unresolved_french": []
+        },
+        "4": {
+          "french_target": "Joel.2.31",
+          "manual_map": "1:1;2:2;3:3-4;4:5;5:6;6:7;7:8;8:9;9:10;10:11;11-12:12;13:13;14:15;14~14,16;15:17;16~18-20;17:21;18:22;19~23;20:23",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "5": {
+          "french_target": "Joel.2.32",
+          "manual_map": "2:1;3-4:2;5:3;6~5;7:5;7~4,6;8:7;9:9;9~8;11:13;12:15;12~14,16;13:17;14:18;15:19;16:20;17:12;18:11;18~10;19-20:21;21:23;21~22;22:24;23:25;24:26;25:27;26:28;27:29;28:30;29:31",
+          "unresolved_hebrew": [
+            1,
+            10
+          ],
+          "unresolved_french": []
+        }
+      }
+    }
+  ],
+  "next_native_reference": "Joel.4.1",
+  "notes": [
+    "Unresolved occurrences deliberately retained; critical review after complete cohort first pass. Check Joel 2.17 rule/taunt, 2.23 righteousness/season and 3.1 ellipsis in prophetic parallelism. No Python execution, raw-source validation or release."
+  ]
+}
