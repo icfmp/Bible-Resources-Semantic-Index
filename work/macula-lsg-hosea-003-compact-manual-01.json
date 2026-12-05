@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "status": "manual first pass native Hosea 3 complete; cohort first pass incomplete; critical second pass pending; projection-only checks",
+  "routing": "Identity for reviewed Hosea 3 verses confirmed by passage comparison; full cohort routing preflight pending",
+  "chapters": [
+    {
+      "scope": "Hos.3",
+      "source_lsg_sha256": "55a0f4f40467ccb332af72d4347b9f5a321f41be8454c582666a23f35c0f2f47",
+      "source_lsg_projection_blob": "1e5cfce060c1cdf5739f4dff2b1af75c9079e397",
+      "source_macula_blob": "25ef4acf19139c65fe9abaef54d948e21da14392",
+      "source_macula_projection_blob": "f00868c310e8b74c97e74ec64673e8ebd74f0b97",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 5,
+        "hebrew_units": 114,
+        "french_units": 125,
+        "manual_relations": 114,
+        "uncovered_hebrew_ordinals": 10,
+        "uncovered_french_ordinals": 3,
+        "lexical": 58,
+        "translated": 58,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Hos.3.1",
+          "manual_map": "2:3;3:1;4-5:2;6:5;7:4;8:7,15;9:9;9~8;10:10;11:12;11~11;12:13;13:14;14:16;15:18;16:17;17~20;18:20;18~19;19:21;20~22;21~23;22:23-24;23:25;24:27;25:26;26:28;27:30;27~29;28:32;28~31,33;29:34",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": [
+            6
+          ]
+        },
+        "2": {
+          "french_target": "Hos.3.2",
+          "manual_map": "2:2;2~1;3~2;6:3;7-8:4;9:6;11:8;11~7;12:9;13:10;14:12;14~11;15:13",
+          "unresolved_hebrew": [
+            1,
+            4,
+            5,
+            10
+          ],
+          "unresolved_french": [
+            5
+          ]
+        },
+        "3": {
+          "french_target": "Hos.3.3",
+          "manual_map": "1:1;2:4;2~2;3-4:3;5-6:6;7:5;8:7;9:8;10:9,12;11:11,15;11~10,13-14;13:16,19;14:17;15:18;16:20;17:21;18:24-25;19:22;20:26;21:27",
+          "unresolved_hebrew": [
+            12
+          ],
+          "unresolved_french": [
+            23
+          ]
+        },
+        "4": {
+          "french_target": "Hos.3.4",
+          "manual_map": "1:1;2-3:6;4:5;5:3;5~2;6:4;7:7;8:8;10:9;11:10;13:11;14:12;16:13;17:14;19:15;20:16;21:17;22:19;22~18",
+          "unresolved_hebrew": [
+            9,
+            12,
+            15,
+            18
+          ],
+          "unresolved_french": []
+        },
+        "5": {
+          "french_target": "Hos.3.5",
+          "manual_map": "1:1-2;2:6;3:4;3~3;4:5;5~7;6:8;7~9;8:9;9:11;10:10;11:12;12~13;13:13;14:15;15:14;16:16;17:18;17~17;18:19-22;19:23;20:24;21:25;22:27;23:26;24:28;25:30;25~29,31;26~31;27:32",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        }
+      }
+    }
+  ],
+  "next_native_reference": "Hos.4.1",
+  "notes": [
+    "Unresolved occurrences deliberately retained; critical review after complete cohort first pass. No Python execution, raw-source validation or release."
+  ]
+}
