@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Hos.2",
+  "frozen_checkpoint_commit": "be13ddd46f9707a6039416d73634c7a25e12dbdd",
+  "frozen_draft_path": "work/macula-lsg-hosea-002-compact-manual-01.json",
+  "frozen_draft_blob": "bebdb8adc74e3f2bf59693913a23d4248566a0d2",
+  "source_pins": {
+    "macula_projection": "0b57c79ab8545b18ecb62f59e4c4c7ef73f6b408",
+    "lsg_projection": "79ca3fc4f4585a1770d3126ce7271398b04c86ed",
+    "macula_original": "bede6144712a5885605e1c34ab17b60445acfdc8",
+    "lsg_reading_text_sha256": "a8f396b2813b82ceb81062a6a34922647da2b8e95e6abb65c96c38a35e56f233"
+  },
+  "reviewed": [
+    "Hos.2.1",
+    "Hos.2.2",
+    "Hos.2.3",
+    "Hos.2.4",
+    "Hos.2.5",
+    "Hos.2.6",
+    "Hos.2.7",
+    "Hos.2.8",
+    "Hos.2.9",
+    "Hos.2.10",
+    "Hos.2.11",
+    "Hos.2.12",
+    "Hos.2.13",
+    "Hos.2.14",
+    "Hos.2.15",
+    "Hos.2.16",
+    "Hos.2.17",
+    "Hos.2.18",
+    "Hos.2.19",
+    "Hos.2.20",
+    "Hos.2.21",
+    "Hos.2.22",
+    "Hos.2.23",
+    "Hos.2.24",
+    "Hos.2.25"
+  ],
+  "corrections": {
+    "Hos.2.1": {
+      "map": "1:1;2:7;3:3;3~2;4:5;4~4;5:6;6:8;7:10;7~9,11;8:12;9:13;10:14;11:15,17;12:18-19;12~16;13~20;14:20;15:21-22;16:23;17~24-25;18:24;19:25;20:26;21:28;21~26;22-23:27;24:30-31;25:33;26:32;27:29;28:36;28~34;29-30:35;31:37;31~38;32:39;33:40"
+    },
+    "Hos.2.2": {
+      "map": "2:9-10;3:2;3~1,3;4:4;5:5;6:7;6~6;7:8;8~9-10;10:12;11-12:11;13:14;14:13;15:15;16:16;17:17;18~17;19:18;20:19;21:20;22:23;22~21-22,24;23:25",
+      "omissions": [
+        {
+          "ordinals": "1,9",
+          "note": "Opening and intermediate waw are not separately expressed in the asyndetic French clauses."
+        }
+      ]
+    },
+    "Hos.2.4": {
+      "map": "1:1;2:3;3:5;4:4;5:2;6:6;7:7;8:8-9;9:11;10:10;11:12;12:13;13:14,16;14:18;14~15;15:17;17:20;17~19;18:25;19:24;20:21;21:23;22:22;23:26;24:31;25:30;26:27;27~29;28:29;29:28",
+      "omissions": [
+        {
+          "ordinals": "16",
+          "note": "The conjunction before the imperative is not independently expressed."
+        }
+      ]
+    },
+    "Hos.2.5": {
+      "map": "1:1;2:4;2~2;3:3;4:5-6;6:9;6~7;7:8;8:10;9:12;9~11,13;10:15;11:14;13,19:18-19;13~16;14,20:17;15:20;16~21;17:22;21:23;22:25;22~24;23:26;24:27;25:30-31;25~28;26:29;27:32;28~33;29:33",
+      "omissions": [
+        {
+          "ordinals": "5,12,18",
+          "note": "The three coordinating waw are not independently rendered in the French sequence; the second setting verb is compressed into the shared predicate."
+        }
+      ]
+    },
+    "Hos.2.7": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "The initial explanatory ki is not separately expressed in French."
+        }
+      ]
+    },
+    "Hos.2.8": {
+      "map": "1-2:1-2;3:3;4:4;5:6;5~5;6~8;7:8;8:7;9:9;10~10;11:11;12:12;13:14;13~13;14~16;15:16;15~15;17~17;18:23;19:22;20:19,21;21:20;21~18",
+      "omissions": [
+        {
+          "ordinals": "16",
+          "note": "The possessive on the wall noun is not explicit in the French 'un mur'; y instead refers to the path."
+        }
+      ]
+    },
+    "Hos.2.9": {
+      "map": "2:2;2~1;3~4;4:4;5:3;6:5;7:6,9;8:8;9-10:7;12:12;12~10;13:11;14:13;15:14,17;16:16;16~15;17:18;18:20;18~19;19:21;20:22;21:24;21~23;22:25;23:28;24:26;25~27;26:27;27:29;28:32-33;29-30~31;31:30;32:34;33:35",
+      "omissions": [
+        {
+          "ordinals": "1,11",
+          "note": "Opening and intervening waw before the asyndetic French clauses are not independently expressed."
+        }
+      ]
+    },
+    "Hos.2.10": {
+      "map": "2:1;3:2-3;4:4;5:5;6:7;6~6,8;7:10;8-9:9;10:11;11:12;13:13;14:14;15:15;16~16;17:16;18:17;19:31;19~28-29;20-21:30;22:25;23:26;24:27;25:20;25~18-19,22-23;26:21;27~24;28:24",
+      "omissions": [
+        {
+          "ordinals": "1,12",
+          "note": "Opening waw and conjunction before the second item of the list are not separately expressed."
+        }
+      ]
+    },
+    "Hos.2.11": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "The return and taking verbs are expressed by the one French verb reprendrai; their conjunction is not separately rendered."
+        }
+      ]
+    },
+    "Hos.2.13": {
+      "omissions": [
+        {
+          "ordinals": "1,10",
+          "note": "Opening and list-internal waw not separately expressed."
+        }
+      ]
+    },
+    "Hos.2.14": {
+      "map": "2:2;2~1;3:4;4:3;5:5;6:7;7:6;8:8;9:10;9~9;10:11;13:13;13~12;14:14;15:16;16-17:15;18:18;19:17;21:21;21~19;22:20;23:22;24:24;24~23;25:25;26:31;27:30;28:27;28~26,28;29~28;30:29",
+      "omissions": [
+        {
+          "ordinals": "1,20",
+          "note": "Opening and subsequent narrative waw not separately expressed."
+        },
+        {
+          "ordinals": "11-12",
+          "note": "The source recipient phrase 'to me' after these is not explicitly expressed in the French nominal predicate; later recipient of giving remains aligned."
+        }
+      ]
+    },
+    "Hos.2.15": {
+      "map": "2:3;2~1;3-4:2;5~6;6:6;6~4-5;7:10;8:11;9:7;10:9;10~8;11-12~10-11;14:14-15;14~12-13;15:18;15~16;16:17;17:19;18:22;18~20;19:21;21:23;22:24;23:26;24:25;25:27;26-27~28;28:28;29:29;30:30",
+      "omissions": [
+        {
+          "ordinals": "1,13,20",
+          "note": "Narrative conjunctions at these clause boundaries are not separately expressed."
+        }
+      ]
+    },
+    "Hos.2.17": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Hos.2.18": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Hos.2.19": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Hos.2.20": {
+      "omissions": [
+        {
+          "ordinals": "1,15,24,26",
+          "note": "Opening and list-internal waw at these positions are not separately expressed in French."
+        }
+      ]
+    },
+    "Hos.2.21": {
+      "omissions": [
+        {
+          "ordinals": "1,8,15,18",
+          "note": "Opening and subsequent waw before repeated predicates and list items are not separately rendered."
+        }
+      ]
+    },
+    "Hos.2.22": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Hos.2.23": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Hos.2.24": {
+      "omissions": [
+        {
+          "ordinals": "1,8",
+          "note": "Opening and list-internal waw not separately expressed."
+        }
+      ]
+    },
+    "Hos.2.25": {
+      "map": "2:2;2~1;3~5;4:3;5:4;6:6;7:7;8:8;9:9;10:12-13;10~10;11~11;12-13:5;15:15;15~14;16:16;17-18:17;19:21;20:20;21:18;21~19;22:22;23:23;24:24;25:26;26:25",
+      "omissions": [
+        {
+          "ordinals": "1,14",
+          "note": "Opening and subsequent narrative waw not separately rendered."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Hos.2.1": "The French modal construction ne peut ni...ni shares the negative and verbal predication; peut is contextual support.",
+    "Hos.2.5": "The two consecutive setting verbs and their object suffixes share the one French predicate and object pronoun; both native occurrences are retained.",
+    "Hos.2.8": "The native second-person possessive on the path is rendered in the third person by LSG; the wall possessive is omitted.",
+    "Hos.2.10": "The French 'au service de Baal' explicates making for Baal; service is attached contextually to the consecration predicate.",
+    "Hos.2.11": "The consecutive return and take verbs jointly render reprendrai.",
+    "Hos.2.14": "The predicative recipient to me is not explicit in the French C’est le salaire.",
+    "Hos.2.21": "The repeated betrothal verb and reflexive recipient are expressed by the French nominal predicate je serai ton fiancé.",
+    "Hos.2.25": "Lo-Ruchama explicitly identifies the referent of the first native object suffix; the name is present in the subsequent native compassion clause, and the French reorders it."
+  },
+  "totals": {
+    "native_verses": 25,
+    "lexical": 248,
+    "translated": 244,
+    "relations": 606,
+    "omissions": 39,
+    "additions": 0,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
