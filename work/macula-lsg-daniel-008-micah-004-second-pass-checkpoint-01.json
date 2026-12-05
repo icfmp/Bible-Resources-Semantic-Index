@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "status": "partial second editorial pass; first pass frozen; no cohort acceptance",
+  "first_pass_freeze": {
+    "path": "work/macula-lsg-daniel-008-micah-004-first-pass-freeze-01.json",
+    "commit": "be13ddd46f9707a6039416d73634c7a25e12dbdd",
+    "blob": "290b2bcae14595c4f9ae3851aba85d395ab8e459"
+  },
+  "canonical_chapters": 40,
+  "first_pass_complete": 40,
+  "native_chapters_drafted": 41,
+  "second_pass_complete": 1,
+  "accepted": 0,
+  "reviewed_verses": 27,
+  "reviews": [
+    {
+      "path": "work/macula-lsg-daniel-008-review-01.json",
+      "blob": "72b676b15d66e875201783a6184bdf6c6826a262",
+      "scope": "Dan.8",
+      "totals": {
+        "native_verses": 27,
+        "lexical": 300,
+        "translated": 293,
+        "relations": 690,
+        "omissions": 48,
+        "additions": 5,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      }
+    }
+  ],
+  "next_native_reference": "Dan.9.1",
+  "limitations": [
+    "Same-editor critical review, not independent certification.",
+    "Connector-side bounds, exact relation duplicate and omission/addition overlap checks only; maintained CLI, formal plan binding, reconstruction and raw-source validation pending.",
+    "Do not accept or publish until the entire cohort has been reviewed and the applicable integrity/coverage gates are met."
+  ]
+}
