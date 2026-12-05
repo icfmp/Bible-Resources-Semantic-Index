@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "40 reconstructed candidates integrated in the working branch; post-commit readback and acceptance recording pending",
+  "status": "Editorial production accepted: same-editor first and second passes, reconstructed and amended candidates, complete projection inventories, 95% threshold in each canonical chapter. Publication validation pending.",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -788,7 +788,7 @@
     "first_pass_complete": 40,
     "second_pass_complete": 40,
     "reconstructed": 40,
-    "accepted": 0
+    "accepted": 40
   },
   "next_native_reference": null,
   "notes": [
@@ -1453,7 +1453,7 @@
     "unaccounted_french": 0
   },
   "review_head": "09ca556bec7e479aa251ad35c3cc8985701817a3",
-  "next_action": "Verify integrated active ledger blob identities against the reconstruction receipt, then record editorial acceptance and update #200.",
+  "next_action": "Synchronize issue #200; next cohort starts Daniel 8, following canonical LSG order.",
   "reconstruction": {
     "path": "work/macula-lsg-ezekiel-016-daniel-007-reconstruction-02.json",
     "sha": "9ce834387900210873eb47c95032c6b63a27e0a2",
@@ -1476,5 +1476,17 @@
     "readback_verified": 40,
     "all_chapters_meet_95_percent": true,
     "amended_references": 6
+  },
+  "acceptance": {
+    "integration_commit": "907ee55e55d0d8c40ff97c354ba1ba008bc1bdf9",
+    "reconstruction_receipt": "9ce834387900210873eb47c95032c6b63a27e0a2",
+    "canonical_chapters": 40,
+    "active_blob_readback_verified": 40,
+    "lexical_threshold_exceptions": [],
+    "same_editor": true,
+    "independent_certification": false,
+    "cli_executed": false,
+    "raw_source_validation": false,
+    "published": false
   }
 }
