@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "All 40 connector-side critical review records present; formal plan binding, reconstruction and acceptance pending.",
+  "status": "All 40 candidate ledgers reconstructed, read back and reconciled; semantic consistency and editorial acceptance pending",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -787,7 +787,7 @@
   "progress": {
     "first_pass_complete": 40,
     "second_pass_complete": 40,
-    "reconstructed": 0,
+    "reconstructed": 40,
     "accepted": 0
   },
   "next_native_reference": null,
@@ -1453,5 +1453,27 @@
     "unaccounted_french": 0
   },
   "review_head": "09ca556bec7e479aa251ad35c3cc8985701817a3",
-  "next_action": "Resolve noted semantic consistency issues and reconstruct final chapter artifacts from frozen drafts and reviewed deltas, preserving source and target pins."
+  "next_action": "Resolve remaining semantic consistency issues using explicit amendments; do not integrate candidates before editorial acceptance.",
+  "reconstruction": {
+    "path": "work/macula-lsg-ezekiel-016-daniel-007-reconstruction-01.json",
+    "sha": "11c9cb7ecb7a464a59dfa960554c898678b03a2b",
+    "candidate_head": "2d26960c1a9c5e96ff4deb51977746cb5036c48d",
+    "totals": {
+      "native_verses": 1199,
+      "lexical": 14309,
+      "translated": 13955,
+      "relations": 31575,
+      "omissions": 1475,
+      "additions": 285,
+      "unaccounted_native": 0,
+      "unaccounted_french": 0
+    },
+    "units": {
+      "native": 28979,
+      "french": 33696
+    },
+    "lexical_coverage": 0.9752603256691593,
+    "readback_verified": 40,
+    "all_chapters_meet_95_percent": true
+  }
 }
