@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "All 40 candidate ledgers reconstructed, read back and reconciled; semantic consistency and editorial acceptance pending",
+  "status": "40 reconstructed candidates integrated in the working branch; post-commit readback and acceptance recording pending",
   "cohort": {
     "target_count": 40,
     "planned_scopes": [
@@ -1453,16 +1453,16 @@
     "unaccounted_french": 0
   },
   "review_head": "09ca556bec7e479aa251ad35c3cc8985701817a3",
-  "next_action": "Resolve remaining semantic consistency issues using explicit amendments; do not integrate candidates before editorial acceptance.",
+  "next_action": "Verify integrated active ledger blob identities against the reconstruction receipt, then record editorial acceptance and update #200.",
   "reconstruction": {
-    "path": "work/macula-lsg-ezekiel-016-daniel-007-reconstruction-01.json",
-    "sha": "11c9cb7ecb7a464a59dfa960554c898678b03a2b",
-    "candidate_head": "2d26960c1a9c5e96ff4deb51977746cb5036c48d",
+    "path": "work/macula-lsg-ezekiel-016-daniel-007-reconstruction-02.json",
+    "sha": "9ce834387900210873eb47c95032c6b63a27e0a2",
+    "candidate_head": "7faf89ffdce48b7861f1378f4857cd68290fde11",
     "totals": {
       "native_verses": 1199,
       "lexical": 14309,
       "translated": 13955,
-      "relations": 31575,
+      "relations": 31574,
       "omissions": 1475,
       "additions": 285,
       "unaccounted_native": 0,
@@ -1474,6 +1474,7 @@
     },
     "lexical_coverage": 0.9752603256691593,
     "readback_verified": 40,
-    "all_chapters_meet_95_percent": true
+    "all_chapters_meet_95_percent": true,
+    "amended_references": 6
   }
 }
