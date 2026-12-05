@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "status": "partial first pass; not frozen, not audited, not accepted",
+  "cohort_canonical_scopes": [
+    "Dan.8–12",
+    "Hos.1–14",
+    "Joel.1–3",
+    "Amos.1–9",
+    "Obad.1",
+    "Jonah.1–4",
+    "Mic.1–4"
+  ],
+  "canonical_chapters": 40,
+  "first_pass_complete": 5,
+  "second_pass_complete": 0,
+  "accepted": 0,
+  "base_head": "ce7d5bf4d0cfafebebcb9686b82666b88707b3ff",
+  "drafts": [
+    {
+      "path": "work/macula-lsg-daniel-008-compact-manual-01.json",
+      "blob": "bcc0cbc98c062f4e90771df072901db9facce2b0",
+      "scope": "Dan.8",
+      "totals": {
+        "native_verses": 27,
+        "hebrew_units": 652,
+        "french_units": 736,
+        "manual_relations": 693,
+        "uncovered_hebrew_ordinals": 34,
+        "uncovered_french_ordinals": 19,
+        "lexical": 300,
+        "translated": 288,
+        "duplicate_relations": 0
+      },
+      "rows": 27,
+      "source_pins": {
+        "lsg": "c6e5de5ed6a5451a17001289a564e3fc14b29646",
+        "macula": "43da51ac816ae0fc99981fb8f1a4fe369ff0d00a"
+      },
+      "next": "Dan.9.1"
+    },
+    {
+      "path": "work/macula-lsg-daniel-009-compact-manual-01.json",
+      "blob": "9948d5c644a51e9710dff8823b76bf2f085580fc",
+      "scope": "Dan.9",
+      "totals": {
+        "native_verses": 27,
+        "hebrew_units": 783,
+        "french_units": 932,
+        "manual_relations": 894,
+        "uncovered_hebrew_ordinals": 17,
+        "uncovered_french_ordinals": 6,
+        "lexical": 365,
+        "translated": 357,
+        "duplicate_relations": 0
+      },
+      "rows": 27,
+      "source_pins": {
+        "lsg": "6dddb00569f3c30a93e47c61578f7d34f3671985",
+        "macula": "1e589ab0cd8e81153b79ecdf57656f88292ac00c"
+      },
+      "next": "Dan.10.1"
+    },
+    {
+      "path": "work/macula-lsg-daniel-010-compact-manual-01.json",
+      "blob": "c90cf928be31a76c80ef0325380c664de4fa8d76",
+      "scope": "Dan.10",
+      "totals": {
+        "native_verses": 21,
+        "hebrew_units": 553,
+        "french_units": 583,
+        "manual_relations": 603,
+        "uncovered_hebrew_ordinals": 14,
+        "uncovered_french_ordinals": 0,
+        "lexical": 247,
+        "translated": 236,
+        "duplicate_relations": 0
+      },
+      "rows": 21,
+      "source_pins": {
+        "lsg": "380125ff627862e88420bd459384e8b7eb541460",
+        "macula": "f2d62095b45b1d0e9b8f42a2a3bd734564068210"
+      },
+      "next": "Dan.11.1"
+    },
+    {
+      "path": "work/macula-lsg-daniel-011-compact-manual-01.json",
+      "blob": "9420b44596af446aa4a8957f068106106eefac38",
+      "scope": "Dan.11",
+      "totals": {
+        "native_verses": 45,
+        "hebrew_units": 1042,
+        "french_units": 1360,
+        "manual_relations": 1222,
+        "uncovered_hebrew_ordinals": 37,
+        "uncovered_french_ordinals": 22,
+        "lexical": 511,
+        "translated": 504,
+        "duplicate_relations": 0
+      },
+      "rows": 45,
+      "source_pins": {
+        "lsg": "f2bab9c599b0c75e1c4e34830b33e847f5105939",
+        "macula": "ef302e6a703c5056b2db051360306e8ef70fd1f4"
+      },
+      "next": "Dan.12.1"
+    },
+    {
+      "path": "work/macula-lsg-daniel-012-compact-manual-01.json",
+      "blob": "b243432a4f46d879240cef45c1290e633444ee6e",
+      "scope": "Dan.12",
+      "totals": {
+        "native_verses": 13,
+        "hebrew_units": 285,
+        "french_units": 364,
+        "manual_relations": 329,
+        "uncovered_hebrew_ordinals": 8,
+        "uncovered_french_ordinals": 2,
+        "lexical": 148,
+        "translated": 147,
+        "duplicate_relations": 0
+      },
+      "rows": 13,
+      "source_pins": {
+        "lsg": "c1720e7acde62fecba43f4333d99d904ec4f340f",
+        "macula": "fca9a73ca28e791008d3e470e1c8da18e7a492f5"
+      },
+      "next": "Hos.1.1"
+    }
+  ],
+  "totals": {
+    "native_verses": 133,
+    "hebrew_units": 3315,
+    "french_units": 3975,
+    "manual_relations": 3741,
+    "uncovered_hebrew_ordinals": 110,
+    "uncovered_french_ordinals": 49,
+    "lexical": 1571,
+    "translated": 1532,
+    "duplicate_relations": 0
+  },
+  "source_manifests": {
+    "lsg": "0e7b8faa225922d391446bb3ad5bcc44744ca971",
+    "macula_hebrew": "224af2905118fb54adec439f3882347bda01580d"
+  },
+  "routing_preflight": {
+    "status": "partial; no full cohort plan frozen",
+    "confirmed_daniel": "identity for Daniel 8–12, passage comparison performed",
+    "joel": "Native 3:1–5 → LSG 2:28–32; native 4:1–21 → LSG 3:1–21. Boundary samples and chapter inventories checked; confirm all rows before drafting.",
+    "other_boundaries": "Sampled pinned Hosea 1/2 and 11/12, Jonah 1/2 and Micah 4/5 boundaries match LSG chapter boundaries; verify remaining passages and routing."
+  },
+  "next_native_reference": "Hos.1.1",
+  "limitations": [
+    "Connector-side ordinal bounds and exact-string duplicate checks; provisional lexical counts only, not a semantic acceptance.",
+    "Complete cohort routing preflight and first pass before freezing and starting critical second pass.",
+    "Unresolved occurrences retained. No Python execution, independent validation, publication, or main merge."
+  ]
+}
