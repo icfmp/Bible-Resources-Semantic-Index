@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Hos.14",
+  "frozen_checkpoint_commit": "be13ddd46f9707a6039416d73634c7a25e12dbdd",
+  "frozen_draft_path": "work/macula-lsg-hosea-014-compact-manual-01.json",
+  "frozen_draft_blob": "015a466c9ead98bb5863c5c8827e22d980549d27",
+  "source_pins": {
+    "macula_projection": "28d247b09d012f94511d27129cdd5c03b8b270c3",
+    "lsg_projection": "4f52b90b002b0929423b86cfa9ef7e5ff09ebfbd",
+    "macula_original": "6f778f5a4b2034d62e56f2566906a464dd7abcfb",
+    "lsg_reading_text_sha256": "493442499425b6a074a43f218e4fd9419f363414500ad8deeeb092f5cce1a2c5",
+    "additional_target_projections": [
+      {
+        "scope": "Hos.13",
+        "source_lsg_sha256": "b6bb44f9f199f4becf05afe2f6d7028dc224e80d360357a9258790e412b2cfca",
+        "source_lsg_projection_blob": "fdb6f722ccbb2e9e82f7a749b0d9a94f24e8e3bb"
+      }
+    ]
+  },
+  "routes": {
+    "Hos.14.1": "Hos.13.16",
+    "Hos.14.2": "Hos.14.1",
+    "Hos.14.3": "Hos.14.2",
+    "Hos.14.4": "Hos.14.3",
+    "Hos.14.5": "Hos.14.4",
+    "Hos.14.6": "Hos.14.5",
+    "Hos.14.7": "Hos.14.6",
+    "Hos.14.8": "Hos.14.7",
+    "Hos.14.9": "Hos.14.8",
+    "Hos.14.10": "Hos.14.9"
+  },
+  "reviewed": [
+    "Hos.14.1",
+    "Hos.14.2",
+    "Hos.14.3",
+    "Hos.14.4",
+    "Hos.14.5",
+    "Hos.14.6",
+    "Hos.14.7",
+    "Hos.14.8",
+    "Hos.14.9",
+    "Hos.14.10"
+  ],
+  "corrections": {
+    "Hos.14.3": {
+      "omissions": [
+        {
+          "ordinals": "18",
+          "note": "Waw preceding the final first-person offering clause is not independently rendered."
+        }
+      ]
+    },
+    "Hos.14.4": {
+      "map": "1:1;2:2,5;3:4;4:3;5:10;6:12;6~11;7:7,9;8:8;8~6;9:13;10:15;11:16;11~14;12:17;13:24;14:23;15:18;16:19;16~20;17:22;18:21;19:25,30;19~26;20:27-28;21:29;22:32-33;23:31"
+    },
+    "Hos.14.6": {
+      "omissions": [
+        {
+          "ordinals": "14",
+          "note": "The possessive suffix on roots is not explicit in the French indefinite des racines."
+        }
+      ]
+    },
+    "Hos.14.7": {
+      "map": "1:3;2:2;3:1;5:5;10~4-5;13-14~4-5;5~4;6:8;7~9;8:9;9:7;9~6;11:10;12:12;12~11;15:13;16~13;17:14",
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Waw preceding the French possession clause is not separately expressed."
+        }
+      ]
+    },
+    "Hos.14.9": {
+      "map": "1:1;2:2;2~4;3:3;4~2;5:5;6:6;7:7;8:8;9:9;10:10;12:13;12~11;13:12;14:14;14~15;15:18;16:20;16~19;17:21;18:23;19:24;20:29;21:28;22:27;22~22,25-26",
+      "omissions": [
+        {
+          "ordinals": "11",
+          "note": "Waw preceding the looking clause is not separately expressed."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "16-17",
+          "note": "The LSG adds pour lui as an explicit beneficiary to the nominal cypress comparison; no native beneficiary phrase occurs there."
+        }
+      ]
+    },
+    "Hos.14.10": {
+      "omissions": [
+        {
+          "ordinals": "3,7,14",
+          "note": "The conjunctions linking wisdom to understanding, discernment to knowledge, and the first concluding predicate are not independently rendered."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Hos.14.1": "Native 14:1 routes to LSG 13:16. The French explicitly describes the splitting of pregnant women as fendre le ventre; preserve the idiomatic expansion and passive/active difference.",
+    "Hos.14.3": "Native 14:3 routes to LSG 14:2. The difficult sacrificial idiom פרים שפתינו is interpreted as offering the homage of lips instead of bulls. Preserve the actual noun taureaux and the phrase-level paraphrase; do not silently substitute an alternative source reading.",
+    "Hos.14.7": "Native 14:7 routes to LSG 14:6. The parallel nominal expressions of splendor and fragrance are reorganized into one French possession verb, with the original possessive and beneficiary linked contextually.",
+    "Hos.14.9": "Native 14:9 routes to LSG 14:8. The nominal cypress comparison is expanded with a copula and beneficiary. The latter is recorded as target-only material.",
+    "Hos.14.10": "Native 14:10 routes to LSG 14:9. The source question is rendered as an exhortation in French; preserve both distinct understanding/knowing verbs."
+  },
+  "totals": {
+    "native_verses": 10,
+    "lexical": 91,
+    "translated": 91,
+    "relations": 213,
+    "omissions": 7,
+    "additions": 2,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
