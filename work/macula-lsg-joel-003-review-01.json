@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Joel.3",
+  "frozen_checkpoint_commit": "be13ddd46f9707a6039416d73634c7a25e12dbdd",
+  "frozen_draft_path": "work/macula-lsg-joel-003-compact-manual-01.json",
+  "frozen_draft_blob": "e328b7a8cb49c2fdd1ab53533d89ce70852f2aed",
+  "source_pins": {
+    "macula_projection": "2d57c45f7da0f4fdbb8eda4b5ebd66188c941f77",
+    "lsg_projection": "a7d55f11615bc5f7781ffc981010a7dc23427f1e",
+    "macula_original": "6c459b54cc2ffe383cdad07d7e3d8959be74eee9",
+    "lsg_reading_text_sha256": "5489c6bbd0e265e6b1d4892c2b15038258a115d6d98cd7975f8c372e545983f9",
+    "primary_target_scope": "Joel.2"
+  },
+  "routes": {
+    "Joel.3.1": "Joel.2.28",
+    "Joel.3.2": "Joel.2.29",
+    "Joel.3.3": "Joel.2.30",
+    "Joel.3.4": "Joel.2.31",
+    "Joel.3.5": "Joel.2.32"
+  },
+  "reviewed": [
+    "Joel.3.1",
+    "Joel.3.2",
+    "Joel.3.3",
+    "Joel.3.4",
+    "Joel.3.5"
+  ],
+  "corrections": {
+    "Joel.3.1": {
+      "map": "2~1;3:1;4:2;5:4;5~3;6~6;7:6;8:5;9:7;10:8;11:9;13:15;14:11;15:10;16:12;17:14;18:13;19:17;20:16;21:20;21~19;22:18;23~18;24:23-24;25:22;26:26;26~25;27:18,26;27~21",
+      "omissions": [
+        {
+          "ordinals": "1,12",
+          "note": "Opening waw and waw preceding the prophecy clause are not independently rendered."
+        }
+      ]
+    },
+    "Joel.3.2": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Joel.3.3": {
+      "omissions": [
+        {
+          "ordinals": "1,12",
+          "note": "Waw at the initial clause and before fire is not independently rendered."
+        }
+      ]
+    },
+    "Joel.3.4": {
+      "map": "1:1;2:2;3:3-4;4:5;5:6;6:7;7:8;8:9;9:10;10:11;11-12:12;13:13;14:15,20;14~14,16;15:17;16~18-19;17:21;18:22;19~23;20:23"
+    },
+    "Joel.3.5": {
+      "omissions": [
+        {
+          "ordinals": "1,10",
+          "note": "Opening waw and the explanatory ki before the salvation clause are not independently expressed."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Joel.3.1": "Native 3:1 routes to LSG 2:28. French uses a shared avoir predicate for both dreams and visions, corresponding to different source verbs. The second conjunct is supplied in the French list.",
+    "Joel.3.4": "Native 3:4 routes to LSG 2:31. French repeats jour before the two adjectives; the original single day noun governs both.",
+    "Joel.3.5": "Native 3:5 routes to LSG 2:32. The source closing elliptical survivors clause is retained in the French without adding a verb. The source introductory event formula is rendered Alors."
+  },
+  "totals": {
+    "native_verses": 5,
+    "lexical": 55,
+    "translated": 54,
+    "relations": 116,
+    "omissions": 7,
+    "additions": 0,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
