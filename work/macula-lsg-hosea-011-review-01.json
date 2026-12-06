@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Hos.11",
+  "frozen_checkpoint_commit": "be13ddd46f9707a6039416d73634c7a25e12dbdd",
+  "frozen_draft_path": "work/macula-lsg-hosea-011-compact-manual-01.json",
+  "frozen_draft_blob": "b14ac5336325c0f49c92b4de63268028624ebfbb",
+  "source_pins": {
+    "macula_projection": "2497922d1ce6d15ac43040f733116c9f22bf8388",
+    "lsg_projection": "2bdba5b1f697d7ad4f6e147ae96e957017beafa9",
+    "macula_original": "dc50c7828004a44b85f8051cc28d8e4ba704cd8d",
+    "lsg_reading_text_sha256": "fbc6e7687d907db439bfc5a1db97c2a3faf5c47eb68bfa64b572a733a7d7882c"
+  },
+  "reviewed": [
+    "Hos.11.1",
+    "Hos.11.2",
+    "Hos.11.3",
+    "Hos.11.4",
+    "Hos.11.5",
+    "Hos.11.6",
+    "Hos.11.7",
+    "Hos.11.8",
+    "Hos.11.9",
+    "Hos.11.10",
+    "Hos.11.11"
+  ],
+  "corrections": {
+    "Hos.11.1": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Waw preceding the main clause is not independently rendered in the French quand construction."
+        }
+      ]
+    },
+    "Hos.11.2": {
+      "map": "1:10;1~7-8;2-3:9;5:3-5;5~1-2;6-7:6;8:7;9:14;10~14;11:15;12:13;12~11-12;13:16;14:20;15~20;16:21;17:17-19;18~17",
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "The correlative particle thus is not independently represented in the reordered French clauses."
+        }
+      ]
+    },
+    "Hos.11.3": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw is not separately expressed."
+        }
+      ]
+    },
+    "Hos.11.4": {
+      "map": "1:4;2:6;2~5;3:7;4:3;4~1;5:2;6:8;7:10;7~9;8:11;10:13;10~12;11:14;12:15;13:16;14:20;14~17-19;15:22;15~21;16:23-24;17:26;18:25;19:27;21-22:29;20~30;23:30-33;23~28",
+      "omissions": [
+        {
+          "ordinals": "9",
+          "note": "The conjunction before the second first-person clause is not separately expressed."
+        }
+      ]
+    },
+    "Hos.11.5": {
+      "additions": [
+        {
+          "ordinals": "19-20",
+          "note": "The French specifies the goal of the return as à moi; there is no explicit corresponding source preposition/pronoun in this clause."
+        }
+      ]
+    },
+    "Hos.11.6": {
+      "omissions": [
+        {
+          "ordinals": "1,7,11",
+          "note": "Opening and coordinated waw are not separately expressed in the asyndetic French clauses."
+        }
+      ]
+    },
+    "Hos.11.7": {
+      "map": "2:2;3:1;4:4;4~3;5:5;6:6-7;7:8;9:12;10:14;10~13;11:11;11~9;12:10;13~16-17;14:16,18;14~15;15:19",
+      "omissions": [
+        {
+          "ordinals": "1,8",
+          "note": "The conjunctions at these clause boundaries are not independently rendered."
+        }
+      ]
+    },
+    "Hos.11.9": {
+      "map": "1:2-3;2:2;2~1;3:6;3~4;4:7;5:5;6:9;7:9;7~8;8:10;9:11;10:12;11:13;12:16;13:14;13~15;14:17;15:18-19;16:21;16~20;17:26;18:27;18~28;19:29;20:25;20~22-24;22:31,33;23:32;23~30;24:34",
+      "omissions": [
+        {
+          "ordinals": "21",
+          "note": "Waw preceding the final clause is not separately expressed."
+        },
+        {
+          "ordinals": "25",
+          "note": "Pinned MACULA lemma is עיר, city; the French anger noun does not provide a secure lexical counterpart."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "35",
+          "note": "The LSG reads colère where the pinned MACULA source has עיר; no secure direct lexical alignment is asserted."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Hos.11.2": "The native correlative calling/going construction is reorganized by LSG; Mais expresses the contrast of the clauses, and thus has no distinct realization.",
+    "Hos.11.3": "The LSG renders the taking of them upon arms as supporting him by his arms; preserve the differing referents and grammatical numbers.",
+    "Hos.11.4": "The native verb נָטָה (incline/bend) contributes contextual action to the feeding paraphrase; do not count it as a separate lexical equivalent of présenter.",
+    "Hos.11.5": "The LSG supplies the destination à moi to the final returning infinitive.",
+    "Hos.11.7": "The difficult upward expression is interpreted as the Most High; the source together with negation is expressed as aucun d’eux.",
+    "Hos.11.9": "Exact source occurrence o280110090182 has lemma עיר and morphology Ncmsa; LSG colère is not a secure lexical equivalent of the pinned occurrence. Record both inventories explicitly without resolving the underlying textual/lexical question or altering either witness."
+  },
+  "totals": {
+    "native_verses": 11,
+    "lexical": 94,
+    "translated": 91,
+    "relations": 222,
+    "omissions": 11,
+    "additions": 3,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
