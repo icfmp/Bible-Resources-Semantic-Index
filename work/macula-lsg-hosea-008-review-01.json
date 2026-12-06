@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Hos.8",
+  "frozen_checkpoint_commit": "be13ddd46f9707a6039416d73634c7a25e12dbdd",
+  "frozen_draft_path": "work/macula-lsg-hosea-008-compact-manual-01.json",
+  "frozen_draft_blob": "048cb92e9f4e6c1dc89e10ca02becf487ffc2115",
+  "source_pins": {
+    "macula_projection": "d11b4f9beef04fa382e6a0ff912aa19c8943e471",
+    "lsg_projection": "936001cfa051786a2aa639456887edab283ff032",
+    "macula_original": "a404a74d99c52299aadb996d7e253a3fdd6df845",
+    "lsg_reading_text_sha256": "f7f5de4ee1e4dd246d81be3916db948f96a4f3b3bb702667b8379962285d7f0d"
+  },
+  "reviewed": [
+    "Hos.8.1",
+    "Hos.8.2",
+    "Hos.8.3",
+    "Hos.8.4",
+    "Hos.8.5",
+    "Hos.8.6",
+    "Hos.8.7",
+    "Hos.8.8",
+    "Hos.8.9",
+    "Hos.8.10",
+    "Hos.8.11",
+    "Hos.8.12",
+    "Hos.8.13",
+    "Hos.8.14"
+  ],
+  "corrections": {
+    "Hos.8.1": {
+      "map": "1-3:1;4:3;4~2;5:6;6~7;7:8;7~5;8:9;9:11;9~10,12;10:13;11:14-15;12:17;12~16;13:19;14:18;15:20;16~21;17:23;18:22;19:21",
+      "additions": [
+        {
+          "ordinals": "4",
+          "note": "The French supplies the enemy as subject of the elliptical eagle comparison; no native enemy noun occurs in this verse."
+        }
+      ]
+    },
+    "Hos.8.4": {
+      "map": "1:1;2:3-5;2~2;4:6;5-6~7-8;7:11;7~3-4;7~10;8:9;9:14;10:14;10~12-13;11:22;12:21;13:23;14:25;15:24;16:17;16~15-16,20;19:19;19~18;20:26-27;21:30;21~28-29",
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "The first waw is not separately expressed in the negative qualification sans mon ordre."
+        },
+        {
+          "ordinals": "17-18",
+          "note": "The reflexive recipient for themselves is not explicit in the French making of idols."
+        }
+      ]
+    },
+    "Hos.8.5": {
+      "additions": [
+        {
+          "ordinals": "1",
+          "note": "French identifies the implicit subject of rejection as l’Éternel."
+        }
+      ]
+    },
+    "Hos.8.6": {
+      "map": "2:3;2~2;3:3;5:1;6:5;6~4;7:7;8:6;9:8;10:10-11;11:13;11~12;12:9;13:14-15;14:23;15:20;15~21-22;16:17;16~16;17:19;17~18",
+      "omissions": [
+        {
+          "ordinals": "1,4",
+          "note": "The introductory causal connective and intervening waw are not separately expressed in French."
+        }
+      ]
+    },
+    "Hos.8.7": {
+      "map": "1:1;2:5;2~4;3:3;3~1-2;5-6:9;5~8;7:7;7~6;8:14-16;8~13;9:11-12;10-11~10;12:19;12~17-18;13:20,22;14:21;15:24;15~23;16:26;16~25;17:27-29;18:31;18~30;19:33;20:32",
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "The waw joining sowing and reaping is not separately expressed."
+        }
+      ]
+    },
+    "Hos.8.9": {
+      "map": "1:1;2:2;3:4;3~3,5;4:6;5:9-10;5~7-8;6:12-15;6~11;7-8~12;9:16;10:18-20;10~17;11:24;11~21-23"
+    },
+    "Hos.8.11": {
+      "map": "2:3;2~2;3:1;4:5;4~4;5:6;6:7;7:12-13;7~8;8-9:11;10:10;10~9;11:14;12:16;12~15",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "The initial causal connective is not separately expressed."
+        }
+      ]
+    },
+    "Hos.8.14": {
+      "map": "2:3;2~2;3:1;4~4;5:7;5~4-5;6:6;7:8;8:10;8~9;9:12;9~11;10:13;11:14;12:16;12~15;13:18;13~17;14:19;15:20;16:21;17:23;17~22;18:24;19:26;20:25;21:27;22:30;22~28;23:32;24~29;23~31",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Hos.8.1": "The nominal eagle comparison is expanded with a finite motion verb and explicit enemy subject. The latter is a target addition, not borrowed from the next verse.",
+    "Hos.8.5": "The LSG identifies the implicit subject of rejection as l’Éternel. The negative ability expression is rendered as refusal; no direct equivalence between the ability verb and refusal is asserted.",
+    "Hos.8.9": "The comparison marker comme is supplied by the French syntax of the wild-ass image; the native reflexive expression is paraphrased by se tient à l’écart.",
+    "Hos.8.14": "The final possessive refers back to the city/cities in the source; French expresses the relation by en. Number and gender differences are retained."
+  },
+  "totals": {
+    "native_verses": 14,
+    "lexical": 116,
+    "translated": 115,
+    "relations": 267,
+    "omissions": 8,
+    "additions": 2,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
