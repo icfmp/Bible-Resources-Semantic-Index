@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "status": "manual first pass native Zechariah 2 complete; critical second pass pending; projection-only checks",
+  "routing": "Native Zechariah 2.1–4 maps to LSG 1.18–21; native 2.5–17 maps to LSG 2.1–13",
+  "chapters": [
+    {
+      "scope": "Zech.2",
+      "primary_target_scope": "Zech.2",
+      "source_lsg_sha256": "8424fd1b463f4283a9e1ac39f3f3b626cd76af44dfe4b5b923735881f8b7669b",
+      "source_lsg_projection_blob": "ab567334f580040b81651e33cd167723a1921c08",
+      "source_macula_blob": "0f2cbb4ee182f2f87ee5db7cbb6911e79ec9ce57",
+      "source_macula_projection_blob": "2efff1b032bb414141054cac480e1af50b86879d",
+      "additional_target_projections": [
+        {
+          "scope": "Zech.1",
+          "source_lsg_sha256": "74f56797e4fdb0a339d09e1e0e746d94047780bdb301433e918942d4fc7d8d91",
+          "source_lsg_projection_blob": "d21bf064a07733e746516d35c1fafe933177bb19"
+        }
+      ],
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 334,
+        "french_units": 381,
+        "manual_relations": 336,
+        "uncovered_hebrew_ordinals": 49,
+        "uncovered_french_ordinals": 7,
+        "lexical": 159,
+        "translated": 158,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Zech.1.18",
+          "manual_map": "2:2;2~1;4:4;4~3;6:5;7:7;7~6;8:8;9:9;9~10-12;10:13;11:14",
+          "unresolved_hebrew": [
+            1,
+            3,
+            5
+          ],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Zech.1.19",
+          "manual_map": "2:2;2~1;3:3;5:4;7:6;7~5;8:7;9:8;10:9-10;11:11;12:13;13:16;13~14;14-15:15;16:17-18;17:19;18:20;19:21;20:23;20~22;22:24;24:25;25:26;26:27",
+          "unresolved_hebrew": [
+            1,
+            4,
+            6,
+            21,
+            23
+          ],
+          "unresolved_french": [
+            12
+          ]
+        },
+        "3": {
+          "french_target": "Zech.1.20",
+          "manual_map": "2:3-4;3:2;4:1;5:5;6:6",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": []
+        },
+        "4": {
+          "french_target": "Zech.1.21",
+          "manual_map": "2:2;2~1;3~4;4:4;6:5;7:3;8:6;9:8;9~7;12:9-10;13:11;14:12;15:13;16:15;16~14;18:16;19-20:17-18;21:19;22:20;23:21;24:23;24~22;26:24;27:28;27~27;28:25;29:29;30:31;31-32:30;33:33;34:34;36:36;36~35;38:38;38~37;40:41;40~39-40;41:43;41~42;42:44;43:46;43~45,47;44:48;45:49-50;46:51;47~50,52-53",
+          "unresolved_hebrew": [
+            1,
+            5,
+            10,
+            11,
+            17,
+            25,
+            35,
+            37,
+            39
+          ],
+          "unresolved_french": [
+            26,
+            32
+          ]
+        },
+        "5": {
+          "french_target": "Zech.2.1",
+          "manual_map": "2:2;2~1;3:4;3~3;5:5;6:7;6~6;7:8;8:9;8~10-12;9:14;9~13;11:16;12:18;12~17;14:20;14~19;15:22;15~21",
+          "unresolved_hebrew": [
+            1,
+            4,
+            10,
+            13
+          ],
+          "unresolved_french": [
+            15
+          ]
+        },
+        "6": {
+          "french_target": "Zech.2.2",
+          "manual_map": "2:2;2~1;3:3;4~4;5:4;6:5;7:8;7~6;8-9:7;10~9-10;11:11;13:12;14:13;15:14;16-17:15-16;18:17;19~22;20:18;21-22:19-20;23:21;24~22",
+          "unresolved_hebrew": [
+            1,
+            12
+          ],
+          "unresolved_french": [
+            23,
+            24
+          ]
+        },
+        "7": {
+          "french_target": "Zech.2.3",
+          "manual_map": "1:1;2:2;4:3;6:5;6~4;7:6;8:7;9:8;10:9;11:12;11~10;12:11;13:13;14-15:14,16;16:15",
+          "unresolved_hebrew": [
+            3,
+            5
+          ],
+          "unresolved_french": []
+        },
+        "8": {
+          "french_target": "Zech.2.4",
+          "manual_map": "2:3;2~1;3-4:2;5:4;6:5;7:6;9:8-9;10:7;11-12:10-11;13:14-16;14:13;15:12;16:17-19;17:21;17~20;18:22;19:23;20:25;20~24;21:28;22:29;23:30;22~26-27",
+          "unresolved_hebrew": [
+            1,
+            8
+          ],
+          "unresolved_french": []
+        },
+        "9": {
+          "french_target": "Zech.2.5",
+          "manual_map": "2:1;3:2;4:3;5:4;6:8;6~7,9;7:10;8:11-12;9:5;10:6;11:13;13:17;14:15;14~14;15:18;16:19;17:20;17~16",
+          "unresolved_hebrew": [
+            1,
+            12
+          ],
+          "unresolved_french": []
+        },
+        "10": {
+          "french_target": "Zech.2.6",
+          "manual_map": "1-2~1-2;4:1-2;5:3;6:4;7:6;7~5;8:7;9:8;10:9;11:14;12:15;13:16;13~17;15:18;16:13;16~10,12;18:11;19:19;20:20",
+          "unresolved_hebrew": [
+            3,
+            14,
+            17
+          ],
+          "unresolved_french": []
+        },
+        "11": {
+          "french_target": "Zech.2.7",
+          "manual_map": "2:2;3:1;4:5;4~3-4,6;5:8;5~7,9;6:10",
+          "unresolved_hebrew": [
+            1
+          ],
+          "unresolved_french": []
+        },
+        "12": {
+          "french_target": "Zech.2.8",
+          "manual_map": "1:1;2:2;3:3;4:4;5:6;5~5;6:7;7:11;7~9-10;8:14;8~12;9:13;10:15;11:16;12:17;14:21;14~18,20;16:19;17:22;18~23-24;19:26;20-21:25;22:27;24:29;24~28,30;25:32;26:31",
+          "unresolved_hebrew": [
+            13,
+            15,
+            23
+          ],
+          "unresolved_french": [
+            8
+          ]
+        },
+        "13": {
+          "french_target": "Zech.2.9",
+          "manual_map": "2:1;3:2;4:3;6:5;7:4;8:6;9:7;10:8;11:10;11~9;12:12;12~11;13:13;14:18;14~14-15,17;15:16;16:19;17:21;17~20;18:22;19:23;20:25;20~24;21:27;22:26",
+          "unresolved_hebrew": [
+            1,
+            5
+          ],
+          "unresolved_french": []
+        },
+        "14": {
+          "french_target": "Zech.2.10",
+          "manual_map": "1:1-4;2:5;3:6;4:7;4~8;5:9;6:10;7:11;8:12;9:13;10:14;11:15;12:16;13:17;13~18;14:19;15:20;16:21",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        },
+        "15": {
+          "french_target": "Zech.2.11",
+          "manual_map": "2:4;3:3;3~2;4:1;5:5;6:6;7:7;9:9;11:8;12:10;13:11;15:12;17:13;19:14;20:15;21:16;21~17;22:18;23:19;24:21;24~20;25:22;26:23;27:25;27~24;28:27;29:26;30:28;31:29",
+          "unresolved_hebrew": [
+            1,
+            8,
+            10,
+            14,
+            16,
+            18
+          ],
+          "unresolved_french": []
+        },
+        "16": {
+          "french_target": "Zech.2.12",
+          "manual_map": "2:2;3:1;5:3;6:6;6~4;7:5;8:7;9:9;9~8;11:10;12:11;13:13;13~12;14:14;16:15",
+          "unresolved_hebrew": [
+            1,
+            4,
+            10,
+            15
+          ],
+          "unresolved_french": []
+        },
+        "17": {
+          "french_target": "Zech.2.13",
+          "manual_map": "1:2;2:3;3:5;3~1,4;4-5:6;6:7;7:8;8:10-11;8~9;9:12;10:14;11:15;12:13",
+          "unresolved_hebrew": [],
+          "unresolved_french": []
+        }
+      }
+    }
+  ]
+}
