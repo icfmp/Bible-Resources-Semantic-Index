@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Jonah.2",
+  "frozen_checkpoint_commit": "be13ddd46f9707a6039416d73634c7a25e12dbdd",
+  "frozen_draft_path": "work/macula-lsg-jonah-002-compact-manual-01.json",
+  "frozen_draft_blob": "72eca3c9217ef8d7c9254702e3499938bcedfe33",
+  "source_pins": {
+    "macula_projection": "6e3b31d2e2060ee1d6a22bc90b8525add3df2cdd",
+    "lsg_projection": "9ccf3f97f17fe23c0a2119569a4f9f7346ba3612",
+    "macula_original": "7c43c2283add7456670be84cee7724110dbe2f6e",
+    "lsg_reading_text_sha256": "b155229319eeda650b15913f40f177b02857c3b16fc2c91fb94ee90ae52ad2c9"
+  },
+  "reviewed": [
+    "Jonah.2.1",
+    "Jonah.2.2",
+    "Jonah.2.3",
+    "Jonah.2.4",
+    "Jonah.2.5",
+    "Jonah.2.6",
+    "Jonah.2.7",
+    "Jonah.2.8",
+    "Jonah.2.9",
+    "Jonah.2.10",
+    "Jonah.2.11"
+  ],
+  "corrections": {
+    "Jonah.2.1": {
+      "map": "2:2-3;3:1;4:6;4~4;5:5;6:7;7:8;8~9;9:9;10:10;11:12;12:11;13:13;14:15;14~14,16;15~16;16:17;17:18;18:19;19:20;20:21;21:22",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Jonah.2.2": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Jonah.2.3": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "21",
+          "note": "French supplies a conjunction before the final hearing clause."
+        }
+      ]
+    },
+    "Jonah.2.4": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Jonah.2.5": {
+      "map": "2:1;3:2;4:5;4~3-4;5-6:6-7;7:9;8:8;9:10;10:13;10~11;11~12;12:12;13~16;14:16;15:15;16:14",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Jonah.2.8": {
+      "map": "1:1;2:5;2~4;3:6-7;4:8;5:3;6:2;7~14;8:14;9:12;9~9-11,13;10:15;11:19;11~18;12:20;13:21;14:17;15:16;16:22;17:25;18:24;19:23"
+    },
+    "Jonah.2.11": {
+      "map": "2:2;3:1;4:3;5~3;6:4;6~6-7;7:5;8:8;9~9;10:9;11:10;12:11;13:12",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Jonah.2.3": "The sheol phrase is rendered séjour des morts; the final clause shifts to second-person direct address as in the source.",
+    "Jonah.2.7": "The earth's bars and the phrase behind me are rendered as bars imprisoning the speaker. The life noun is expressed adjectivally by vivant; the source pit remains fosse.",
+    "Jonah.2.9": "The native possessive suffix is rendered by d’eux in the LSG’s mercy expression. Preserve the wording rather than selecting a definitive interpretation of hesed.",
+    "Jonah.2.10": "The nominal salvation statement is translated with vient de; the native prepositional relation and noun are preserved.",
+    "Jonah.2.11": "French repeats le poisson as the explicit subject of vomit; the source has only one fish noun in this verse."
+  },
+  "totals": {
+    "native_verses": 11,
+    "lexical": 92,
+    "translated": 92,
+    "relations": 202,
+    "omissions": 6,
+    "additions": 1,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
