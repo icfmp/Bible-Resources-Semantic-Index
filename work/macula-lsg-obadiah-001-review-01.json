@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Obad.1",
+  "frozen_checkpoint_commit": "be13ddd46f9707a6039416d73634c7a25e12dbdd",
+  "frozen_draft_path": "work/macula-lsg-obadiah-001-compact-manual-01.json",
+  "frozen_draft_blob": "a3b9eaa2bd765d49944cabb5a8e99aa5691a6659",
+  "source_pins": {
+    "macula_projection": "4cb9afe926a7c988f7a9bed35985a715af3eb056",
+    "lsg_projection": "9fb93e7254045d535608659319e51e638fd09c2c",
+    "macula_original": "04648b729743e28859bbd166924e1efc41f2533f",
+    "lsg_reading_text_sha256": "2b5e2e62a9dec9421ab246d31a432dae9d3073d65d4e51a5adc4206e8a99a7c2"
+  },
+  "reviewed": [
+    "Obad.1.1",
+    "Obad.1.2",
+    "Obad.1.3",
+    "Obad.1.4",
+    "Obad.1.5",
+    "Obad.1.6",
+    "Obad.1.7",
+    "Obad.1.8",
+    "Obad.1.9",
+    "Obad.1.10",
+    "Obad.1.11",
+    "Obad.1.12",
+    "Obad.1.13",
+    "Obad.1.14",
+    "Obad.1.15",
+    "Obad.1.16",
+    "Obad.1.17",
+    "Obad.1.18",
+    "Obad.1.19",
+    "Obad.1.20",
+    "Obad.1.21"
+  ],
+  "corrections": {
+    "Obad.1.1": {
+      "map": "1:1;2:2;3:3;4:4;5:6;5~5;7:7;8:8;9:9;10:14;10~13;11:12;11~10-11;12-13:15-18;14:19;15:20;16:22;16~21;17:26;18:27;19:28;20:25;20~23-24;21:29;23:30;24:31;25~32,34;26:33;27~36;28:37;28~34-35",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Conventional Adonai suffix not separately expressed."
+        },
+        {
+          "ordinals": "22",
+          "note": "Waw preceding the cohortative is not independently rendered."
+        }
+      ]
+    },
+    "Obad.1.3": {
+      "additions": [
+        {
+          "ordinals": "19",
+          "note": "French supplies a coordinating conjunction before the final relative clause."
+        }
+      ]
+    },
+    "Obad.1.4": {
+      "map": "1:1;2:6-7;2~2;3:8;4~9-10;5:11;7:12;8:16;9:18;9~17;10:15;10~3,13-14;11:5;11~3,14;12:4;13-14:20;15:21;15~19;16~20;17:22;18:23",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Waw before the second conditional clause not independently expressed."
+        }
+      ]
+    },
+    "Obad.1.5": {
+      "map": "1,6:1;2:3;2~2;3:6;4:9;5:10;7:5;7~4,7;8:8;9:11;10:14;10~12-13;11~16;12:17-20;13:16;14:20;15~18-19;16:21;17:23;17~22;18:24;19:25;20:26;21~28;22:27,29;23:28;24:31;24~30",
+      "additions": [
+        {
+          "ordinals": "15",
+          "note": "The French supplies an adversative connective to express the rhetorical contrast."
+        }
+      ]
+    },
+    "Obad.1.7": {
+      "additions": [
+        {
+          "ordinals": "24",
+          "note": "French supplies a coordinating conjunction before the final lack-of-understanding statement."
+        }
+      ]
+    },
+    "Obad.1.8": {
+      "omissions": [
+        {
+          "ordinals": "10",
+          "note": "Waw before the main destruction clause not independently expressed."
+        }
+      ]
+    },
+    "Obad.1.9": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Obad.1.11": {
+      "map": "1~1;2:2;3:5-6;3~3;4:4;5-6:7-9;5-6~10;7~11;8:12;9:16-17;9~13;10:15;10~14;11:19;12:18;13~20;14:22;14~21;15:23;15~24;16:26;17:25;18:27;19:31;20:32;21:28;22:30;22~29;23:34;24:33,35;24~36;25:37;26:38;27-28:39"
+    },
+    "Obad.1.12": {
+      "omissions": [
+        {
+          "ordinals": "1,12",
+          "note": "Waw before the first two prohibitions not independently rendered."
+        }
+      ]
+    },
+    "Obad.1.13": {
+      "omissions": [
+        {
+          "ordinals": "13",
+          "note": "The additive gam is not independently expressed in the second prohibition."
+        }
+      ]
+    },
+    "Obad.1.14": {
+      "map": "2:1,4;3:3;3~2;4:5;5~5;6:6;7:7;8:8;9~10;10:10;11:9;12:11;13:12,14;14:13;15:16;16:15;17:17;18:18;19:21;19~19-20",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Obad.1.16": {
+      "map": "1:1;2-3:2;2-3~10;4:5;4~3-4;5:6;6:8;7:9;8:7;9:14;10:11;11:12;12:13;13:15-16;15:18;15~17;17:20;17~19;18:21;19:23;19~22;20:24-25;21:27-28;22:29;22~26",
+      "omissions": [
+        {
+          "ordinals": "14,16",
+          "note": "Waw preceding the two successive drinking verbs not independently rendered."
+        }
+      ]
+    },
+    "Obad.1.17": {
+      "map": "1:1;2:5;3:7;3~6,8;4:9;5:4;6:3;6~2;8:11;8~10;9:12;10:13;11:18;12:15;12~14,16;13:17;14~20;15:20;16:19",
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "Waw before the holiness clause not independently expressed."
+        }
+      ]
+    },
+    "Obad.1.18": {
+      "omissions": [
+        {
+          "ordinals": "1,15",
+          "note": "Waw at the opening and before the burning clause not independently rendered in the French relative construction."
+        }
+      ]
+    },
+    "Obad.1.19": {
+      "map": "2:4;3~2;4:3;4~1;5~6;6:6;6~5;7:7;8:8;9:11;10:12;10~9-10;11~16;12:16;12~13-15;14:18,28;14~17;15~20;16:20;16~19;17:21;18:22;19~23;20:23;21:25;21~24;22:26;23:27;24-25~29;26:29",
+      "omissions": [
+        {
+          "ordinals": "1,13",
+          "note": "Waw before the first and second possession clauses not independently expressed."
+        }
+      ]
+    },
+    "Obad.1.20": {
+      "map": "2:2;2~1;3~3;4:5;5~4;6:4;7:6;8:7;9:8;10~12;11:15;11~13-14;12:16;13:17;14:18;15:20;15~19;16:22;16~21;17:23;18:25;18~24;19:26;20:9,27;21~29;22:29;22~28,30;23~30;24:31",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "10-11",
+          "note": "The French supplies the land noun in the elliptical Canaanite clause; the source has no corresponding land noun."
+        }
+      ]
+    },
+    "Obad.1.21": {
+      "map": "2:3;3:2;3~1;4:4;5:6;5~5,7;6:8;7:9;8:10;9~12;10:12;10~11;11:13;12:14;13:17;14:15;15:16;16:18;17:19",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Obad.1.1": "The native feminine object suffix referring to Edom is contextually represented by the explicit name Édom and the French indirect pronoun lui; these are not direct proper-name equivalences.",
+    "Obad.1.3": "The LSG expresses the source heart idiom as en toi-même and resolves the source person shift in the dwelling clause.",
+    "Obad.1.5": "The rhetorical questions about thieves and gleaners are preserved in the LSG's negative/limit paraphrase. The possessive suffix in their sufficiency is represented within the clause, not a standalone lexical noun.",
+    "Obad.1.7": "The source bread expression is expanded to ceux qui mangeaient ton pain; the final third-person expression becomes a second-person statement. The difficult מזור is rendered pièges.",
+    "Obad.1.11": "The French states the implied opposing person with lui and supplies a copula in the final nominal comparison.",
+    "Obad.1.13": "Porte la main renders the sending/stretching idiom; no separate native hand noun is inserted.",
+    "Obad.1.19": "The final possession verb is repeated from the earlier clause in French. The ethnic designation is translated with a land paraphrase.",
+    "Obad.1.20": "The elliptical Canaanite phrase is expanded with le pays occupé; the explicit land noun is recorded as target-only. Preserve the native place names and the single governing possession verb."
+  },
+  "totals": {
+    "native_verses": 21,
+    "lexical": 227,
+    "translated": 226,
+    "relations": 505,
+    "omissions": 18,
+    "additions": 5,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
