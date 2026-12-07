@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Amos.7",
+  "frozen_checkpoint_commit": "be13ddd46f9707a6039416d73634c7a25e12dbdd",
+  "frozen_draft_path": "work/macula-lsg-amos-007-compact-manual-01.json",
+  "frozen_draft_blob": "a56a01cadf1871ce720b053e238be75dfd90007d",
+  "source_pins": {
+    "macula_projection": "b957bd0be078eb8c20eb75fa0129cab1d0d58e4b",
+    "lsg_projection": "e89060355bbbe905f188a6c4e5be70c56561a9b0",
+    "macula_original": "7de5fd055501c2d53bbaf1443cc5ba2550c08af6",
+    "lsg_reading_text_sha256": "1324e5946f18d293e1bbd6129d92f09e58f577dfcfbdbbb634f4eb23e89ccb0b"
+  },
+  "reviewed": [
+    "Amos.7.1",
+    "Amos.7.2",
+    "Amos.7.3",
+    "Amos.7.4",
+    "Amos.7.5",
+    "Amos.7.6",
+    "Amos.7.7",
+    "Amos.7.8",
+    "Amos.7.9",
+    "Amos.7.10",
+    "Amos.7.11",
+    "Amos.7.12",
+    "Amos.7.13",
+    "Amos.7.14",
+    "Amos.7.15",
+    "Amos.7.16",
+    "Amos.7.17"
+  ],
+  "corrections": {
+    "Amos.7.1": {
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Conventional Adonai suffix not separately expressed."
+        },
+        {
+          "ordinals": "7,16",
+          "note": "Waw preceding the two presentation clauses is not independently rendered."
+        }
+      ]
+    },
+    "Amos.7.2": {
+      "map": "1:1;2-3:2;4:5;5~4;6:4;6~3;7~6;8:6;8~7;9:8;10:9;12:11;12~10;13:12;15:13;16:14;17:15;18:16;19:18;20:17;21:19;22:23;22~22;23:20;23~21",
+      "omissions": [
+        {
+          "ordinals": "11",
+          "note": "Waw preceding the speech not independently expressed."
+        },
+        {
+          "ordinals": "14",
+          "note": "Conventional Adonai suffix not separately expressed."
+        }
+      ]
+    },
+    "Amos.7.4": {
+      "map": "1:5;2:4,6;3~4;4:2;4~1;6:3;8:7;9:11;10~13;11:13;11~12;12:14;13:15;14:16,19;14~18;15:9;15~8;17:10;18:17;19:20;19~18;20~23;21:23;21~21;22:22;23:24;24:25;26:26;25~27;27:27",
+      "omissions": [
+        {
+          "ordinals": "5,16",
+          "note": "Conventional Adonai suffixes not separately expressed."
+        },
+        {
+          "ordinals": "7",
+          "note": "Waw preceding the presentation clause not independently rendered."
+        }
+      ]
+    },
+    "Amos.7.5": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        },
+        {
+          "ordinals": "4",
+          "note": "Conventional Adonai suffix not separately expressed."
+        }
+      ]
+    },
+    "Amos.7.6": {
+      "omissions": [
+        {
+          "ordinals": "11",
+          "note": "Conventional Adonai suffix not separately expressed."
+        }
+      ]
+    },
+    "Amos.7.7": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Waw preceding the presentation clause not independently rendered."
+        },
+        {
+          "ordinals": "7",
+          "note": "Conventional Adonai suffix not separately expressed."
+        }
+      ]
+    },
+    "Amos.7.8": {
+      "omissions": [
+        {
+          "ordinals": "1,10",
+          "note": "Waw preceding the first speech and reply not independently rendered."
+        },
+        {
+          "ordinals": "16",
+          "note": "Conventional Adonai suffix not separately expressed."
+        },
+        {
+          "ordinals": "17",
+          "note": "The presentation particle hinneh is not independently expressed."
+        }
+      ]
+    },
+    "Amos.7.9": {
+      "map": "2:6;2~5;3:2-3;3~1;4:4;6:8;6~7;7:9;8:11;8~10;9:12;10:14-15;10~13;11:16;12:18;12~17,19;13:20;14:21;15~22;16:22",
+      "omissions": [
+        {
+          "ordinals": "1,5",
+          "note": "Waw at the first two clause boundaries not independently rendered."
+        }
+      ]
+    },
+    "Amos.7.10": {
+      "map": "1:1;2:6;11~7;12:7;3:2;4:3;4~4;5-6:5;7:8;8:9;9:10;10:11;13:13;14:14;15:15;16:12;17:16;18:17;18~18;19:20;19~19;20:21;21:24;22:25;23:22;24:23;25~26;26:26;28:27;27~29;29:29;30:28"
+    },
+    "Amos.7.11": {
+      "map": "1:1;2:2-4;3:5;4:6;5:9;6~10;7:10;8:8;9:7;10:11;11:12;12-13:13-15;14-15:16-17;16:19;17:18"
+    },
+    "Amos.7.12": {
+      "omissions": [
+        {
+          "ordinals": "14",
+          "note": "Waw before the eating imperative not independently rendered."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "17",
+          "note": "The LSG explicitly supplies the possessive ton for bread; the native noun has no possessive suffix."
+        }
+      ]
+    },
+    "Amos.7.14": {
+      "map": "2:2;3:1;5~2;6:3;7:4;8:6-8;9:9;10:5;10~7;11~10;12:10;13:11;13~12;14:13;15~5;16:14;17:17;18:15;18~16;19:18;20:20;20~19;21:22;21~21",
+      "omissions": [
+        {
+          "ordinals": "1,4",
+          "note": "Waw before the reply and the redundant speech verb not independently rendered."
+        }
+      ]
+    },
+    "Amos.7.15": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not independently expressed."
+        }
+      ]
+    },
+    "Amos.7.16": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not independently expressed."
+        }
+      ]
+    },
+    "Amos.7.17": {
+      "map": "1-2:1-4;3:5-7;4:8;5:9;6:11;7:10;8:14;9:15;10:16;11:12-13;13:18;14:17;15:19;16:21;17:20;18:23;19~24;20:24;21:22;23:26;24:25;25:29;26~30;27:30;28:28;28~27;29:31;30:32;31:35;32:37;32~36;33:38;34:34;34~33;35:39;36:40;37-38:41-43;39-40:44-45;41:47;42:46",
+      "omissions": [
+        {
+          "ordinals": "12,22",
+          "note": "Waw before the sons and land clauses is not independently rendered."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Amos.7.1": "The showing verb is rendered m’envoya cette vision; the native locust and late-growth terms are retained without asserting species or a fixed agricultural sense.",
+    "Amos.7.4": "The LSG interprets the judicial dispute as châtiment and repeats feu as the subject of the devouring verb.",
+    "Amos.7.7": "The same native term אנך is rendered cordeau in the wall phrase and niveau for the object in hand; retain both source occurrences and the distinct French choices.",
+    "Amos.7.8": "The native passing-by idiom becomes pardonner; no new native forgiveness lemma is introduced.",
+    "Amos.7.10": "The sending and saying formula is jointly represented by fit dire, with the saying verb explicitly linked to dire.",
+    "Amos.7.14": "The occupations are rendered berger and cultive des sycomores; the source cattle-keeping and sycomore-treatment lexemes remain distinct. The repeated nominal-clause pronoun is not independently expressed in the second French clause.",
+    "Amos.7.17": "The land-measuring noun is rendered cordeau; the infinitive absolute and finite exile verb form one translation group."
+  },
+  "totals": {
+    "native_verses": 17,
+    "lexical": 191,
+    "translated": 187,
+    "relations": 370,
+    "omissions": 26,
+    "additions": 1,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
