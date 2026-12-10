@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Zech.11",
+  "frozen_checkpoint_commit": "c9ee1ae984265f4b87ca6815a18c8fa2c65a8798",
+  "frozen_draft_path": "work/macula-lsg-zechariah-011-compact-manual-01.json",
+  "frozen_draft_blob": "9b41214fb541867b8f1cfa7343d42dcbab8c8195",
+  "source_pins": {
+    "macula_projection": "d33f56164675cd3e8983cbcc627d296e53c72bc5",
+    "lsg_projection": "5ce1a3489ede25a81f01d1d4d29621e8c57e83c0",
+    "macula_original": "cc684c8d703af1bd526c9a772820b75e32708e43",
+    "lsg_reading_text_sha256": "eb0560fdb7e9e71248c697a6d69c42e63167d6e415319e4b7324f4f00db4dec5",
+    "additional_target_projections": []
+  },
+  "reviewed": [
+    "Zech.11.1",
+    "Zech.11.2",
+    "Zech.11.3",
+    "Zech.11.4",
+    "Zech.11.5",
+    "Zech.11.6",
+    "Zech.11.7",
+    "Zech.11.8",
+    "Zech.11.9",
+    "Zech.11.10",
+    "Zech.11.11",
+    "Zech.11.12",
+    "Zech.11.13",
+    "Zech.11.14",
+    "Zech.11.15",
+    "Zech.11.16",
+    "Zech.11.17"
+  ],
+  "corrections": {
+    "Zech.11.1": {
+      "map": "1:1;2:2;3:4;4:3;5:5;6:9;6~6;7:8;7~7;9:11;10:10;8~9-11"
+    },
+    "Zech.11.4": {
+      "map": "1:1;2:2;3:3;4:5;5:4;6:6;8:8;8~7,9;10:12;10~10-11;9~11",
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "Object marker not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.5": {
+      "omissions": [
+        {
+          "ordinals": "9",
+          "note": "Waw before the seller not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.6": {
+      "omissions": [
+        {
+          "ordinals": "15,30",
+          "note": "Object markers not separately expressed."
+        },
+        {
+          "ordinals": "28",
+          "note": "Waw before ravaging not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.7": {
+      "map": "1:1;2:3-6;2~2;4:8;4~7,9;6:12;6~10-11;7-8:13;9:15-16;9~14;11:18;11~17;13:20;13~19;16:21;17:22;18~24;19:24;20:23;21:25;22:26;23~28;24:28;25:27;26:29;27:30;28:32-33;28~31;30:34;31:35;5~11;10~17",
+      "omissions": [
+        {
+          "ordinals": "3,29",
+          "note": "Object markers not separately expressed."
+        },
+        {
+          "ordinals": "12",
+          "note": "Waw before taking not separately expressed."
+        },
+        {
+          "ordinals": "14-15",
+          "note": "Dative for myself not independently rendered."
+        }
+      ]
+    },
+    "Zech.11.8": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        },
+        {
+          "ordinals": "3",
+          "note": "Object marker not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.9": {
+      "map": "1:1;2:3;2~2;3:5;4:7;4~4;5-6:6;7~10-11;8:12-13;9:14;9~9;11~16-17;12:18-19;13:20;13~15;14:21;15~23-24;16:25;17:27;17~22;18:28-29;20~27;21:30-31;22~30-31;3~8;17~26",
+      "omissions": [
+        {
+          "ordinals": "10",
+          "note": "Waw between dying and perishing not separately expressed."
+        },
+        {
+          "ordinals": "19",
+          "note": "Object marker not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.10": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        },
+        {
+          "ordinals": "3,6,14",
+          "note": "Object markers not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.11": {
+      "map": "2:2-3;2~1;3~4;5:5;7:4,5;8:6;9:15;10:16;11:8;12:7;13:9;14~10;15:11-12;16:13;17:14;18:17;19:20;19~19;20:22;20~21;21:18;4~4;6~4",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.12": {
+      "map": "2:3;2~1;3-4:2;5:4;6:8;7-8:7;9:5;10:9;11:11;12:10;13-15:12;16:15;16~13-14,16;17:17;18:19;18~18;20:22;20~20;21:21;22:23;23:25;22~24;6~6",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        },
+        {
+          "ordinals": "19",
+          "note": "Object marker not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.13": {
+      "map": "2:3;3:1;4-5:2;6:4;7:4;8:5;10:6;11:9;13:8;12~7;14:10;15:13;15~12;16-17~11;18:11;19:14;20:16;20~15;21:17;22:18;24:20;24~19;25:21;26:24;26~22;27-28:23;29:27;29~25-26;30:29;30~28;31:30;32:31;33:32;9~5;23~20",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.14": {
+      "map": "1:1;2:3;2~2;4:6;5:4;7:5;10:7;11:8;12:9;14:10;15:11;16:12;17:13;18:14;20:15;6~5;19~14-15",
+      "omissions": [
+        {
+          "ordinals": "3,8,13",
+          "note": "Object markers not separately expressed."
+        },
+        {
+          "ordinals": "9",
+          "note": "Article of the staff name not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.15": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        },
+        {
+          "ordinals": "8-9",
+          "note": "Dative for yourself not explicitly expressed."
+        }
+      ]
+    },
+    "Zech.11.16": {
+      "omissions": [
+        {
+          "ordinals": "17",
+          "note": "Waw before the injured sheep clause not separately expressed."
+        }
+      ]
+    },
+    "Zech.11.17": {
+      "map": "1:1;2:3;2~2;4:5;4~4;5:7;5~6;7:9;6~8;8:11;8~10,12;9:13;10:15;11:14;12:16;13:17;14:19;15:20;16:18;17:23;18:22;19-20:24-25;20~21;21:26;22:29;23:30;24:28;25-26:31;26~27;3~4"
+    }
+  },
+  "notes": {
+    "Zech.11.7": "The staff names Grâce and Union are preserved as the French renderings of the native names.",
+    "Zech.11.9": "The source eat one another's flesh is rendered se dévorent les unes les autres.",
+    "Zech.11.12": "The French supplies the unit sicles for thirty silver; retain the grouped monetary expression.",
+    "Zech.11.13": "The potter and magnificent price expression is retained; the French supplies sicles as the monetary unit.",
+    "Zech.11.16": "The source shepherd neglects perishing, young, broken and standing sheep; French interprets the latter as saines. No source changes."
+  },
+  "totals": {
+    "native_verses": 17,
+    "lexical": 188,
+    "translated": 186,
+    "relations": 397,
+    "omissions": 30,
+    "additions": 0,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
