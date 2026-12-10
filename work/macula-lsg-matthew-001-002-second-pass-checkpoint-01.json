@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "language": "greek",
+  "status": "complete second editorial pass; cohort acceptance pending reconstruction",
+  "first_pass_freeze": {
+    "path": "work/macula-lsg-matthew-001-002-first-pass-freeze-01.json",
+    "commit": "3c5ed1c82a4628a075c9dc8abea8f3bec77a4337",
+    "blob": "e34c09861f5e06d9ad90d1dc74c48d20516fddd6"
+  },
+  "canonical_chapters": 2,
+  "first_pass_complete": 2,
+  "second_pass_complete": 2,
+  "accepted": 0,
+  "reviews": [
+    {
+      "path": "work/macula-lsg-matthew-001-review-01.json",
+      "blob": "923a0ecb733cb86476b0024f3bcf30b4cb3f163c",
+      "scope": "Matt.1",
+      "totals": {
+        "native_verses": 25,
+        "lexical": 245,
+        "translated": 243,
+        "relations": 364,
+        "omissions": 103,
+        "additions": 2,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      }
+    },
+    {
+      "path": "work/macula-lsg-matthew-002-review-01.json",
+      "blob": "ed1b807e50397ca84e3e7b636f412f74720c800d",
+      "scope": "Matt.2",
+      "totals": {
+        "native_verses": 23,
+        "lexical": 249,
+        "translated": 245,
+        "relations": 504,
+        "omissions": 37,
+        "additions": 1,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      }
+    }
+  ],
+  "totals": {
+    "native_verses": 48,
+    "lexical": 494,
+    "translated": 488,
+    "relations": 868,
+    "omissions": 140,
+    "additions": 3,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  },
+  "next_action": "Reconstruct Greek ledgers, verify candidate blobs and source inventory, then integrate only if criteria hold.",
+  "limitations": [
+    "Same-editor review only; Python CLI and Greek raw-source publication validation not executed."
+  ]
+}
