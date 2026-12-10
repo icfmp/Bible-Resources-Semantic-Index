@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Nah.2",
+  "frozen_checkpoint_commit": "c9ee1ae984265f4b87ca6815a18c8fa2c65a8798",
+  "frozen_draft_path": "work/macula-lsg-nahum-002-compact-manual-01.json",
+  "frozen_draft_blob": "33c3a65312a605704fd8753af2b7aad404a396db",
+  "source_pins": {
+    "macula_projection": "393d7a1ae689b880cb56167a406fe2abb56ad5ba",
+    "lsg_projection": "8e95ae527c6fa181554567980dcaa9ce4a7312d8",
+    "macula_original": "782fba2a42855206151f31b01e77c02281941e8d",
+    "lsg_reading_text_sha256": "ba73f99794abbf1af02fdc59f702cc5ce71eb73410f9f6e280cdf0386f646ae2"
+  },
+  "reviewed": [
+    "Nah.2.1",
+    "Nah.2.2",
+    "Nah.2.3",
+    "Nah.2.4",
+    "Nah.2.5",
+    "Nah.2.6",
+    "Nah.2.7",
+    "Nah.2.8",
+    "Nah.2.9",
+    "Nah.2.10",
+    "Nah.2.11",
+    "Nah.2.12",
+    "Nah.2.13",
+    "Nah.2.14"
+  ],
+  "corrections": {
+    "Nah.2.5": {
+      "omissions": [
+        {
+          "ordinals": "8",
+          "note": "Paragogic nun has no independently rendered French equivalent."
+        }
+      ]
+    },
+    "Nah.2.6": {
+      "map": "1:2-3;1~1,4;2:6-7;3:5;4:10;4~9;5:11;6:13;7:12;8:15-16;8~14;9:19;9~17-18;11:20;12:22-23;12~21,24;13:25;14:26;4~8",
+      "omissions": [
+        {
+          "ordinals": "10",
+          "note": "Feminine possessive suffix on the wall is not explicitly expressed."
+        }
+      ]
+    },
+    "Nah.2.8": {
+      "map": "2:1-3;3:6-8;3~4-5;4:11;4~9-10;6:13;7:12;8:14;9:15;10~14;11:17;11~16;12:19-20;13~20;14:22;14~21;15~19;12~18",
+      "omissions": [
+        {
+          "ordinals": "1,5",
+          "note": "Waw before the opening and maidservants clauses not independently expressed."
+        }
+      ]
+    },
+    "Nah.2.9": {
+      "omissions": [
+        {
+          "ordinals": "1,9",
+          "note": "Waw at the pool comparison and flight clause not separately expressed."
+        }
+      ]
+    },
+    "Nah.2.10": {
+      "map": "1:1;2:2;3:3;4:4;6:10;7:11;8~8;9~8;10:9;10~5-7;11:13;11~12;12:14;13:18-19;14:15;15:16;13~17",
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Waw before the no-end construction is not independently expressed."
+        }
+      ]
+    },
+    "Nah.2.11": {
+      "omissions": [
+        {
+          "ordinals": "2,4,9,12,17",
+          "note": "Coordinating waw in the three devastation terms and following body descriptions not separately rendered."
+        }
+      ]
+    },
+    "Nah.2.12": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Waw before the second nominal description not independently expressed."
+        }
+      ]
+    },
+    "Nah.2.13": {
+      "omissions": [
+        {
+          "ordinals": "7,12,17",
+          "note": "Waw before strangling, filling, and second den description not separately expressed."
+        }
+      ]
+    },
+    "Nah.2.14": {
+      "omissions": [
+        {
+          "ordinals": "8,15,20",
+          "note": "Waw introducing burning, devouring and removal clauses not separately expressed."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Nah.2.3": "Comparative kaf rendered by Et between Jacob and Israel.",
+    "Nah.2.4": "The chariot metal/fire and cypress/lance expressions have interpretive renderings; retain the Hebrew IDs and the French reading.",
+    "Nah.2.6": "Mais is contextual contrast introducing the stumbling clause.",
+    "Nah.2.8": "The difficult hussab expression is rendered C'en est fait; beating on the heart becomes se frappent la poitrine.",
+    "Nah.2.14": "Native chariot suffix feminine third-person, LSG tes; preserve this difference."
+  },
+  "totals": {
+    "native_verses": 14,
+    "lexical": 152,
+    "translated": 147,
+    "relations": 303,
+    "omissions": 19,
+    "additions": 0,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
