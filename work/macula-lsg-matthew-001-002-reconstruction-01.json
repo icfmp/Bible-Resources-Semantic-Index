@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "language": "greek",
+  "status": "reconstructed and read back; atomic integration pending",
+  "cohort": [
+    "Matt.1",
+    "Matt.2"
+  ],
+  "source_ref": "28108cfae4558b99629cea5059f2bacff15d695f",
+  "first_pass_freeze": {
+    "path": "work/macula-lsg-matthew-001-002-first-pass-freeze-01.json",
+    "commit": "3c5ed1c82a4628a075c9dc8abea8f3bec77a4337",
+    "blob": "e34c09861f5e06d9ad90d1dc74c48d20516fddd6"
+  },
+  "plan": {
+    "path": "work/macula-lsg-matthew-001-002-plan-01.json",
+    "blob": "3dc415a57341dac62620a19418801a43893cd9a7"
+  },
+  "review_checkpoint": {
+    "path": "work/macula-lsg-matthew-001-002-second-pass-checkpoint-01.json",
+    "commit": "28108cfae4558b99629cea5059f2bacff15d695f",
+    "blob": "987512a3e955c5c3067f74b7100d3b558dbb225f"
+  },
+  "source_manifests": {
+    "macula": "8a397324c7a7c3a1a3e18d38e98274172a2da4af",
+    "lsg": "0e7b8faa225922d391446bb3ad5bcc44744ca971"
+  },
+  "chapters": [
+    {
+      "scope": "Matt.1",
+      "active_path": "links/alignments/macula-lsg/matthew/001.json",
+      "sha": "2e95b18a56e665d800f5585e14df2ba9e0b0e43e",
+      "source_pins": {
+        "greek": "4f114d4186df78a91971136e9c4c530edd80c270",
+        "lsg": "e11624f85f68e219abca0636f54e3cbf947dc9e0",
+        "draft": "0553a30e7b5a9b4fe2f6ab84644433bd661825e9",
+        "review": "923a0ecb733cb86476b0024f3bcf30b4cb3f163c"
+      },
+      "stats": {
+        "relations": 364,
+        "greek_units": 436,
+        "french_units": 387,
+        "lexical_content_units": 245,
+        "lexical_content_translation": 243,
+        "translation": {
+          "relations": 305,
+          "greek_units": 318,
+          "french_units": 326,
+          "single_original_relations": 294
+        },
+        "contextual": {
+          "relations": 59,
+          "greek_units": 64,
+          "french_units": 65,
+          "single_original_relations": 55
+        }
+      },
+      "totals": {
+        "native_verses": 25,
+        "lexical": 245,
+        "translated": 243,
+        "relations": 364,
+        "omissions": 103,
+        "additions": 2,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "readback_verified": true
+    },
+    {
+      "scope": "Matt.2",
+      "active_path": "links/alignments/macula-lsg/matthew/002.json",
+      "sha": "872fc67a806b4ee7b6a48eb00655563e0e2be524",
+      "source_pins": {
+        "greek": "c1acdb775bf096189f8a5e60bbea034c95491d03",
+        "lsg": "c125fab23ac017be7b42856a61c0b9a16d9a26c8",
+        "draft": "483a4faf1674f1d4e76b3d892b32205ff3b0f317",
+        "review": "ed1b807e50397ca84e3e7b636f412f74720c800d"
+      },
+      "stats": {
+        "relations": 504,
+        "greek_units": 457,
+        "french_units": 561,
+        "lexical_content_units": 249,
+        "lexical_content_translation": 245,
+        "translation": {
+          "relations": 406,
+          "greek_units": 408,
+          "french_units": 448,
+          "single_original_relations": 404
+        },
+        "contextual": {
+          "relations": 98,
+          "greek_units": 98,
+          "french_units": 121,
+          "single_original_relations": 98
+        }
+      },
+      "totals": {
+        "native_verses": 23,
+        "lexical": 249,
+        "translated": 245,
+        "relations": 504,
+        "omissions": 37,
+        "additions": 1,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      },
+      "readback_verified": true
+    }
+  ],
+  "totals": {
+    "native_verses": 48,
+    "lexical": 494,
+    "translated": 488,
+    "relations": 868,
+    "omissions": 140,
+    "additions": 3,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  },
+  "units": {
+    "greek": 893,
+    "french": 948
+  },
+  "lexical_coverage": 0.9878542510121457,
+  "all_chapters_meet_95_percent": true,
+  "limitations": [
+    "Same-editor review only; connector projection reconstruction, not maintained Python CLI execution.",
+    "Greek raw-source validation and individual UBS sense certification pending; no publication."
+  ]
+}
