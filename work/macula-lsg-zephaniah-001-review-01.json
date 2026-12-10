@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Zeph.1",
+  "frozen_checkpoint_commit": "c9ee1ae984265f4b87ca6815a18c8fa2c65a8798",
+  "frozen_draft_path": "work/macula-lsg-zephaniah-001-compact-manual-01.json",
+  "frozen_draft_blob": "e0da5e5fdc2caa8ec3e6ec6f9ae0f97e6d64ff2a",
+  "source_pins": {
+    "macula_projection": "718beebd8c7997f1b46ef8ca4cecedafb82ce68c",
+    "lsg_projection": "46d7c3175a805aa3d76db4c4ea8525edd13337a9",
+    "macula_original": "46e82809d3c9e16240133a9ba49035bc33908144",
+    "lsg_reading_text_sha256": "991da1043d8fbf62926ee065bed80b6a15e0e701a433b54078143e70e2e21d2a"
+  },
+  "reviewed": [
+    "Zeph.1.1",
+    "Zeph.1.2",
+    "Zeph.1.3",
+    "Zeph.1.4",
+    "Zeph.1.5",
+    "Zeph.1.6",
+    "Zeph.1.7",
+    "Zeph.1.8",
+    "Zeph.1.9",
+    "Zeph.1.10",
+    "Zeph.1.11",
+    "Zeph.1.12",
+    "Zeph.1.13",
+    "Zeph.1.14",
+    "Zeph.1.15",
+    "Zeph.1.16",
+    "Zeph.1.17",
+    "Zeph.1.18"
+  ],
+  "corrections": {
+    "Zeph.1.3": {
+      "map": "1:2;1~1;2:4;2~3;3:5;4:7;4~6;5:2;6:9;6~8,10;7~10;8:11;9:12;10:14;10~13,15;11:16;12:17;14:18;15:19-21;16:25;17:23;18:24;18~26;20:27;22:28;23:29;24-25:30;26:32;26~31,33;27:34;28:35;29:36;30:37;13:22",
+      "omissions": [
+        {
+          "ordinals": "19",
+          "note": "Waw before extermination not independently expressed."
+        },
+        {
+          "ordinals": "21",
+          "note": "Direct object marker not separately expressed."
+        }
+      ]
+    },
+    "Zeph.1.4": {
+      "map": "2:1;3:3;4:2;5:4;6:5;7:6;8:7;9:8;10:10;10~9,11;11:12;13:13;14:14;16:16;18:15;20:18;20~17,19;22:20;24:22;24~21,23;26:25;27:29;28:27;29:28;26~30;26~24;27~26",
+      "omissions": [
+        {
+          "ordinals": "1,12",
+          "note": "Waw before the first and extermination clauses not separately rendered."
+        },
+        {
+          "ordinals": "15,17,21,25",
+          "note": "Definite articles not separately expressed in the French demonstrative or proper name constructions."
+        },
+        {
+          "ordinals": "19,23",
+          "note": "Object markers not independently expressed."
+        }
+      ]
+    },
+    "Zeph.1.5": {
+      "map": "4:3-4;4~1-2;5:5;6:6;7:7;8:8;9:9;10~10;11:11;15:14-15;15~12-13;17:17;17~16;18:18;19:19;20:20;22:22;22~21;23:23;24:25;25:24;3~1-2;14~12-13;16~16;21~21",
+      "omissions": [
+        {
+          "ordinals": "1,12",
+          "note": "Opening waw and waw between worshipper descriptions not separately rendered."
+        },
+        {
+          "ordinals": "2,13",
+          "note": "Direct-object markers not independently expressed."
+        }
+      ]
+    },
+    "Zeph.1.6": {
+      "map": "4:3-5;4~1-2;5-6:6;7:7;8:8;9:9-10;10:11,13;11:12;13:14;15:16,19;16:18;17:17;16~15;3~1-2",
+      "omissions": [
+        {
+          "ordinals": "1,14",
+          "note": "Waw before the opening and final clause not separately expressed."
+        },
+        {
+          "ordinals": "2,12",
+          "note": "Object markers not separately rendered."
+        }
+      ]
+    },
+    "Zeph.1.7": {
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "First-person suffix in divine title not expressed in LSG."
+        }
+      ]
+    },
+    "Zeph.1.8": {
+      "map": "3:1;4:2;5:4;5~3,5;6:6;8:8;8~7;10:9;11:10;12:11;14:13;14~12,14;16:15;17:16;19:17;21:20;21~18-19;22:22;22~21;23:23;9~9;13~12;15~14;18~17;20~18-19",
+      "omissions": [
+        {
+          "ordinals": "1-2",
+          "note": "Introductory event formula not separately expressed."
+        },
+        {
+          "ordinals": "7",
+          "note": "Waw before punishment clause not separately expressed."
+        }
+      ]
+    },
+    "Zeph.1.9": {
+      "map": "2:5;2~4;4:6;6:9;6~7-8;7:10;8:11;9:12;10:1;12:3;14:2;16:15;16~13-14;17:22;17~21,23;18:25;19:24;20:17;20~16;21:18;22:20;22~19;3~6;5~7-8;11~2;13~2;15~13-14",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Zeph.1.10": {
+      "map": "2:8;2~6-7;3:1;5:3;7:2;8:4;9:5;10-11:10;11~9;12:11;13:13;13~12;15:15;15~14;17:17;17~16;18:18;20:19-20;20~21-23;21:24;22:27;22~25;23:26;24:28;25:29;26:30;4~2;6~2;14~14;19~19",
+      "omissions": [
+        {
+          "ordinals": "1,16",
+          "note": "Waw introducing event and lamentation not separately expressed."
+        }
+      ]
+    },
+    "Zeph.1.11": {
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Definite article of place name not separately expressed."
+        }
+      ]
+    },
+    "Zeph.1.12": {
+      "map": "3:1;5:3;7:2;8:5;8~4;10:6;11:7;13:9;13~8;14:10;15:12;15~11;17:13;18:14;20:16;20~15;21:17;22:19;23:18;25:22;25~21;26:23;27:25;28:24;29:27,29;30:30;30~28;31:26;33:31;34:32;34~28;4~2;6~2;12~8;16~13;19~15;24~21;32~20",
+      "omissions": [
+        {
+          "ordinals": "1-2",
+          "note": "Opening event formula not independently expressed."
+        },
+        {
+          "ordinals": "9",
+          "note": "Object marker not separately expressed."
+        }
+      ]
+    },
+    "Zeph.1.13": {
+      "map": "2:3,9;3:2;4:1;5:4;6:5;7:6;8:8;9:7;11:10;13:13;13~11-12;14:15;14~14;16:17-18;17:17;17~16;19:21;19~19-20;20:23;20~22;22:26,28;23:27;23~25;25:30;25~29;26~24;10~9-10",
+      "omissions": [
+        {
+          "ordinals": "1,12,15,18,21",
+          "note": "Waw before the event, building, habitation, planting and drinking clauses not separately expressed."
+        },
+        {
+          "ordinals": "24",
+          "note": "Object marker not separately expressed."
+        }
+      ]
+    },
+    "Zeph.1.14": {
+      "map": "1:7;1~6;2:3;2~1,4;3:5;5:2;6:10;6~8-9;8:12,15;8~11,13;9:14;10:23;10~20-22;11:17;11~16,18;12:19;13:30;14:27,29;14~28;16:26;16~25;4~1;14~24",
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "Waw before the haste clause not independently expressed."
+        },
+        {
+          "ordinals": "15",
+          "note": "Locative sham is not expressed independently."
+        }
+      ]
+    },
+    "Zeph.1.15": {
+      "map": "1:5;1~4,6;2:7;4:2;6:1;7:9;7~8,10;8:11;9:12;10:13;11:15;11~14,16;12:17;13:18;14:20;14~19;15:22;15~21,23;16:24;17:25;18:26;19:28;19~27,29;20:30;21:31;22:33;22~32;3~1;5~1;4~3"
+    },
+    "Zeph.1.16": {
+      "map": "1:2;1~1,3-4;2:6;2~5;3:7;4:9-11;4~8;5:12;6:13;7:14;9:15;10:16;12:17;13:18;15:19;8~15;11~17;14~19"
+    },
+    "Zeph.1.17": {
+      "map": "2:2,7;2~1,5-6;4:3;5:4;6:8;7:10;7~9;8:11;9:12;10:13;11:14-15;12:18;13:19;14:17;14~16;16:21;16~20;17:23;18:22;19:24;20~25-26;21:27;22:28;23:30;24:29;25:31;26~32;27:33;3~3-4",
+      "omissions": [
+        {
+          "ordinals": "1,15",
+          "note": "Waw before the distress and blood clauses not separately expressed."
+        }
+      ]
+    },
+    "Zeph.1.18": {
+      "map": "1:1;2:3;3:2;4:4;5:6;6:5;7:7;8:8;10:10;11:9;12:11;13:12;13~13;14:15;14~14,16;15:17;17:18;18:20;18~19,21;19:23;20:22;21:28;21~27;22:24;23:25;24:26;25:29;26:31;28:32;29:31;29~30;31:33;32:35;32~34,36;33~36;34:37;9~10",
+      "omissions": [
+        {
+          "ordinals": "16",
+          "note": "Waw before the fire clause not separately expressed."
+        },
+        {
+          "ordinals": "27",
+          "note": "Emphatic restrictive particle not independently expressed."
+        },
+        {
+          "ordinals": "30",
+          "note": "Object marker not separately expressed."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Zeph.1.3": "The source direct-object marker is read as accompaniment here; both target and original wording remain unchanged.",
+    "Zeph.1.4": "Ses and et are grammatical support; the native cultic terms remain distinct.",
+    "Zeph.1.7": "Sanctified invitees rendered as chosen guests; not a new contextual sense in the dictionary.",
+    "Zeph.1.11": "People of Canaan interpreted as traders.",
+    "Zeph.1.12": "The wine-lees image is retained. The final paired negatives are compressed into ni bien ni mal.",
+    "Zeph.1.15": "Nominal day formula supplies est in French."
+  },
+  "totals": {
+    "native_verses": 18,
+    "lexical": 216,
+    "translated": 213,
+    "relations": 457,
+    "omissions": 42,
+    "additions": 0,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
