@@ -15,6 +15,7 @@ source-derived text in distribution ledgers. Rebuilt overlays are drafts.
 """
 import argparse
 import json
+import re
 import unicodedata
 from pathlib import Path
 
@@ -22,7 +23,54 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "links/alignments/macula-lsg/sources"
 
 
+GREEK_BOOKS = {
+    "Matt": "MAT", "Mark": "MRK", "Luke": "LUK", "John": "JHN",
+    "Acts": "ACT", "Rom": "ROM", "1Cor": "1CO", "2Cor": "2CO",
+    "Gal": "GAL", "Eph": "EPH", "Phil": "PHP", "Col": "COL",
+    "1Thess": "1TH", "2Thess": "2TH", "1Tim": "1TI", "2Tim": "2TI",
+    "Titus": "TIT", "Phlm": "PHM", "Heb": "HEB", "Jas": "JAS",
+    "1Pet": "1PE", "2Pet": "2PE", "1John": "1JN", "2John": "2JN",
+    "3John": "3JN", "Jude": "JUD", "Rev": "REV",
+}
+GREEK_LEXICAL = {"noun", "verb", "adj", "adv"}
+GREEK_CLASSES = GREEK_LEXICAL | {"det", "conj", "pron", "prep", "ptcl", "num", "intj"}
+
+
+def source_language(book):
+    return "greek" if book in GREEK_BOOKS else "hebrew"
+
+
+def greek_groups(book, chapter, words):
+    """Use explicit native reference order, not syntactic XML traversal order."""
+    groups = {}
+    seen_ids, seen_refs = set(), set()
+    for word in words:
+        if len(word) != 7 or not word[0] or word[0] in seen_ids:
+            raise ValueError(f"Invalid/duplicate Greek ID: {word}")
+        match = re.fullmatch(r"([A-Z0-9]+) ([1-9]\d*):([1-9]\d*)!([1-9]\d*)", word[1])
+        if not match or match[1] != GREEK_BOOKS[book] or int(match[2]) != chapter:
+            raise ValueError(f"Invalid Greek reference: {word[1]}")
+        if word[4] not in GREEK_CLASSES:
+            raise ValueError(f"Unclassified Greek word class: {word[4]}")
+        verse, ordinal = int(match[3]), int(match[4])
+        if (verse, ordinal) in seen_refs:
+            raise ValueError(f"Duplicate Greek reading ordinal: {word[1]}")
+        seen_ids.add(word[0])
+        seen_refs.add((verse, ordinal))
+        groups.setdefault(verse, []).append((ordinal, word))
+    result = {}
+    for verse, items in sorted(groups.items()):
+        items.sort(key=lambda item: item[0])
+        if [n for n, _ in items] != list(range(1, len(items) + 1)):
+            raise ValueError(f"Noncontiguous Greek reading ordinals: {book}.{chapter}.{verse}")
+        result[verse] = [word for _, word in items]
+    return result
+
+
 def source_paths(book, chapter):
+    if book in GREEK_BOOKS:
+        filename = f"{chapter:03d}.json"
+        return SOURCES / "lsg" / book / filename, SOURCES / "macula-greek" / GREEK_BOOKS[book] / filename
     # Explicit native book-code differences; no versification inference.
     native = {
         "Exod": "Exo", "Deut": "Deu", "Josh": "Jos", "Judg": "Jdg",
@@ -41,6 +89,8 @@ def read_sources(book, chapter):
     lsg_path, heb_path = source_paths(book, chapter)
     lsg = json.loads(lsg_path.read_text(encoding="utf-8"))
     heb = json.loads(heb_path.read_text(encoding="utf-8"))
+    if source_language(book) == "greek":
+        return lsg, heb, greek_groups(book, chapter, heb["words"])
     groups = {}
     for word in heb["words"]:
         reference = word[1].split("!")[0]
@@ -110,17 +160,20 @@ def target_tuples(expression, default_verse, tokens):
 
 def prepare(book, chapter):
     lsg, heb, groups = read_sources(book, chapter)
-    yield {"scope": f"{book}.{chapter}", "lsg_sha256": lsg["reading_text_sha256"],
+    language = source_language(book)
+    yield {"scope": f"{book}.{chapter}", **({"language": language} if language == "greek" else {}), "lsg_sha256": lsg["reading_text_sha256"],
            "macula_blob": heb["git_blob"], "native_verse_count": len(groups)}
     for v in sorted(set(groups) | {int(v) for v in lsg["verses"]}):
         words = groups.get(v, [])
         tokens = french_tokens(lsg["verses"].get(str(v), ""), v)
         yield {"verse": v, "native_reference": words[0][1].split("!")[0] if words else None,
-               "hebrew": [[i, w[2], w[3], w[4], w[5]] for i, w in enumerate(words, 1)],
+               language: [[i, w[2], w[3], w[4], w[5]] for i, w in enumerate(words, 1)],
                "french": [[i, t] for i, (_, t) in enumerate(tokens, 1)]}
 
 
 def rebuild(book, chapter, draft):
+    if source_language(book) != "hebrew":
+        raise ValueError("Use the cohort CLI for Greek reconstruction")
     lsg, heb, groups = read_sources(book, chapter)
     tokens = {int(v): french_tokens(t, int(v)) for v, t in lsg["verses"].items()}
     entries = []

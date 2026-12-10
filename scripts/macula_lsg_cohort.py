@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Source-pinned Hebrew/LSG cohort production; never performs editorial review.
+"""Source-pinned MACULA/LSG cohort production; never performs editorial review.
 
 See docs/MACULA_LSG_COHORT_METHOD.md. Local packets may contain source text.
 Only identifier/ordinal decisions and provenance belong in Git.
@@ -13,7 +13,8 @@ from collections import defaultdict
 from pathlib import Path
 
 from macula_lsg_compact import (ROOT, SOURCES, french_tokens, source_paths,
-                               resolve_ordinals, target_tuples)
+                               resolve_ordinals, target_tuples, source_language,
+                               greek_groups, GREEK_LEXICAL)
 
 LEXICAL = {"noun", "verb", "adjective", "adverb"}
 SCHEMA = 1
@@ -136,7 +137,15 @@ class VerseTokens(list):
         self.text = text
 
 
+def cohort_language(chapters, native_chapters):
+    languages = {source_language(split_scope(s)[0])
+                 for s in (*chapters, *native_chapters)}
+    require(len(languages) == 1, "Mixed-language cohorts are not supported")
+    return languages.pop()
+
+
 def corpus(chapters, native_chapters):
+    language = cohort_language(chapters, native_chapters)
     french, native, pins, ids = {}, {}, {"lsg": {}, "macula": {}}, set()
     for scope in chapters:
         book, chapter = split_scope(scope)
@@ -159,16 +168,19 @@ def corpus(chapters, native_chapters):
             require(len(word) == 7 and word[0] and word[0] not in ids,
                     f"Invalid/duplicate MACULA ID: {word[0]}")
             ids.add(word[0])
-            m = re.search(r" (\d+):(\d+)!", word[1])
-            require(m and int(m[1]) == chapter, f"Invalid native reference: {word[1]}")
-            groups[int(m[2])].append(word)
+            if language == "hebrew":
+                m = re.search(r" (\d+):(\d+)!", word[1])
+                require(m and int(m[1]) == chapter, f"Invalid native reference: {word[1]}")
+                groups[int(m[2])].append(word)
+        if language == "greek":
+            groups = greek_groups(book, chapter, data["words"])
         require(groups, f"Empty native projection: {scope}")
         for v, words in sorted(groups.items()):
             native[f"{scope}.{v}"] = words
         pins["macula"][scope] = {"projection_blob": blob(path),
                                   "upstream_blob": data["git_blob"],
                                   "upstream_path": data["source_path"]}
-    for key, dirname in (("lsg_manifest", "lsg"), ("macula_manifest", "macula-hebrew")):
+    for key, dirname in (("lsg_manifest", "lsg"), ("macula_manifest", "macula-" + language)):
         pins[key] = blob(SOURCES / dirname / "manifest.json")
     return french, native, pins
 
@@ -214,7 +226,7 @@ def make_plan(chapters, routing):
     require(not set(routes).intersection(split_routes), "Conflicting whole and split routes")
     targets = route_inventory(french, native, {**routes, **split_targets},
                               routing.get("identity_default") is True, target_only)
-    plan = {"schema_version": SCHEMA, "language": "hebrew", "chapters": chapters,
+    plan = {"schema_version": SCHEMA, "language": cohort_language(chapters, native_chapters), "chapters": chapters,
             "native_chapters": native_chapters, "source_pins": pins,
             "targets": targets, "status": "prepared_not_aligned"}
     if target_only:
@@ -226,8 +238,9 @@ def make_plan(chapters, routing):
 
 def load_plan(path):
     plan = read(path)
-    require(plan["schema_version"] == SCHEMA and plan["language"] == "hebrew",
-            "Unsupported plan")
+    require(plan["schema_version"] == SCHEMA and
+            plan["language"] == cohort_language(plan["chapters"], plan["native_chapters"]),
+            "Unsupported or inconsistent plan language")
     require(len(plan["chapters"]) == len(set(plan["chapters"])) and
             len(plan["native_chapters"]) == len(set(plan["native_chapters"])),
             "Duplicate plan scopes")
@@ -432,7 +445,8 @@ def review_overlay(plan, draft, paths, french, native, targets):
     return effective, reviewed, changed, notes
 
 
-def validate_lexical_exception(scope, exception, lexical, translated, contextual, omitted):
+def validate_lexical_exception(scope, exception, lexical, translated, contextual, omitted,
+                               id_field="hebrew_id"):
     """Validate an explicit owner-approved exception without changing coverage."""
     require(isinstance(exception, dict) and set(exception) ==
             {"approval", "translated", "lexical", "occurrences"},
@@ -449,9 +463,9 @@ def validate_lexical_exception(scope, exception, lexical, translated, contextual
     require(isinstance(entries, list) and bool(entries), f"{scope}: missing exception evidence")
     covered = set()
     for entry in entries:
-        require(isinstance(entry, dict) and set(entry) == {"hebrew_id", "reason", "note"},
+        require(isinstance(entry, dict) and set(entry) == {id_field, "reason", "note"},
                 f"{scope}: invalid exception occurrence")
-        h = entry["hebrew_id"]
+        h = entry[id_field]
         require(isinstance(h, str) and h not in covered and h in lexical - translated,
                 f"{scope}: invalid or duplicate exception ID")
         require(isinstance(entry["note"], str) and entry["note"].strip(),
@@ -470,7 +484,9 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets,
     require(isinstance(lexical_exceptions, dict) and set(lexical_exceptions) <= set(plan["chapters"]),
             "Unknown or invalid lexical exception scope")
     reports, ledgers = {}, {}
-    lm, hm = read(SOURCES / "lsg" / "manifest.json"), read(SOURCES / "macula-hebrew" / "manifest.json")
+    language = plan["language"]
+    lexical_classes = GREEK_LEXICAL if language == "greek" else LEXICAL
+    lm, hm = read(SOURCES / "lsg" / "manifest.json"), read(SOURCES / ("macula-" + language) / "manifest.json")
     by_target = defaultdict(list)
     for ref, target in targets.items():
         by_target[split_ref(target)[0]].append(ref)
@@ -517,7 +533,7 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets,
                         f"{scope}: invalid or overlapping chapter addition: {f}")
                 added.add(f)
         missing_f = sorted(all_f - set(reverse_f) - added)
-        lexical = {h for h, pos in words.items() if pos in LEXICAL}
+        lexical = {h for h, pos in words.items() if pos in lexical_classes}
         translated = {h for r in relations if r["kind"] == "translation" for h in r["hebrew"]}
         stats = {"relations": len(relations), "hebrew_units": len(words),
                  "french_units": len(all_f), "lexical_content_units": len(lexical),
@@ -536,7 +552,8 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets,
             require(complete, f"{scope}: exception cannot waive incomplete review or inventories")
             contextual = {h for r in relations if r["kind"] == "contextual" for h in r["hebrew"]}
             exception = validate_lexical_exception(scope, lexical_exceptions[scope],
-                                                   lexical, translated, contextual, omitted)
+                                                   lexical, translated, contextual, omitted,
+                                                   id_field=language + "_id")
         eligible = complete and (threshold_met or exception is not None)
         reports[scope] = {"native_verses": len({r.partition("#")[0] for r in refs}),
                           **({"native_segments": len(refs)} if plan.get("split_routes") else {}),
@@ -595,7 +612,21 @@ def summary(plan, draft, effective, reviewed, changed, french, native, targets,
             ledger["omissions"] = omissions
         if additions:
             ledger["additions"] = additions
+        if language == "greek":
+            ledger["language"] = "greek"
+            ledger["attribution"] = (hm["attribution"] + " " +
+                                     hm["underlying_text"]["attribution"] + " LSG: " + lm["license"])
+            ledger["sources"]["macula"]["edition"] = hm["edition"]
+            ledger["sources"]["macula"]["underlying_text"] = hm["underlying_text"]
+            for rel in relations + omissions:
+                rel["greek"] = rel.pop("hebrew")
         ledgers[scope] = ledger
+    if language == "greek":
+        for report in reports.values():
+            report["unaccounted_greek"] = report.pop("unaccounted_hebrew")
+            for stats in (report["statistics"], report["statistics"]["translation"],
+                          report["statistics"]["contextual"]):
+                stats["greek_units"] = stats.pop("hebrew_units")
     return {"schema_version": SCHEMA, "plan_sha256": digest(plan), "draft_sha256": digest(draft),
             "status": "projection_checks_only_not_independent_audit_or_publication",
             "chapters": reports, "native_verses": len({r.partition("#")[0] for r in native}),
@@ -620,7 +651,8 @@ def packet(ref, french, native, targets, row=None, index=None, pairs=False):
         f = "".join(pieces)
     else:
         f = " ".join(f"{i}{s}" for i, (_, s) in enumerate(tokens, 1))
-    line = f"{ref}" + (f"->{targets[ref]}" if ref != targets[ref] else "") + f" | H {h} | F {f}"
+    marker = "G" if source_language(native_ref_parts(ref)[0].split(".")[0]) == "greek" else "H"
+    line = f"{ref}" + (f"->{targets[ref]}" if ref != targets[ref] else "") + f" | {marker} {h} | F {f}"
     if row is not None:
         row = normalize_row(row)
         line += " | A " + row["map"]
@@ -707,6 +739,8 @@ def main():
         require(set(draft["rows"]) == set(native), "Finish the entire first pass before review")
     effective, reviewed, changed, notes = review_overlay(plan, draft, args.review, french, native, targets)
     if args.cmd in {"prepare", "audit"}:
+        require(plan["language"] == "hebrew" or not args.bank,
+                "Greek candidate banks require a separately defined language-specific contract")
         index = bank_index(args.bank)
         print("# plan=" + digest(plan) + " draft=" + digest(draft) +
               (" bank_blob=" + blob(args.bank) if args.bank else ""))

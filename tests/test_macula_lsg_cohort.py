@@ -71,6 +71,50 @@ class CohortTest(unittest.TestCase):
         return cohort.summary(self.plan, self.draft, effective, reviewed, changed,
                               self.f, self.h, self.routes)
 
+    def test_greek_projection_order_language_and_output(self):
+        self.put(self.sources / "macula-greek" / "manifest.json", {
+            "attribution": "Greek synthetic", "commit": "a" * 40, "edition": "SBLGNT",
+            "underlying_text": {"attribution": "SBLGNT synthetic"}})
+        f, h = self.paths("Matt", 1)
+        verses = {"1": "Bon mot.", "2": "Ajout."}
+        self.put(f, {"book": "Matt", "chapter": 1, "verses": verses,
+                     "reading_text_sha256": hashlib.sha256("Bon mot.\nAjout.".encode()).hexdigest()})
+        self.put(h, {"source_path": "synthetic/matthew.xml", "git_blob": "b" * 40,
+                     "words": [["b", "MAT 1:1!2", "mot", "mot", "noun", "X", ""],
+                               ["a", "MAT 1:1!1", "bon", "bon", "adj", "X", " "]]})
+        routing = {"identity_default": True, "target_only": {"Matt.1.2": "Synthetic variant"}}
+        plan = cohort.make_plan(["Matt.1"], routing)
+        path = self.put(self.root / "greek-plan.json", plan)
+        plan, french, native, targets = cohort.load_plan(path)
+        self.assertEqual(plan["language"], "greek")
+        self.assertEqual([w[0] for w in native["Matt.1.1"]], ["a", "b"])
+        rows = {"Matt.1.1": "1:1;2:2"}
+        draft = cohort.draft_envelope(plan, rows)
+        report, ledgers = cohort.summary(plan, draft, rows, set(rows), set(),
+                                          french, native, targets)
+        ledger = ledgers["Matt.1"]
+        self.assertEqual(ledger["language"], "greek")
+        self.assertEqual(ledger["relations"][0]["greek"], ["a"])
+        self.assertNotIn("hebrew", ledger["relations"][0])
+        self.assertEqual(ledger["statistics"]["lexical_content_translation"], 2)
+        self.assertEqual(ledger["statistics"]["greek_units"], 2)
+        self.assertEqual(report["chapters"]["Matt.1"]["unaccounted_greek"], [])
+        self.assertEqual(ledger["target_only_verses"], {"2": "Synthetic variant"})
+        self.assertIn("SBLGNT synthetic", ledger["attribution"])
+        self.assertIn(" | G ", cohort.packet("Matt.1.1", french, native, targets))
+
+    def test_greek_invalid_order_class_and_mixed_language_fail_closed(self):
+        from macula_lsg_compact import greek_groups
+        word = ["a", "MAT 1:1!1", "a", "a", "adv", "X", ""]
+        for words in ([word, ["b", *word[1:]]],
+                      [[*word[:1], "MAT 1:1!2", *word[2:]]],
+                      [[*word[:4], "unknown", *word[5:]]],
+                      [[*word[:1], "MRK 1:1!1", *word[2:]]]):
+            with self.assertRaises(ValueError):
+                greek_groups("Matt", 1, words)
+        with self.assertRaisesRegex(ValueError, "Mixed-language"):
+            cohort.cohort_language(["Gen.1", "Matt.1"], ["Gen.1", "Matt.1"])
+
     def test_scopes_and_explicit_routing(self):
         self.assertEqual(cohort.expand_scopes(["Josh.11-12", "Judg.1"]),
                          ["Josh.11", "Josh.12", "Judg.1"])

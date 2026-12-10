@@ -50,9 +50,25 @@ and experiments in the issue and versioned decision ledgers, not here.
 single-chapter packet/token/ordinal helper. The cohort layer
 [macula_lsg_cohort.py](../scripts/macula_lsg_cohort.py) reuses its source paths,
 Unicode token offsets and ordinal resolution. Do not fork a second set of
-tokenization or map semantics. The cohort commands currently support Hebrew
-WLC/LSG; the Greek projection already exists, but needs its own explicit
-word-class and versification adapter before this layer can process it.
+tokenization or map semantics. The cohort commands support Hebrew WLC/LSG and have an authored Greek
+SBLGNT/LSG adapter (execution validation pending). Select consecutive
+chapters in one language only; language is inferred from the explicit
+27-book OSIS-to-MACULA Greek code table. Greek projection rows are preserved
+as stored, but packet ordinals are reconstructed by sorting the native
+`BOOK chapter:verse!ordinal` references, not XML traversal order. Invalid
+book/chapter references, duplicate IDs/ordinals, gaps and unknown classes
+fail closed. The Greek lexical denominator uses the native classes
+`noun`, `verb`, `adj`, `adv`; other recognized classes are accounted for
+but do not inflate it. Greek plans pin the Greek manifest and exact source
+blobs. No Hebrew plan or ledger migration is required. Greek ledger output
+explicitly declares `language: "greek"`, uses `greek`, `greek_units`, and
+`greek_id` where the Hebrew contract uses its corresponding names, and
+includes both Greek attributions and the underlying SBLGNT license witness.
+The shared decoder uses the original internal relation representation.
+Greek candidate banks are disabled until a language-specific bank contract
+exists. Greek raw-source publication validation is not implemented; the
+existing validator explicitly refuses Greek ledgers. The same editorial
+routing and two-pass gates apply.
 
 The commands below are run from a repository checkout. Use a fresh local
 scratch directory (for example /tmp/brsi-cohort). Keep text-bearing packets
@@ -107,6 +123,8 @@ with a native route or any unexplained target reference. A wholly
 target-only chapter remains outside this contract (no native anchor).
 No synthetic native rows are created.
 
+For Greek, absent SBLGNT verses present in LSG require explicit target-only evidence; never manufacture a native ID or borrow a neighboring verse. Check the original and neighboring passages before making that declaration.
+
 The plan locks both manifest blobs, the chapter projection Git blobs,
 the LSG prose digests, the original MACULA blobs and the exact native
 reference routing. The plan is rechecked against local source files on
@@ -119,7 +137,7 @@ Generate a compact packet for unprocessed rows:
       > /tmp/brsi-cohort/first-pass.txt
 
 Use --scopes Josh.11-15 etc. only to limit the displayed packet size.
-Keep the same plan across all technical groups. H/F are numbered native
+Keep the same plan across all technical groups. H/F (Greek G/F) are numbered native
 and French occurrences; C? lists unaccepted exact proposals, with the
 1-based bank entry ID. French punctuation is retained in the packet.
 The packet header identifies the plan, draft and optional candidate bank.
@@ -251,7 +269,7 @@ owner-approved exception. Both report and finalize accept an optional
 digests from the report of the exact reviewed maps. Each record contains
 `approval` (nonempty owner authorization reference), integer `translated`
 and `lexical` counts, and `occurrences` (one entry per nontranslated lexical
-ID, with `hebrew_id`, `reason` equal to `contextual` or
+ID, with `hebrew_id` (Greek: `greek_id`), `reason` equal to `contextual` or
 `omitted_in_target`, and nonempty `note`). Reject stale digests or counts,
 unknown scopes, duplicate or incomplete evidence, unnecessary exceptions,
 and any incomplete review or inventory. Reports and ledgers retain the
@@ -269,7 +287,7 @@ No source, tracked ledger, issue or branch is edited by the CLI itself.
 The existing [raw-source validator](../links/alignments/macula-lsg/validate_chapter.py)
 remains a separate gate; exact OSIS bytes, upstream MACULA XML, the UBS bridge
 and individual dictionary senses must not be certified from projection checks
-alone. Greek adapter, general cross-target-chapter relations, raw-source
+alone. Greek adapter execution validation, general cross-target-chapter relations, raw-source
 publication validation and independent editorial review remain pending.
 
 ### 5. Persist and resume

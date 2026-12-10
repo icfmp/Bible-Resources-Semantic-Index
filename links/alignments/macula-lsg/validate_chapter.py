@@ -32,6 +32,8 @@ def reading_text(data, book, chapter, first, last):
     return verses
 
 def validate(ledger, hebrew, french, macula_extra=()):
+    require(ledger.get("language", "hebrew") == "hebrew",
+            "Greek raw-source validation is not implemented; refuse publication validation")
     sources = ledger["sources"]
     require(git_blob(hebrew) == sources["macula"]["blob"], "MACULA blob mismatch")
     require(git_blob(french) == sources["lsg"]["expected_current_blob"], "LSG blob mismatch")
