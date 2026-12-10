@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Zech.4",
+  "frozen_checkpoint_commit": "c9ee1ae984265f4b87ca6815a18c8fa2c65a8798",
+  "frozen_draft_path": "work/macula-lsg-zechariah-004-compact-manual-01.json",
+  "frozen_draft_blob": "5d3507651d952e6e0f5e91f9cac21abc1435ceaa",
+  "source_pins": {
+    "macula_projection": "50cfa3abd83776c399a4f9b565aad73e95f2aff7",
+    "lsg_projection": "4d2b5faa96bba391d262e4aab4fb2abca16815ae",
+    "macula_original": "334eced80758421113baae62201823c5c3556f50",
+    "lsg_reading_text_sha256": "cf31aa04e0d410f6bdd54ca4fb3f669bd6f0745d08e908ae9101e06a4a835637",
+    "additional_target_projections": []
+  },
+  "reviewed": [
+    "Zech.4.1",
+    "Zech.4.2",
+    "Zech.4.3",
+    "Zech.4.4",
+    "Zech.4.5",
+    "Zech.4.6",
+    "Zech.4.7",
+    "Zech.4.8",
+    "Zech.4.9",
+    "Zech.4.10",
+    "Zech.4.11",
+    "Zech.4.12",
+    "Zech.4.13",
+    "Zech.4.14"
+  ],
+  "corrections": {
+    "Zech.4.1": {
+      "map": "4:1;5~2;6:3;7:4;8:5;2:6;9:7;10:10;10~8;11:9;12:11;13:13;13~12;14:14;15:16;15~15;16:17;17:19;18:18;3~1",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Zech.4.2": {
+      "map": "2:3;2~1;3-4:2;5:4;6-7:5;9:7;9~6;10:9;10~8;11:10;12:11;13:16;13~12-15;14:18;15:17;17~19;18:21;18~20;19-20:19;22:22;23:24;24:25;24~23;26:23;28:27;31:28;32:29;33:30;34:31;35:32;36:34;37:35;38:36-37;38~33;31~26",
+      "omissions": [
+        {
+          "ordinals": "1,8,29",
+          "note": "Waw before the speech, answer and repeated seven not independently expressed."
+        },
+        {
+          "ordinals": "16,21,25,27",
+          "note": "Possessive suffixes on whole, top, lamps and on it not explicitly rendered."
+        },
+        {
+          "ordinals": "30",
+          "note": "Second seven in the repeated seven expression not independently rendered."
+        }
+      ]
+    },
+    "Zech.4.3": {
+      "map": "1:1;2:8;3:9;4:5-6;5:7;3~2-4;6:10;7:11;8:13;8~12;10:15;10~14;11:16;12:17;13:18;14:20;15:19;9~14"
+    },
+    "Zech.4.4": {
+      "map": "1:1;2:2-4;4:6;4~5;5:7;6-7:8;8~9;9:10;10:11;11:12;14:13;15:15-16;16:18;17:17;14~14",
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Waw before saying not separately expressed."
+        },
+        {
+          "ordinals": "12-13",
+          "note": "Repeated speech introduction not separately expressed."
+        }
+      ]
+    },
+    "Zech.4.5": {
+      "map": "3-4:1;5~2;6:3;7:4;8:5;2:7;11-12:6;13-14:8,10;15:9;16:11-12;18:14-15;20:17;20~16;21:18;22:20;23:19;17~13",
+      "omissions": [
+        {
+          "ordinals": "1,9,19",
+          "note": "Waw at opening, before saying, and before reply not separately expressed."
+        },
+        {
+          "ordinals": "10",
+          "note": "The second speech verb is compressed into the preceding répondit."
+        }
+      ]
+    },
+    "Zech.4.6": {
+      "map": "1:1;2:3;2~2;3:4;4:6;5-6:5;9:7-8;10:10;10~9;11:12;12:14;13:15;14-15:11,13;16:17-18;17:19;18:21;18~20;20:22;21:23;22:25;22~24;23-24:26;25:28;26:30;27:29;28:31;29:32;30:34;30~33;19~22;16~16;23-24~27",
+      "omissions": [
+        {
+          "ordinals": "7-8",
+          "note": "Repeated speech formula not separately expressed."
+        }
+      ]
+    },
+    "Zech.4.7": {
+      "map": "1:1;2:2;3:4;5:3;6-7:5;8:6;9-10:7-9;12:11;12~10;14:12;15:13;17:14;18:18;18~15-17;19:19;20:20;21:21;22:22;4~3-4;16~14",
+      "omissions": [
+        {
+          "ordinals": "11",
+          "note": "Waw before setting the stone not separately expressed."
+        },
+        {
+          "ordinals": "13",
+          "note": "Object marker not separately expressed."
+        }
+      ]
+    },
+    "Zech.4.8": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        }
+      ]
+    },
+    "Zech.4.9": {
+      "map": "1:2;1~1;2:4;2~3;3:5-6;5:8;7:7;8:9;9:11;10:10;11:12;12:13;13:15;13~14;14:16;15:17;16:19;16~18;17:20-21;18:20;19:22;20:23;4~8;6~7"
+    },
+    "Zech.4.10": {
+      "map": "1:1;2:2-3;3:4;5:6;5~5;6:8-9;8:10-11;12:14;13,15:15;16:16;17:18;17~17;18:20;18~19;19:22;20:21;21:25;21~24;22:27;22~26;23:23;24:29;24~28;26:30;27:31;28:32;7:12;10:13;4~6;14~15;6~7",
+      "omissions": [
+        {
+          "ordinals": "9",
+          "note": "Waw between rejoicing and seeing not separately expressed."
+        },
+        {
+          "ordinals": "11",
+          "note": "Object marker not separately expressed."
+        },
+        {
+          "ordinals": "25",
+          "note": "Bet in through the whole earth not separately expressed in the French transitive construction."
+        }
+      ]
+    },
+    "Zech.4.11": {
+      "map": "2:2-4;2~1;3:5;4:8;4~6;5:7;7:9;8:12;10:13;12:11;13:14;14:16;14~15;16:18;16~17;17:19;18:20;19:22;20:21;9~12-13;11~11;15~17;7~10",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        },
+        {
+          "ordinals": "6",
+          "note": "Pronominal suffix already absorbed in the dative lui."
+        }
+      ]
+    },
+    "Zech.4.12": {
+      "map": "2:2,6-7;2~1;3:3-5;4:8;5:11;5~9;6:10;8:12;9:15;10:16;10~14;12:17;13:18;14-15:20-21;16:22;17:23;19:24;21:26;22-24:25;25-26:27;21~19;11~17;18~24;20~26;8~13",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Opening waw not separately expressed."
+        },
+        {
+          "ordinals": "7",
+          "note": "Pronominal suffix already absorbed in the dative lui."
+        }
+      ]
+    },
+    "Zech.4.13": {
+      "omissions": [
+        {
+          "ordinals": "1,12",
+          "note": "Waw before speech and reply not separately expressed."
+        },
+        {
+          "ordinals": "5-6",
+          "note": "Repeated speech formula not separately expressed."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Zech.4.2": "Repeated native seven and seven is compressed into one sept in the conduit description. Do not double the French count.",
+    "Zech.4.6": "The two expressions of power and strength remain separate; the divine spirit is the contrast.",
+    "Zech.4.10": "The level is the interpretive rendering of the stone of tin; the eyes of the LORD are the seven.",
+    "Zech.4.14": "The sons of oil idiom is rendered les deux oints; retain the grouped native relationship."
+  },
+  "totals": {
+    "native_verses": 14,
+    "lexical": 128,
+    "translated": 123,
+    "relations": 295,
+    "omissions": 32,
+    "additions": 0,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
