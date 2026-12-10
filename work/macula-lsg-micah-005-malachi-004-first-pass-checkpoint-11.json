@@ -1,0 +1,732 @@
+{
+  "schema_version": 1,
+  "status": "complete first pass frozen; second pass and cohort acceptance pending",
+  "cohort_canonical_scopes": [
+    "Mic.5–7",
+    "Nah.1–3",
+    "Hab.1–3",
+    "Zeph.1–3",
+    "Hag.1–2",
+    "Zech.1–14",
+    "Mal.1–4"
+  ],
+  "canonical_chapters": 32,
+  "first_pass_complete": 32,
+  "native_chapters_drafted": 31,
+  "second_pass_complete": 0,
+  "accepted": 0,
+  "base_head": "f5da8d25e722c368601c655c20d04aae277d3f4e",
+  "drafts": [
+    {
+      "path": "work/macula-lsg-micah-005-compact-manual-01.json",
+      "blob": "44be175604bffbba982e51f8765d6c3c2021939e",
+      "scope": "Mic.5",
+      "totals": {
+        "native_verses": 14,
+        "hebrew_units": 278,
+        "french_units": 336,
+        "manual_relations": 301,
+        "uncovered_hebrew_ordinals": 23,
+        "uncovered_french_ordinals": 5,
+        "lexical": 141,
+        "translated": 137,
+        "duplicate_relations": 0
+      },
+      "rows": 14,
+      "source_pins": {
+        "lsg": "8b53e53fa47a6e1edc831d9e496c7a3dd3941ca7",
+        "macula": "ec71dfb39652726e713e445d0db054fb26b608a8"
+      }
+    },
+    {
+      "path": "work/macula-lsg-micah-006-compact-manual-01.json",
+      "blob": "e91487086f0e734e7571051bfa6010c07907d686",
+      "scope": "Mic.6",
+      "totals": {
+        "native_verses": 16,
+        "hebrew_units": 301,
+        "french_units": 392,
+        "manual_relations": 348,
+        "uncovered_hebrew_ordinals": 14,
+        "uncovered_french_ordinals": 4,
+        "lexical": 158,
+        "translated": 158,
+        "duplicate_relations": 0
+      },
+      "rows": 16,
+      "source_pins": {
+        "lsg": "ebbb2d06712612ee9ebd75ec7232baeb0b1ed193",
+        "macula": "e2a7ab138c2998f93e4a0b35b4e6707f70826ceb"
+      }
+    },
+    {
+      "path": "work/macula-lsg-micah-007-compact-manual-01.json",
+      "blob": "b7046fb1d1075a207f5a364156caf98b0dbc7515",
+      "scope": "Mic.7",
+      "totals": {
+        "native_verses": 20,
+        "hebrew_units": 376,
+        "french_units": 529,
+        "manual_relations": 457,
+        "uncovered_hebrew_ordinals": 14,
+        "uncovered_french_ordinals": 2,
+        "lexical": 202,
+        "translated": 201,
+        "duplicate_relations": 0
+      },
+      "rows": 20,
+      "source_pins": {
+        "lsg": "975e03999a6a2a2487001e17b399b436bc59e615",
+        "macula": "500a5c6dc5baae9d1d36bad305c5bee2281a5e6e"
+      }
+    },
+    {
+      "path": "work/macula-lsg-nahum-001-compact-manual-01.json",
+      "blob": "545531d7d2e58e3c9675c8aeb0c6805736a57bcd",
+      "scope": "Nah.1",
+      "totals": {
+        "native_verses": 14,
+        "hebrew_units": 234,
+        "french_units": 306,
+        "manual_relations": 262,
+        "uncovered_hebrew_ordinals": 23,
+        "uncovered_french_ordinals": 1,
+        "lexical": 130,
+        "translated": 130,
+        "duplicate_relations": 0
+      },
+      "rows": 14,
+      "source_pins": {
+        "lsg": "2adc2e7a298eb35e6b77ae0b904e662e78de6bf9",
+        "macula": "5dc7a81d7a72d08e340bcff77a4e81d2aa560fca"
+      }
+    },
+    {
+      "path": "work/macula-lsg-nahum-002-compact-manual-01.json",
+      "blob": "33c3a65312a605704fd8753af2b7aad404a396db",
+      "scope": "Nah.2",
+      "totals": {
+        "native_verses": 14,
+        "hebrew_units": 259,
+        "french_units": 332,
+        "manual_relations": 300,
+        "uncovered_hebrew_ordinals": 19,
+        "uncovered_french_ordinals": 3,
+        "lexical": 152,
+        "translated": 147,
+        "duplicate_relations": 0
+      },
+      "rows": 14,
+      "source_pins": {
+        "lsg": "8e95ae527c6fa181554567980dcaa9ce4a7312d8",
+        "macula": "393d7a1ae689b880cb56167a406fe2abb56ad5ba"
+      }
+    },
+    {
+      "path": "work/macula-lsg-nahum-003-compact-manual-01.json",
+      "blob": "7b0f1a4a48b9462a39945529a71ed226594df5ad",
+      "scope": "Nah.3",
+      "totals": {
+        "native_verses": 19,
+        "hebrew_units": 356,
+        "french_units": 452,
+        "manual_relations": 410,
+        "uncovered_hebrew_ordinals": 25,
+        "uncovered_french_ordinals": 1,
+        "lexical": 193,
+        "translated": 190,
+        "duplicate_relations": 0
+      },
+      "rows": 19,
+      "source_pins": {
+        "lsg": "c7d0e483fff8449779f2b81d5f5d6b11b58623ec",
+        "macula": "b75e4c092e8fe3108caf0a1b61907b644be77111"
+      }
+    },
+    {
+      "path": "work/macula-lsg-habakkuk-001-compact-manual-01.json",
+      "blob": "61af460b94ff209ab0c5f96c36de54857ea49b37",
+      "scope": "Hab.1",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 310,
+        "french_units": 406,
+        "manual_relations": 342,
+        "uncovered_hebrew_ordinals": 25,
+        "uncovered_french_ordinals": 12,
+        "lexical": 151,
+        "translated": 150,
+        "duplicate_relations": 0
+      },
+      "rows": 17,
+      "source_pins": {
+        "lsg": "10a2b499a0e846cee5be7e00eb9046b3a2a1a6c9",
+        "macula": "d1af24c95ce34c6037bf85a273b429e5a072d667"
+      }
+    },
+    {
+      "path": "work/macula-lsg-habakkuk-002-compact-manual-01.json",
+      "blob": "6e4de7485b11b1a0660203d3887ff3b772371d67",
+      "scope": "Hab.2",
+      "totals": {
+        "native_verses": 20,
+        "hebrew_units": 389,
+        "french_units": 538,
+        "manual_relations": 434,
+        "uncovered_hebrew_ordinals": 23,
+        "uncovered_french_ordinals": 9,
+        "lexical": 195,
+        "translated": 188,
+        "duplicate_relations": 0
+      },
+      "rows": 20,
+      "source_pins": {
+        "lsg": "fb38233dd242a88c3ae08628cc87c4935b2423df",
+        "macula": "27be92a8832674c80c22b7ce66182ae8406e44b0"
+      }
+    },
+    {
+      "path": "work/macula-lsg-habakkuk-003-compact-manual-01.json",
+      "blob": "42240180b53d2d653ef0ec4382155e26d19de9d8",
+      "scope": "Hab.3",
+      "totals": {
+        "native_verses": 19,
+        "hebrew_units": 319,
+        "french_units": 467,
+        "manual_relations": 401,
+        "uncovered_hebrew_ordinals": 12,
+        "uncovered_french_ordinals": 6,
+        "lexical": 189,
+        "translated": 189,
+        "duplicate_relations": 0
+      },
+      "rows": 19,
+      "source_pins": {
+        "lsg": "909f36a7304bf95a4c0ca6a86073bbee351486de",
+        "macula": "8147a9e40532ebe64a7a0828a14d4fabbd6e173e"
+      }
+    },
+    {
+      "path": "work/macula-lsg-zephaniah-001-compact-manual-01.json",
+      "blob": "e0da5e5fdc2caa8ec3e6ec6f9ae0f97e6d64ff2a",
+      "scope": "Zeph.1",
+      "totals": {
+        "native_verses": 18,
+        "hebrew_units": 407,
+        "french_units": 483,
+        "manual_relations": 417,
+        "uncovered_hebrew_ordinals": 78,
+        "uncovered_french_ordinals": 6,
+        "lexical": 216,
+        "translated": 213,
+        "duplicate_relations": 0
+      },
+      "rows": 18,
+      "source_pins": {
+        "lsg": "46d7c3175a805aa3d76db4c4ea8525edd13337a9",
+        "macula": "718beebd8c7997f1b46ef8ca4cecedafb82ce68c"
+      }
+    },
+    {
+      "path": "work/macula-lsg-zephaniah-002-compact-manual-01.json",
+      "blob": "20c3a17f135d73ed59b034d539e162385e9a87a8",
+      "scope": "Zeph.2",
+      "totals": {
+        "native_verses": 15,
+        "hebrew_units": 316,
+        "french_units": 409,
+        "manual_relations": 351,
+        "uncovered_hebrew_ordinals": 42,
+        "uncovered_french_ordinals": 8,
+        "lexical": 178,
+        "translated": 177,
+        "duplicate_relations": 0
+      },
+      "rows": 15,
+      "source_pins": {
+        "lsg": "34eff25ec82e725a3b17c05f4846999201f86945",
+        "macula": "98dc402d81d0acdae67c77f82ef6435d182e0fe6"
+      }
+    },
+    {
+      "path": "work/macula-lsg-zephaniah-003-compact-manual-01.json",
+      "blob": "8909f039ff9865dfe9c75476c45e479d2a724e2e",
+      "scope": "Zeph.3",
+      "totals": {
+        "native_verses": 20,
+        "hebrew_units": 423,
+        "french_units": 552,
+        "manual_relations": 469,
+        "uncovered_hebrew_ordinals": 32,
+        "uncovered_french_ordinals": 6,
+        "lexical": 224,
+        "translated": 222,
+        "duplicate_relations": 0
+      },
+      "rows": 20,
+      "source_pins": {
+        "lsg": "226ccc3ba34347d3d82c00431d691fb9743e3574",
+        "macula": "0d3d5c452a95b0b9e4be10d76b615c57005e3c6b"
+      }
+    },
+    {
+      "path": "work/macula-lsg-haggai-001-compact-manual-01.json",
+      "blob": "3e39ecbdb25b3434041dd2e5e07d1e7f2f43310f",
+      "scope": "Hag.1",
+      "totals": {
+        "native_verses": 15,
+        "hebrew_units": 364,
+        "french_units": 396,
+        "manual_relations": 354,
+        "uncovered_hebrew_ordinals": 58,
+        "uncovered_french_ordinals": 6,
+        "lexical": 194,
+        "translated": 191,
+        "duplicate_relations": 0
+      },
+      "rows": 15,
+      "source_pins": {
+        "lsg": "8e4625e69dbfc286758bb8a15fc026120ad3a0fc",
+        "macula": "90fe55bde262c7226a7b8f298a1b3be97a56fed6"
+      }
+    },
+    {
+      "path": "work/macula-lsg-haggai-002-compact-manual-01.json",
+      "blob": "3069bbaf66b4da4f3559195bdfc8801dc00c69e7",
+      "scope": "Hag.2",
+      "totals": {
+        "native_verses": 23,
+        "hebrew_units": 564,
+        "french_units": 598,
+        "manual_relations": 520,
+        "uncovered_hebrew_ordinals": 107,
+        "uncovered_french_ordinals": 11,
+        "lexical": 278,
+        "translated": 277,
+        "duplicate_relations": 0
+      },
+      "rows": 23,
+      "source_pins": {
+        "lsg": "37dacd3ae7ce74dceb081a3ecc20f189c9e6d1ab",
+        "macula": "32bd1f9628c01e70bf12708992d06310d9f0ac34"
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-001-compact-manual-01.json",
+      "blob": "dafcf12137b4701cf72ab87bd98cc4af81c037f4",
+      "scope": "Zech.1",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 398,
+        "french_units": 451,
+        "manual_relations": 406,
+        "uncovered_hebrew_ordinals": 42,
+        "uncovered_french_ordinals": 5,
+        "lexical": 209,
+        "translated": 206,
+        "duplicate_relations": 0
+      },
+      "rows": 17,
+      "source_pins": {
+        "lsg": "d21bf064a07733e746516d35c1fafe933177bb19",
+        "macula": "0adfb7180fcff416e34741d07b423ec07f635dd2",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-002-compact-manual-01.json",
+      "blob": "5196772a3a46c95689007a53571cce8c39e93acb",
+      "scope": "Zech.2",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 334,
+        "french_units": 381,
+        "manual_relations": 336,
+        "uncovered_hebrew_ordinals": 49,
+        "uncovered_french_ordinals": 7,
+        "lexical": 159,
+        "translated": 158,
+        "duplicate_relations": 0
+      },
+      "rows": 17,
+      "source_pins": {
+        "lsg": "ab567334f580040b81651e33cd167723a1921c08",
+        "macula": "2efff1b032bb414141054cac480e1af50b86879d",
+        "additional_target_projections": [
+          {
+            "scope": "Zech.1",
+            "source_lsg_sha256": "74f56797e4fdb0a339d09e1e0e746d94047780bdb301433e918942d4fc7d8d91",
+            "source_lsg_projection_blob": "d21bf064a07733e746516d35c1fafe933177bb19"
+          }
+        ]
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-003-compact-manual-01.json",
+      "blob": "dd2f884f92a3ea9127385b18ea5a8ecb96c3b93d",
+      "scope": "Zech.3",
+      "totals": {
+        "native_verses": 10,
+        "hebrew_units": 252,
+        "french_units": 268,
+        "manual_relations": 235,
+        "uncovered_hebrew_ordinals": 35,
+        "uncovered_french_ordinals": 8,
+        "lexical": 120,
+        "translated": 119,
+        "duplicate_relations": 0
+      },
+      "rows": 10,
+      "source_pins": {
+        "lsg": "b7532dfa2525bd7c4edc4542e2de4137030613f8",
+        "macula": "90a0c9406ae75e6c5cb1fc2a6c9a99f236da5fb4",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-004-compact-manual-01.json",
+      "blob": "5d3507651d952e6e0f5e91f9cac21abc1435ceaa",
+      "scope": "Zech.4",
+      "totals": {
+        "native_verses": 14,
+        "hebrew_units": 295,
+        "french_units": 316,
+        "manual_relations": 272,
+        "uncovered_hebrew_ordinals": 48,
+        "uncovered_french_ordinals": 8,
+        "lexical": 128,
+        "translated": 123,
+        "duplicate_relations": 0
+      },
+      "rows": 14,
+      "source_pins": {
+        "lsg": "4d2b5faa96bba391d262e4aab4fb2abca16815ae",
+        "macula": "50cfa3abd83776c399a4f9b565aad73e95f2aff7",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-005-compact-manual-01.json",
+      "blob": "cb6bfb65ef2a2ae7bf05b4c0c78007088654e408",
+      "scope": "Zech.5",
+      "totals": {
+        "native_verses": 11,
+        "hebrew_units": 259,
+        "french_units": 260,
+        "manual_relations": 241,
+        "uncovered_hebrew_ordinals": 43,
+        "uncovered_french_ordinals": 1,
+        "lexical": 110,
+        "translated": 108,
+        "duplicate_relations": 0
+      },
+      "rows": 11,
+      "source_pins": {
+        "lsg": "1f5c02b5a32a04b49d1ef9d4e159da51f52d5a94",
+        "macula": "a48bae6af6dd0e14ca57707ca060d3f8504559c4",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-006-compact-manual-01.json",
+      "blob": "88fc5ed53dbc24a288f6ae93c11f53a6fc731b2e",
+      "scope": "Zech.6",
+      "totals": {
+        "native_verses": 15,
+        "hebrew_units": 332,
+        "french_units": 358,
+        "manual_relations": 325,
+        "uncovered_hebrew_ordinals": 59,
+        "uncovered_french_ordinals": 4,
+        "lexical": 164,
+        "translated": 160,
+        "duplicate_relations": 0
+      },
+      "rows": 15,
+      "source_pins": {
+        "lsg": "ad9e1f10852b47d53cb61b4fedb9a9cac221fda2",
+        "macula": "316905ef589bd1f2360b74d2db0c903f41a8b5fa",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-007-compact-manual-01.json",
+      "blob": "c2f929baf97608e61b6fc9ca29e650ef77771673",
+      "scope": "Zech.7",
+      "totals": {
+        "native_verses": 14,
+        "hebrew_units": 297,
+        "french_units": 333,
+        "manual_relations": 295,
+        "uncovered_hebrew_ordinals": 34,
+        "uncovered_french_ordinals": 5,
+        "lexical": 149,
+        "translated": 144,
+        "duplicate_relations": 0
+      },
+      "rows": 14,
+      "source_pins": {
+        "lsg": "ab17c6282f01bb42b5ec421a591f320d8bf719ed",
+        "macula": "de91e5f7c20ab6dc97247f1e4a5525c1ae05d3a9",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-008-compact-manual-01.json",
+      "blob": "64074549cfcbb0b7e4f65bc55f78e326d95dbb86",
+      "scope": "Zech.8",
+      "totals": {
+        "native_verses": 23,
+        "hebrew_units": 527,
+        "french_units": 628,
+        "manual_relations": 555,
+        "uncovered_hebrew_ordinals": 67,
+        "uncovered_french_ordinals": 5,
+        "lexical": 286,
+        "translated": 285,
+        "duplicate_relations": 0
+      },
+      "rows": 23,
+      "source_pins": {
+        "lsg": "91b23d111ab42cc72c8c5ab6a40c8cf54b834e36",
+        "macula": "a092c65af0475989498e4d8998229991998c183e",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-009-compact-manual-01.json",
+      "blob": "5c35f5fff0e9a02c6785b7500f3e6ea5df4f852d",
+      "scope": "Zech.9",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 350,
+        "french_units": 447,
+        "manual_relations": 400,
+        "uncovered_hebrew_ordinals": 32,
+        "uncovered_french_ordinals": 1,
+        "lexical": 182,
+        "translated": 182,
+        "duplicate_relations": 0
+      },
+      "rows": 17,
+      "source_pins": {
+        "lsg": "1cff4d56ceefc2972b66bb43161b862271342281",
+        "macula": "03617ff79d134e218dca21bdb020ff8183d45970",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-010-compact-manual-01.json",
+      "blob": "65a224457284c4c8251b881a0a945f5730317b67",
+      "scope": "Zech.10",
+      "totals": {
+        "native_verses": 12,
+        "hebrew_units": 264,
+        "french_units": 337,
+        "manual_relations": 303,
+        "uncovered_hebrew_ordinals": 27,
+        "uncovered_french_ordinals": 1,
+        "lexical": 132,
+        "translated": 131,
+        "duplicate_relations": 0
+      },
+      "rows": 12,
+      "source_pins": {
+        "lsg": "66ed799287760cf46f4c7a63721b5f06febaa845",
+        "macula": "d0ac5a29ab0d404788660c793dfd15cdb08d8a82",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-011-compact-manual-01.json",
+      "blob": "9b41214fb541867b8f1cfa7343d42dcbab8c8195",
+      "scope": "Zech.11",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 379,
+        "french_units": 432,
+        "manual_relations": 383,
+        "uncovered_hebrew_ordinals": 41,
+        "uncovered_french_ordinals": 3,
+        "lexical": 188,
+        "translated": 186,
+        "duplicate_relations": 0
+      },
+      "rows": 17,
+      "source_pins": {
+        "lsg": "5ce1a3489ede25a81f01d1d4d29621e8c57e83c0",
+        "macula": "d33f56164675cd3e8983cbcc627d296e53c72bc5",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-012-compact-manual-01.json",
+      "blob": "8bdf861ec44021941c13959ab03a847dbbc65a31",
+      "scope": "Zech.12",
+      "totals": {
+        "native_verses": 14,
+        "hebrew_units": 353,
+        "french_units": 398,
+        "manual_relations": 366,
+        "uncovered_hebrew_ordinals": 50,
+        "uncovered_french_ordinals": 1,
+        "lexical": 186,
+        "translated": 182,
+        "duplicate_relations": 0
+      },
+      "rows": 14,
+      "source_pins": {
+        "lsg": "eabe7216014f9c456e9c2345f259ce2067d9f01f",
+        "macula": "8676835bd5240279a88753bc8b317961f3870db2",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-013-compact-manual-01.json",
+      "blob": "2b3767a4180502013363b7f81170bae5c2eefe8b",
+      "scope": "Zech.13",
+      "totals": {
+        "native_verses": 9,
+        "hebrew_units": 245,
+        "french_units": 252,
+        "manual_relations": 238,
+        "uncovered_hebrew_ordinals": 41,
+        "uncovered_french_ordinals": 6,
+        "lexical": 113,
+        "translated": 107,
+        "duplicate_relations": 0
+      },
+      "rows": 9,
+      "source_pins": {
+        "lsg": "d203741b2faa1cb730cb9d7d35a4bc023b994205",
+        "macula": "5af0c488bb371ca8f55d47dcd76813abaa9fa16b",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-zechariah-014-compact-manual-01.json",
+      "blob": "4a932b88b621cd66b46d53fb66fb9a15baf91ba1",
+      "scope": "Zech.14",
+      "totals": {
+        "native_verses": 21,
+        "hebrew_units": 582,
+        "french_units": 644,
+        "manual_relations": 571,
+        "uncovered_hebrew_ordinals": 78,
+        "uncovered_french_ordinals": 13,
+        "lexical": 289,
+        "translated": 281,
+        "duplicate_relations": 0
+      },
+      "rows": 21,
+      "source_pins": {
+        "lsg": "0f248ab718ae41b6d3b168fea12bfb1ee6b90e18",
+        "macula": "44965549a9a586def98d59684dec9afc1eeca89f",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-malachi-001-compact-manual-01.json",
+      "blob": "9939673c28c256d6f6cc8d27e33ae5de496cc777",
+      "scope": "Mal.1",
+      "totals": {
+        "native_verses": 14,
+        "hebrew_units": 360,
+        "french_units": 429,
+        "manual_relations": 382,
+        "uncovered_hebrew_ordinals": 36,
+        "uncovered_french_ordinals": 2,
+        "lexical": 180,
+        "translated": 178,
+        "duplicate_relations": 0
+      },
+      "rows": 14,
+      "source_pins": {
+        "lsg": "2493af6055acf7fb8ce017767fc4ca114f5adc97",
+        "macula": "d6d694f88a554bfdef57ad02de55d5bb8ae5586a",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-malachi-002-compact-manual-01.json",
+      "blob": "17470fea5e2d3082bdd2dbf6c3b730d2937ac235",
+      "scope": "Mal.2",
+      "totals": {
+        "native_verses": 17,
+        "hebrew_units": 409,
+        "french_units": 547,
+        "manual_relations": 461,
+        "uncovered_hebrew_ordinals": 29,
+        "uncovered_french_ordinals": 10,
+        "lexical": 196,
+        "translated": 196,
+        "duplicate_relations": 0
+      },
+      "rows": 17,
+      "source_pins": {
+        "lsg": "63a3b4f45b82e6faf40257cd0cba484a57feb404",
+        "macula": "078b4ce47ff9049b0afeb4324f6314b7f1642173",
+        "additional_target_projections": []
+      }
+    },
+    {
+      "path": "work/macula-lsg-malachi-003-compact-manual-01.json",
+      "blob": "7eb70c3ee6be1150be3def21cbf14064e2f77ff3",
+      "scope": "Mal.3",
+      "totals": {
+        "native_verses": 24,
+        "hebrew_units": 554,
+        "french_units": 668,
+        "manual_relations": 600,
+        "uncovered_hebrew_ordinals": 52,
+        "uncovered_french_ordinals": 3,
+        "lexical": 273,
+        "translated": 271,
+        "duplicate_relations": 0
+      },
+      "rows": 24,
+      "source_pins": {
+        "lsg": "8a9f4e7ed57bbc5dc0bd4e96857e2778eec0bc70",
+        "macula": "6d034a6067e0eaf16ff0a1f652cbb72592c39461",
+        "additional_target_projections": [
+          {
+            "scope": "Mal.4",
+            "source_lsg_sha256": "0708e54d828a9c5252f730b33a143a86e1ffdcd937721b64b4a84e7697a6c6f3",
+            "source_lsg_projection_blob": "49605eb706708c9718aa418fda8d69b807848ed0"
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "native_verses": 510,
+    "hebrew_units": 11086,
+    "french_units": 13345,
+    "manual_relations": 11735,
+    "uncovered_hebrew_ordinals": 1258,
+    "uncovered_french_ordinals": 163,
+    "lexical": 5665,
+    "translated": 5587,
+    "duplicate_relations": 0
+  },
+  "source_manifests": {
+    "lsg": "0e7b8faa225922d391446bb3ad5bcc44744ca971",
+    "macula_hebrew": "224af2905118fb54adec439f3882347bda01580d"
+  },
+  "routing_preflight": {
+    "status": "All native-to-target chapter routes compared; all canonical target chapters covered.",
+    "micah": "identity Mic.5–7 confirmed",
+    "nahum": "identity Nah.1–3 confirmed in pinned LSG",
+    "malachi": "Native 1–2 identity; native 3.1–18 -> LSG 3.1–18; native 3.19–24 -> LSG 4.1–6; all 55 verse pairs compared.",
+    "remaining": "None for first pass; recheck all routes on second pass.",
+    "habakkuk": "identity Hab.1–3 in pinned LSG; all verse pairs compared",
+    "zephaniah": "identity Zeph.1–3 in pinned LSG; all verse pairs compared",
+    "haggai": "identity Hag.1–2 in pinned LSG; all verse pairs compared",
+    "zechariah": "Native 1.1–17 -> LSG 1.1–17; native 2.1–4 -> LSG 1.18–21; native 2.5–17 -> LSG 2.1–13; all 34 verse pairs compared, two target chapters fully covered. Native chapter 3 boundaries appear identical; remaining routes must be checked. Native chapter 3.1–10 to LSG 3.1–10 confirmed by passage comparison. Native chapters 4–6 identity routes confirmed by passage comparison. Native chapters 7–8 identity routes confirmed by passage comparison. Native chapters 9–11 identity routes confirmed by passage comparison. Native chapters 12–14 identity routes confirmed by passage comparison."
+  },
+  "next_native_reference": "Mic.5.1",
+  "limitations": [
+    "First-pass maps are provisional; full critical second pass pending.",
+    "No formal maintained CLI execution or publication validation."
+  ]
+}
