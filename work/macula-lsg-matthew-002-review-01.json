@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "language": "greek",
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Matt.2",
+  "frozen_checkpoint_commit": "3c5ed1c82a4628a075c9dc8abea8f3bec77a4337",
+  "frozen_draft_path": "work/macula-lsg-matthew-002-compact-manual-01.json",
+  "frozen_draft_blob": "483a4faf1674f1d4e76b3d892b32205ff3b0f317",
+  "source_pins": {
+    "macula_projection": "c1acdb775bf096189f8a5e60bbea034c95491d03",
+    "lsg_projection": "c125fab23ac017be7b42856a61c0b9a16d9a26c8",
+    "macula_original": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+    "lsg_reading_text_sha256": "4ba81a71c7596bcea46cbd2ab3a87d407a9648d3d41896f18428bb5ed8405fad"
+  },
+  "reviewed": [
+    "Matt.2.1",
+    "Matt.2.2",
+    "Matt.2.3",
+    "Matt.2.4",
+    "Matt.2.5",
+    "Matt.2.6",
+    "Matt.2.7",
+    "Matt.2.8",
+    "Matt.2.9",
+    "Matt.2.10",
+    "Matt.2.11",
+    "Matt.2.12",
+    "Matt.2.13",
+    "Matt.2.14",
+    "Matt.2.15",
+    "Matt.2.16",
+    "Matt.2.17",
+    "Matt.2.18",
+    "Matt.2.19",
+    "Matt.2.20",
+    "Matt.2.21",
+    "Matt.2.22",
+    "Matt.2.23"
+  ],
+  "corrections": {
+    "Matt.2.1": {
+      "omissions": [
+        {
+          "ordinals": "1,7",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        },
+        {
+          "ordinals": "2",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.2": {
+      "map": "1:2;1~1;2:3;3:4;4:5;5:12;5~9-11;6:6;7:7;8:8;9:16;9~14-15;10:13;11:17;13:18;14:19;16:20;17:21;18:24;18~22-23;19:26;19~25;20:26",
+      "omissions": [
+        {
+          "ordinals": "12,15",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        }
+      ]
+    },
+    "Matt.2.3": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "6",
+          "note": "French supplies an explicit demonstrative object of hearing, absent as an independent Greek word."
+        }
+      ]
+    },
+    "Matt.2.5": {
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        },
+        {
+          "ordinals": "2",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.6": {
+      "omissions": [
+        {
+          "ordinals": "20,23",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        }
+      ]
+    },
+    "Matt.2.7": {
+      "map": "1:1;2:2;3:5-6;4:4;4~3;5:7;6:8;7:10-11;7~9;8:12;9:13;11:17;12~18;13:19;14:18;11~14-16",
+      "omissions": [
+        {
+          "ordinals": "10",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        }
+      ]
+    },
+    "Matt.2.8": {
+      "map": "1:1;2:4;2~2;3:3;4:5;5:6;6:8;6~7;7:9;8:11-13;8~10;9:14;10:15;11:16;12:17-18;13:19;15:22;15~20-21;16:23-24;18:25-26;19:28-29;20:27;21:30;17:23;22:30",
+      "omissions": [
+        {
+          "ordinals": "14",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.9": {
+      "omissions": [
+        {
+          "ordinals": "14",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        },
+        {
+          "ordinals": "2",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.10": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.11": {
+      "map": "2:2;2~1;3:3;4:4;5:5;6:6;7:7;8:8-9;9:10;10:11;12:13;13:12;15:15;15~14;16:17;18:20;19:19;19~18;21:22;22:21;23:25;23~23;24:24;25:27;25~26;26:29;26~28;28:31;28~30;29:32;30:35;30~33-34;14:16;17:17",
+      "omissions": [
+        {
+          "ordinals": "11,20",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        },
+        {
+          "ordinals": "1,27",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.12": {
+      "map": "1:1;2:2-3;3:4;4:5;5:7-8;6:9;6~6;7:10;8:11;9:16;10:18;10~17;11:19;12:13;12~12;15:15;16:14;13~13",
+      "omissions": [
+        {
+          "ordinals": "14",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        }
+      ]
+    },
+    "Matt.2.13": {
+      "map": "1:3;1~2;3:1;4:4;5:6;5~5;6:8;6~7;7:9;8:10;9:11;10:12;11:13;12:15;12~14;13:16;14:17;15:18;16:19-20;17:21;19:23;20:22;22:24;23:25;24:26;25:27;28:29-30;29~31;30:34;30~32;31:33;32~37;33:35;34:36;35:37;36:38;37:39-40;38:41;39:43-44;40:42;26-27:28",
+      "omissions": [
+        {
+          "ordinals": "18",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        },
+        {
+          "ordinals": "2,21",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.14": {
+      "omissions": [
+        {
+          "ordinals": "8",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        },
+        {
+          "ordinals": "2",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.15": {
+      "map": "2:3;2~1;3:2;4:4;5:5;6:6;7:7;8:8-9;9:10;10:11-12;11:16;11~15;13:14;14:17;15:18;16:19;18:24;19:25;20:21;20~20;22:23;23:22;12~13-14",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        },
+        {
+          "ordinals": "21",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        },
+        {
+          "ordinals": "17",
+          "note": "The quotation-introducing participle has no independent French expression."
+        }
+      ]
+    },
+    "Matt.2.16": {
+      "omissions": [
+        {
+          "ordinals": "23",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        }
+      ]
+    },
+    "Matt.2.17": {
+      "omissions": [
+        {
+          "ordinals": "9",
+          "note": "The quotation-introducing participle has no independent French expression."
+        }
+      ]
+    },
+    "Matt.2.18": {
+      "omissions": [
+        {
+          "ordinals": "11",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        }
+      ]
+    },
+    "Matt.2.19": {
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        },
+        {
+          "ordinals": "2",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.20": {
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        }
+      ]
+    },
+    "Matt.2.21": {
+      "omissions": [
+        {
+          "ordinals": "8",
+          "note": "Greek definite article is not independently rendered in the French proper-name, possessive or determiner construction."
+        },
+        {
+          "ordinals": "2",
+          "note": "Greek connective is not separately expressed in the French clause sequence."
+        }
+      ]
+    },
+    "Matt.2.23": {
+      "map": "1:1;2:2;3:3;4:4;5:6;5~5;6:7;7:8;8:9-10;9:11;10:12-13;11:16;11~14-15;12:17;13:18;14:19;16:23;17:22;17~20-21",
+      "omissions": [
+        {
+          "ordinals": "15",
+          "note": "Greek quotation-introducing conjunction has no separate French expression; the supplied subject belongs to the passive predicate."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Matt.2.2": "The dative pronoun is expressed in the French elided object within l'adorer.",
+    "Matt.2.6": "The Greek rulers/leaders expression corresponds to the French principal cities interpretation; preserve the source identities and distinguish the wording.",
+    "Matt.2.10": "The cognate rejoicing verb and noun are expressed by the French saisissement and joy construction.",
+    "Matt.2.12": "Direction to their country is incorporated into regagnèrent, while leur corresponds to the possessive pronoun only.",
+    "Matt.2.13": "The imperative be and locative there share the single French restes-y; the future-oriented mellei is contextual to the future verb.",
+    "Matt.2.14": "Joseph is the explicit French referent of the Greek substantival article; contextual reference, not a claim that the Greek independently names Joseph.",
+    "Matt.2.21": "The French proper name is the contextual referent of the substantival article; no independent Greek proper name in this verse."
+  },
+  "totals": {
+    "native_verses": 23,
+    "lexical": 249,
+    "translated": 245,
+    "relations": 504,
+    "omissions": 37,
+    "additions": 1,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
