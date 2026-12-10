@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "language": "greek",
+  "status": "complete first pass frozen; second pass and cohort acceptance pending",
+  "cohort": [
+    "Matt.1",
+    "Matt.2"
+  ],
+  "canonical_chapters": 2,
+  "first_pass_complete": 2,
+  "second_pass_complete": 0,
+  "accepted": 0,
+  "plan": {
+    "path": "work/macula-lsg-matthew-001-002-plan-01.json",
+    "blob": "3dc415a57341dac62620a19418801a43893cd9a7"
+  },
+  "source_ref": "62a18de9fc365dbc6d0a9becc68c57c0ae645889",
+  "drafts": [
+    {
+      "path": "work/macula-lsg-matthew-001-compact-manual-01.json",
+      "blob": "0553a30e7b5a9b4fe2f6ab84644433bd661825e9",
+      "scope": "Matt.1",
+      "totals": {
+        "native_verses": 25,
+        "greek_units": 436,
+        "french_units": 387,
+        "manual_relations": 367,
+        "uncovered_greek_ordinals": 102,
+        "uncovered_french_ordinals": 0,
+        "lexical": 245,
+        "translated": 242,
+        "duplicate_relations": 0
+      }
+    },
+    {
+      "path": "work/macula-lsg-matthew-002-compact-manual-01.json",
+      "blob": "483a4faf1674f1d4e76b3d892b32205ff3b0f317",
+      "scope": "Matt.2",
+      "totals": {
+        "native_verses": 23,
+        "greek_units": 457,
+        "french_units": 561,
+        "manual_relations": 506,
+        "uncovered_greek_ordinals": 36,
+        "uncovered_french_ordinals": 2,
+        "lexical": 249,
+        "translated": 245,
+        "duplicate_relations": 0
+      }
+    }
+  ],
+  "totals": {
+    "native_verses": 48,
+    "greek_units": 893,
+    "french_units": 948,
+    "manual_relations": 873,
+    "uncovered_greek_ordinals": 138,
+    "uncovered_french_ordinals": 2,
+    "lexical": 494,
+    "translated": 487,
+    "duplicate_relations": 0
+  },
+  "next_native_reference": "Matt.1.1",
+  "limitations": [
+    "Connector-side structure checks only; Python CLI not executed; Greek raw-source publication validation pending. Same-editor second pass not begun."
+  ]
+}
