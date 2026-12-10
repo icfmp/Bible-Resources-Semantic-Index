@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "status": "connector-side second editorial pass, reviewed verses and delta decisions; formal plan binding and CLI validation pending",
+  "scope": "Mal.3",
+  "frozen_checkpoint_commit": "c9ee1ae984265f4b87ca6815a18c8fa2c65a8798",
+  "frozen_draft_path": "work/macula-lsg-malachi-003-compact-manual-01.json",
+  "frozen_draft_blob": "7eb70c3ee6be1150be3def21cbf14064e2f77ff3",
+  "source_pins": {
+    "macula_projection": "6d034a6067e0eaf16ff0a1f652cbb72592c39461",
+    "lsg_projection": "8a9f4e7ed57bbc5dc0bd4e96857e2778eec0bc70",
+    "macula_original": "39acd5fc47e3de2ebbfdd0c67565664e58877e4b",
+    "lsg_reading_text_sha256": "2162ed927859d3dbd1fea3460d9dc975b217a2eec50fe3d58fd2f3df3e6a76b0",
+    "additional_target_projections": [
+      {
+        "scope": "Mal.4",
+        "source_lsg_sha256": "0708e54d828a9c5252f730b33a143a86e1ffdcd937721b64b4a84e7697a6c6f3",
+        "source_lsg_projection_blob": "49605eb706708c9718aa418fda8d69b807848ed0"
+      }
+    ]
+  },
+  "reviewed": [
+    "Mal.3.1",
+    "Mal.3.2",
+    "Mal.3.3",
+    "Mal.3.4",
+    "Mal.3.5",
+    "Mal.3.6",
+    "Mal.3.7",
+    "Mal.3.8",
+    "Mal.3.9",
+    "Mal.3.10",
+    "Mal.3.11",
+    "Mal.3.12",
+    "Mal.3.13",
+    "Mal.3.14",
+    "Mal.3.15",
+    "Mal.3.16",
+    "Mal.3.17",
+    "Mal.3.18",
+    "Mal.3.19",
+    "Mal.3.20",
+    "Mal.3.21",
+    "Mal.3.22",
+    "Mal.3.23",
+    "Mal.3.24"
+  ],
+  "corrections": {
+    "Mal.3.1": {
+      "map": "1:1;2:2;3:2;4:4;5:3;7:6;7~5;8:8;8~7;9-10:9;11:10;12:11;13:12;14:13;15:14;16:16;17:15;18:17;19:18;20:19;21:20;22:21;23:22;24:24;24~23;26:26;26~25;27:27;28:28;29:29;30:30;31:32;31~31;32:33;33:34;34:36;34~35;25~25",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        }
+      ]
+    },
+    "Mal.3.2": {
+      "omissions": [
+        {
+          "ordinals": "1,8,20",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        },
+        {
+          "ordinals": "4",
+          "note": "Hebrew direct-object marker has no independent French equivalent."
+        }
+      ]
+    },
+    "Mal.3.3": {
+      "map": "2:2;2~1;3:3;4:4;5:5;6:6;8:8;8~7;10:10;10~9;11:12;11~11;13:15;13~13;14-15:14;16:16;17~17;18:19;18~18;19:20;22:21;23:22;24~23;25:25;26:26;27:24;28:28;28~27;29:29;30:30;20~21;21~21",
+      "omissions": [
+        {
+          "ordinals": "1,7,12",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        },
+        {
+          "ordinals": "9",
+          "note": "Hebrew direct-object marker has no independent French equivalent."
+        }
+      ]
+    },
+    "Mal.3.4": {
+      "omissions": [
+        {
+          "ordinals": "12",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        }
+      ]
+    },
+    "Mal.3.5": {
+      "map": "2:2;2~1;3:3;4:4;5:5;6:6;7:7;8:8;9~9-10;10:13;10~12;11:11;12:14;13:15;14:16;15:17;17:18;18:19;20:20;21~21-22;22:23;23-25:24;27:25;28:28,34;28~26-27,33;29:30;29~29;30:32;30~31;31:36;31~35;32:37;33:38;35:40-41;35~39,42;36:43;37:44;38:45,48;39:47;40:46;41:49;42:50;43:52;43~51;16~18-19",
+      "omissions": [
+        {
+          "ordinals": "1,19,26,34",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        }
+      ]
+    },
+    "Mal.3.7": {
+      "omissions": [
+        {
+          "ordinals": "10",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        }
+      ]
+    },
+    "Mal.3.8": {
+      "map": "2:3;3:2;3~1;4:4;5:5;6:6;7:8;8-9:7;10:9;11:11;11~10;12:12;13:13;14:15;14~14;15:14;17:18;17~16-17;18:19;20:21;20~20;1~3;16~17;19~20"
+    },
+    "Mal.3.10": {
+      "map": "1:1;3:7;4:8;5:9;6:2;7:4;7~3;9:6;9~5;10:10;11:11-13;12:16;12~14-15;13:17;14:19;15:18;17:20,24-25;18:20;20:21;21:22-23;22:26;23:27;24:29;24~28;25:33;26:35-36;27:35;27~34;28:37;29:38;31:40;31~39;33:42;33~41;34~43;35:46;35~44-45,47;36:48;37:49;38:51;38~50;39-41:52-53;8~5;32~41",
+      "omissions": [
+        {
+          "ordinals": "2,30",
+          "note": "Hebrew direct-object marker has no independent French equivalent."
+        },
+        {
+          "ordinals": "16",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        },
+        {
+          "ordinals": "19",
+          "note": "Entreaty particle not independently expressed."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "30-32",
+          "note": "Explicit French addition: Et vous verrez; not independently expressed in the Hebrew."
+        }
+      ]
+    },
+    "Mal.3.11": {
+      "map": "2:4;2~3;3:1;4:2;5~5-6;7:7;8:8;9:10,13;10:12;10~9;11-12:11;14:15;14~14;16:18;16~16-17;17:19;18:22,24;19:23,25;21:27;22:20;23:21;24:26;26:28;27:29;28:30;29:32;29~31;6~5-6;15~17;25~27-28",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        },
+        {
+          "ordinals": "13",
+          "note": "Hebrew direct-object marker has no independent French equivalent."
+        },
+        {
+          "ordinals": "20",
+          "note": "Prepositional relation absorbed by the French wording."
+        }
+      ]
+    },
+    "Mal.3.12": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        },
+        {
+          "ordinals": "3",
+          "note": "Hebrew direct-object marker has no independent French equivalent."
+        }
+      ]
+    },
+    "Mal.3.14": {
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        }
+      ]
+    },
+    "Mal.3.15": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        }
+      ]
+    },
+    "Mal.3.16": {
+      "omissions": [
+        {
+          "ordinals": "9",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        }
+      ]
+    },
+    "Mal.3.17": {
+      "map": "2:5;3:6;4:8;4~7;5:2;5~1;6:3;7:4;8:11;10:12;11:13;12:14;13:15;14:9-10;16:16-17;17-18:18;19-20:19;21:22-23;22:21;22~20;23:24;24:26;25:25;26~27;27:29;28-29:28;9~11",
+      "omissions": [
+        {
+          "ordinals": "1,15",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        }
+      ]
+    },
+    "Mal.3.19": {
+      "map": "1:1;2:2;3:3;4:4;5:5;6:6;7:7;8:8;9:9;12:10;13:12;13~11;14:13;15:14;16-17:16;16~15;11:17;18:20;18~18-19;20:26;20~25;22:25;23:21;24:22;25~23;26:24;27:27;28:28;29:30;29~29;31:32;32:34;32~31;33-34:33;35:36;35~35;36:37;37:38;30~31",
+      "omissions": [
+        {
+          "ordinals": "10,19",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        },
+        {
+          "ordinals": "21",
+          "note": "Hebrew direct-object marker has no independent French equivalent."
+        }
+      ]
+    },
+    "Mal.3.20": {
+      "omissions": [
+        {
+          "ordinals": "15",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        }
+      ]
+    },
+    "Mal.3.23": {
+      "map": "1:1;2:2;3:4;4-5:3;7:5;8:6;9:7;10-11:8-9;12:14;13:11;13~10;14:13;14~12;16:17;17:18;19:19;15~15-16;18~19",
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Hebrew direct-object marker has no independent French equivalent."
+        }
+      ]
+    },
+    "Mal.3.24": {
+      "omissions": [
+        {
+          "ordinals": "1,15",
+          "note": "Hebrew coordination not separately expressed in the French wording."
+        },
+        {
+          "ordinals": "17",
+          "note": "Hebrew direct-object marker has no independent French equivalent."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "Mal.3.17": "The LSG expresses the treasured possession through m’appartiendront; no independent treasure noun in the French.",
+    "Mal.3.19": "Native Malachi 3:19 corresponds to LSG Malachi 4:1."
+  },
+  "totals": {
+    "native_verses": 24,
+    "lexical": 273,
+    "translated": 271,
+    "relations": 615,
+    "omissions": 37,
+    "additions": 3,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
