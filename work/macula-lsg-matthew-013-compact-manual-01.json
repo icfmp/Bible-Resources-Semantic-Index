@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "language": "greek",
+  "status": "manual first pass; critical second pass pending; projection-only checks",
+  "routing": "Verse labels identity; native 13:3 final seeding clause maps to LSG 13:4.1–5.",
+  "partial_checkpoint": {
+    "path": "work/macula-lsg-matthew-013-partial-first-pass-01.json",
+    "blob": "16a09cf936fd698d7385a1676ac3135196714090"
+  },
+  "chapters": [
+    {
+      "scope": "Matt.13",
+      "primary_target_scope": "Matt.13",
+      "source_lsg_sha256": "196b997d3659754e7963b58480804ae698bcc8465c872359ceec11549eb034a3",
+      "source_lsg_projection_blob": "9a9b000012d6afe0fe23a8357a1ddb2d9ad1e667",
+      "source_macula_blob": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+      "source_macula_projection_blob": "50ffce779ed7d41731639493902490449e7e8130",
+      "additional_target_projections": [],
+      "totals": {
+        "native_verses": 58,
+        "greek_units": 1076,
+        "french_units": 1314,
+        "manual_relations": 1117,
+        "uncovered_greek_ordinals": 105,
+        "uncovered_french_ordinals": 21,
+        "lexical": 555,
+        "translated": 545,
+        "duplicate_relations": 0
+      },
+      "rows": {
+        "1": {
+          "french_target": "Matt.13.1",
+          "manual_map": "1~1;3:3;4:1-2;5:5;7:4;8:6-7;9:8;10:10;10~9;11:11-13;12:14;13:15",
+          "unresolved_greek": [
+            2,
+            6
+          ],
+          "unresolved_french": []
+        },
+        "2": {
+          "french_target": "Matt.13.2",
+          "manual_map": "2:5;2~4;3:6-7;4:8;5:3;5~1;6:2;7~9;8:9;9:11;10:13;10~12;11:10;12:16;12~14-15;14:17;15:18;16:19;17:22;18:23;19:24;20:21;20~20",
+          "unresolved_greek": [
+            1,
+            13
+          ],
+          "unresolved_french": []
+        },
+        "3": {
+          "french_target": "Matt.13.3",
+          "manual_map": "2:3;2~1;3:2;4:7-9;4~6;5:4;6:5;7:12;7~10-11;9:4.3;11:4.2;11~4.1;12~4.4;13:4.5",
+          "unresolved_greek": [
+            1,
+            8,
+            10
+          ],
+          "note": "Native 13:3 final seeding clause rendered at LSG 13:4 tokens 1–5.",
+          "unresolved_french": []
+        },
+        "4": {
+          "french_target": "Matt.13.4",
+          "manual_map": "2~6;4:8;5:7;6:9-10;6~11-13;8:14;9:15-17;11:18;13:21;14:19;15:20;16:24;16~22;17:23",
+          "unresolved_greek": [
+            1,
+            3,
+            7,
+            10,
+            12
+          ],
+          "note": "Initial French seeding clause belongs to native 13:3.",
+          "unresolved_french": []
+        },
+        "5": {
+          "french_target": "Matt.13.5",
+          "manual_map": "1:2-3;1~1;3:4;4:5;5:6;6:7-8;7:9;8:10,12;9:11;10:15;10~14;11:13;13:18;14:17;14~16;15:19-20;17:21,23;18:22;19:26;20:25;20~24",
+          "unresolved_greek": [
+            2,
+            12,
+            16
+          ],
+          "unresolved_french": []
+        },
+        "6": {
+          "french_target": "Matt.13.6",
+          "manual_map": "1:4;1~3;2:1;3:5;3~2;4:8;4~6-7;5:9;6:11-12;8~11;9~11;10:13;11:10",
+          "unresolved_greek": [
+            7
+          ],
+          "unresolved_french": []
+        },
+        "7": {
+          "french_target": "Matt.13.7",
+          "manual_map": "1:2-3;1~1;3:4;4:5;5:6;6:7;8:10;9:8;10:9;11:11;12:12;13:12",
+          "unresolved_greek": [
+            2,
+            7
+          ],
+          "unresolved_french": []
+        },
+        "8": {
+          "french_target": "Matt.13.8",
+          "manual_map": "1:2-3;1~1;3:4;4:5;5:6;6:8;8:7;10:10;10~9;11:12;11~11;12:13-14;14:15;15:16-17;17:18;18:19-20;20:21",
+          "unresolved_greek": [
+            2,
+            7,
+            9,
+            13,
+            16,
+            19
+          ],
+          "unresolved_french": []
+        },
+        "9": {
+          "french_target": "Matt.13.9",
+          "manual_map": "1:2-3;2:4;3:6;3~5;4:9;4~1,7-8",
+          "unresolved_greek": [],
+          "note": "French purpose phrase pour entendre is not independently present in Greek; review as target-only.",
+          "unresolved_french": []
+        },
+        "10": {
+          "french_target": "Matt.13.10",
+          "manual_map": "2:3;2~4;3:1;4:2;5:6;6:5;7-8:7;9:10;10:11;11:9;12:8",
+          "unresolved_greek": [
+            1
+          ],
+          "unresolved_french": []
+        },
+        "11": {
+          "french_target": "Matt.13.11",
+          "manual_map": "1~1;3,4:3;5:2;6:4-5;7:6;8:9;8~7-8;9:11;9~10;10:12;11:13;12:14;13:15;14:16;15:17;16:22;17:18;18:21,24;19:26;19~20,23,25",
+          "unresolved_greek": [
+            2
+          ],
+          "unresolved_french": [
+            19
+          ]
+        },
+        "12": {
+          "french_target": "Matt.13.12",
+          "manual_map": "1:5-6;2:1;3:7;4:3;4~2;5:4;6:8;7:11-12;7~9-10;8:15-16;9:13;10:17-18;11:17;12:21;13:22-23;14:24;15:20;15~19;16~14;17~14",
+          "unresolved_greek": [],
+          "unresolved_french": []
+        },
+        "13": {
+          "french_target": "Matt.13.13",
+          "manual_map": "1-2:1-2;3:6;4:7;5:4;6:5;6~3;7:8-9,16;8:10;9:12,14;10:13;10~11;11:15;12:17;13:19;14:19;14~18;15:20-21;16:22",
+          "unresolved_greek": [],
+          "unresolved_french": []
+        },
+        "14": {
+          "french_target": "Matt.13.14",
+          "manual_map": "1:1;2:4;3:2-3;4:5;5:6;6:7;9:10-12;10:9;10~8;11:13;12-13:15,17;14:16;14~14;16:20-22;17:19;17~18;18:23;19-20:25,27;21:26;21~24",
+          "unresolved_greek": [
+            7,
+            8,
+            15
+          ],
+          "note": "Quotation introductory participle not independently rendered; French parallel verbs differ in form.",
+          "unresolved_french": []
+        },
+        "15": {
+          "french_target": "Matt.13.15",
+          "manual_map": "1:8-9;1~7;2:1;3:2;4:3;5:4;6:6;7:5;9~13;10:14;11:12;12:12;12~10-11;13:15;14~19;15:20;16:19;17:18;17~16-17;18:21-24,29-30,34-35,40-41,45,47;19:25;20~26-27;21:28;23~31-32;24:33;25:30;27~37-38;28:39;29:36;31:42-43;32:44;33:49;33~46;34:48",
+          "unresolved_greek": [
+            8,
+            22,
+            26,
+            30
+          ],
+          "note": "Greek hear heavily rendered as hardened ears; explicit negative purpose extends over coordinated French clauses.",
+          "unresolved_french": []
+        },
+        "16": {
+          "french_target": "Matt.13.16",
+          "manual_map": "1:4;2:1;3:2;3~3;5:5;6:6-7;7:8;8:9;10:11;11:10;12:12-13;13:14",
+          "unresolved_greek": [
+            4,
+            9
+          ],
+          "unresolved_french": []
+        },
+        "17": {
+          "french_target": "Matt.13.17",
+          "manual_map": "1:5-6;3:4;3~1,3;4:2;6:7;7:9;7~8;8:10;9:12;9~11;10:14;10~13;11:15;12:16-17;13:19;13~18;14:20;15:21,23;16:24;16~22;18:25;19:26-27;20:29;20~28;21:30;22:31,33;23:34;23~32",
+          "unresolved_greek": [
+            2,
+            5,
+            17
+          ],
+          "unresolved_french": []
+        },
+        "18": {
+          "french_target": "Matt.13.18",
+          "manual_map": "1:1;2:2;3:3;4:7;5:8;5~4-6;6:9;7:10",
+          "unresolved_greek": [],
+          "unresolved_french": []
+        },
+        "19": {
+          "french_target": "Matt.13.19",
+          "manual_map": "1:1-2;2:3;3:4;4:5;5:6;6:7;7:8;8:9,12;9:11;9~10;10:15;11:13;12:14;13:16;14:17;15:18-19;16:22;16~20-21;17:23;19:25;20:24;21:26-27;22:28;23:29-30;24:35-36;25:37;26:38;27:31-34",
+          "unresolved_greek": [
+            18
+          ],
+          "unresolved_french": []
+        },
+        "20": {
+          "french_target": "Matt.13.20",
+          "manual_map": "1:1-2;3:7;4:8;5:9-10;6:3-6;7:12;8:11;9:13;10:15;11:16;12:14;13:17;14:20;15:21;16:22;17:19;18:18",
+          "unresolved_greek": [
+            2
+          ],
+          "unresolved_french": []
+        },
+        "21": {
+          "french_target": "Matt.13.21",
+          "manual_map": "1:3-4;2:3;3:1;4:6;4~5;5:7;6:8;8:10-12;9:9;10:16;10~14-15;11:13;12:18;12~17;13:19;14:21;14~20;15:22-24;16:25;17:26;18:14;19:29-33;19~27-28",
+          "unresolved_greek": [
+            7
+          ],
+          "unresolved_french": [
+            2
+          ]
+        },
+        "22": {
+          "french_target": "Matt.13.22",
+          "manual_map": "1:1-2;3:7;4:8;5:9;6:3-6;7:11;8:10;9:12;10:14;11:15;12:13;13:16;14:19;15:20;16:21;17:22;19:23;20:24;21:25;22:26;23:27;24:28;25:29;26:30;27:31;28:34;29:33;29~32",
+          "unresolved_greek": [
+            2,
+            18
+          ],
+          "unresolved_french": [
+            17,
+            18
+          ]
+        },
+        "23": {
+          "french_target": "Matt.13.23",
+          "manual_map": "1:1-2;3:7;4:8;5:9;6:10;7:3-6;8:12;9:11;10:13;11:15;12:16;13:14;14:17;15:19;15~18;16:20;18:21-23;19:24;20:28;20~27;21:25-26;23:29;24:30-31;26:32;27:33-34;29:35",
+          "unresolved_greek": [
+            2,
+            17,
+            22,
+            25,
+            28
+          ],
+          "unresolved_french": []
+        },
+        "24": {
+          "french_target": "Matt.13.24",
+          "manual_map": "1:5;2:6;2~4;3:3;3~1;4:2;5:9;5~7-8;6:15;6~14;7:10;8:11;9:12;10:13;11:18;11~16-17;12:21;12~19-20;13:23;14:24;14~22;15:25;17:27;18:26",
+          "unresolved_greek": [
+            16
+          ],
+          "unresolved_french": []
+        },
+        "25": {
+          "french_target": "Matt.13.25",
+          "manual_map": "1~2-3;2:1;4:6;5:4;6:5;7:9;8:7;10:8;12:10;13:12;13~11;14-15:13;16:14;17:15;18:16;19:18;19~17",
+          "unresolved_greek": [
+            3,
+            9,
+            11
+          ],
+          "unresolved_french": []
+        },
+        "26": {
+          "french_target": "Matt.13.26",
+          "manual_map": "1:1;3:4;3~3;4~2;5:2;6:5;7:8;7~7;8:6;10:10;11:11;12~9;13:9",
+          "unresolved_greek": [
+            2,
+            9
+          ],
+          "unresolved_french": []
+        },
+        "27": {
+          "french_target": "Matt.13.27",
+          "manual_map": "1:8;3:1;4:2;5:3;6:4-7;7:10;8:9;9:11;10:12-13;11:16;12:17;12~15;13:14;14:18;16:19;17:20;18:21-22;19:23;20:24-26;21:28;21~27",
+          "unresolved_greek": [
+            2,
+            15
+          ],
+          "unresolved_french": []
+        },
+        "28": {
+          "french_target": "Matt.13.28",
+          "manual_map": "1:1;3:3;4:2;5:6;6~5;7:10;8:9;8~4,7-8;9:12;10:11;11:13;12:14;13:15;14:16;15:17;16:19;16~18;17:20;18:20",
+          "unresolved_greek": [
+            2
+          ],
+          "unresolved_french": []
+        },
+        "29": {
+          "french_target": "Matt.13.29",
+          "manual_map": "1~2;3:2;4:1;5:3-5,9;6:6;7~7;8:7;9:10;9~8;10:11-13;12:14;13:15",
+          "unresolved_greek": [
+            2,
+            11
+          ],
+          "unresolved_french": []
+        },
+        "30": {
+          "french_target": "Matt.13.30",
+          "manual_map": "1:1;2:2-3;3:4-6;4:7;5:8;6:9;7:10;8:11;9:12;10:13-14;11:15;12:17;12~16;13:18;14:19;15:20;16:21;17~22;18:22;19:23;20:24;21:24;22:25;23:26;24-25:27;26:29;27:28;28:32;29:30;30:33;31:31;32:34;34:36;35:35",
+          "unresolved_greek": [
+            33
+          ],
+          "unresolved_french": []
+        },
+        "31": {
+          "french_target": "Matt.13.31",
+          "manual_map": "1:5;1~4;2:6;3:3;3~1;4:2;5:9;5~7-8;6:15;7:14;8:10;9:11;10:12;11:13;12:18;12~16-17;13:20;13~19;14:21;15:24;15~23;16:22;17:26;17~25;18:27;20:29;21:28",
+          "unresolved_greek": [
+            19
+          ],
+          "unresolved_french": []
+        },
+        "32": {
+          "french_target": "Matt.13.32",
+          "manual_map": "1~1;2:3-4;2~2;4:1;5:6;5~5;6:7;7:8;8:10;9:9;10:13;10~11-12;11:16-17;11~18;12:19;13:20;14:15;14~14;15:21;16:22;17:24;17~23;18:25-27;19:32;20:28;21:29;22:30;23:31;24~33;25:33;26:34;28:36;29:35",
+          "unresolved_greek": [
+            3,
+            27
+          ],
+          "unresolved_french": []
+        },
+        "33": {
+          "french_target": "Matt.13.33",
+          "manual_map": "1:5;1~4;2:6;3:3;3~1;4:2;5:12;6:11;7:7;8:8;9:9;10:10;11:15;11~13-14;12:16;13:19;13~18;14:17;15:21;15~20;16:22;17:26;17~25;18:24;19:23;20-21:27-29;22:34;22~30-32;23:33",
+          "unresolved_greek": [],
+          "unresolved_french": []
+        },
+        "34": {
+          "french_target": "Matt.13.34",
+          "manual_map": "1:7-8;2:6;3:2;5:1;6:9;7:10;8:3-4;9:5;10:11;11:17;12:18;13:13,16;14:15;14~12;15:14",
+          "unresolved_greek": [
+            4
+          ],
+          "unresolved_french": []
+        },
+        "35": {
+          "french_target": "Matt.13.35",
+          "manual_map": "1:1-2;2:3;3:4-5;4:8;4~6-7;5:9;6:10;7:11;9:12;10:15;11:16;13:14;14:13;15:18;15~17;16:21;16~19-20;17:22;18:24;18~23",
+          "unresolved_greek": [
+            8,
+            12
+          ],
+          "note": "The quotation-introducing participle is not separately rendered; LSG explicitly supplies du monde after creation, absent in SBLGNT.",
+          "unresolved_french": [
+            25,
+            26
+          ]
+        },
+        "36": {
+          "french_target": "Matt.13.36",
+          "manual_map": "1:1;2:3;2~2;3:4;4:5;5:7;5~6;6:8;7:9;8:10;10:13;11:15;11~14;13:12;14:11;15:17;15~16;16:18;17:18;18:19;19:20;20:21;21:22;22:23;23:24",
+          "unresolved_greek": [
+            9,
+            12
+          ],
+          "unresolved_french": []
+        },
+        "37": {
+          "french_target": "Matt.13.37",
+          "manual_map": "1:1;3,4:2;5:3-4;6:5;7:6;8:7;9:8;10:9;11:10;12:11;13:12;14:13",
+          "unresolved_greek": [
+            2
+          ],
+          "unresolved_french": []
+        },
+        "38": {
+          "french_target": "Matt.13.38",
+          "manual_map": "1:1;3:2;4:3;5:4;6:5;7:6;9:7;10:8;11:9;12:10;13:11;14:12;15:13;16:14;19:15;20:17;20~16;21:18;22:19;23:20;24:21",
+          "unresolved_greek": [
+            2,
+            8,
+            17,
+            18
+          ],
+          "unresolved_french": []
+        },
+        "39": {
+          "french_target": "Matt.13.39",
+          "manual_map": "3:1;4:2;5:4;6:3;7:5;8:6;9:7;10:8;12:9;13:12;13~11;14:14;14~13;15:10;16:15;18:16;19:20;19~19;20:18;20~17",
+          "unresolved_greek": [
+            1,
+            2,
+            11,
+            17
+          ],
+          "unresolved_french": []
+        },
+        "40": {
+          "french_target": "Matt.13.40",
+          "manual_map": "1:2;2:1;3:4;3~3;5:5;6:6;7:11;7~10;8:9;8~7-8;9:15-16;10:14;10~12-13;11:17;12:18;13:19;14:20;15:21",
+          "unresolved_greek": [
+            4
+          ],
+          "unresolved_french": []
+        },
+        "41": {
+          "french_target": "Matt.13.41",
+          "manual_map": "1:5;2:1;3:2;4:3;5:4;7:7;8:6;9~8;10:9;11:10;13:12;14:11;15:13;16:14;17:15;18:16;19:17-18;20:19;22:20",
+          "unresolved_greek": [
+            6,
+            12,
+            21
+          ],
+          "unresolved_french": []
+        },
+        "42": {
+          "french_target": "Matt.13.42",
+          "manual_map": "1:1;2:4;2~2;3:3;4:5;5:6;6:7;7~8;8:8;9:9;10:12;10~10-11;12:14;12~13;13:15;15:17;15~16;16:18;17:19",
+          "unresolved_greek": [
+            11,
+            14
+          ],
+          "unresolved_french": []
+        },
+        "43": {
+          "french_target": "Matt.13.43",
+          "manual_map": "1:1;2:2;3:3;4:4;5:5;6:6;7:7;8:8;9:9;10:10;11:11;12:13;13:12;14:15-16;15:17;16:19;16~18;17:22;17~14,20-21",
+          "unresolved_greek": [],
+          "note": "French pour entendre is an explicit expansion absent in this native verse.",
+          "unresolved_french": []
+        },
+        "44": {
+          "french_target": "Matt.13.44",
+          "manual_map": "1:7;2:5;3:1;4:2;5:3;6:4;7:10;7~8-9;8:11;9:12;10:13;11:14;12:16;13:18;13~17;14:15;15:20;15~19;16:21;17:22;19:24;20:23;21:26;21~25;22~27;23:27;24:28;25:29-30;26:31;27:32;28:33;30:35;31:34",
+          "unresolved_greek": [
+            18,
+            29
+          ],
+          "unresolved_french": [
+            6
+          ]
+        },
+        "45": {
+          "french_target": "Matt.13.45",
+          "manual_map": "1:6;2:7;3:5;4:1;5:2;6:3;7:4;8:9;8~8;9:10;10:12;10~11;11:14;12:15;12~13",
+          "unresolved_greek": [],
+          "unresolved_french": []
+        },
+        "46": {
+          "french_target": "Matt.13.46",
+          "manual_map": "1:3;1~1-2;3:4;4:6-8;5:5;6:12;6~10-11;7:13;8:14;9:15-16;10:17;11:18;12:20;13:19",
+          "unresolved_greek": [
+            2
+          ],
+          "unresolved_french": [
+            9
+          ]
+        },
+        "47": {
+          "french_target": "Matt.13.47",
+          "manual_map": "1:6;2:7;3:5;4:1;5:2;6:3;7:4;8:10;8~8-9;9:11;10:12;11:13;12:14;13:15;14:19;15:20;16:21;17:16;17~17-18",
+          "unresolved_greek": [],
+          "unresolved_french": []
+        },
+        "48": {
+          "french_target": "Matt.13.48",
+          "manual_map": "1~2;2:1;3:4;3~3;4:8;4~7;5:13;6:14;7:15;8:9;9:12;9~10-11;10:17;10~16;11:21-23;12:24;13:18;14:20;14~19;15:28-30;16:25;17:31;18~27;19:27;19~26",
+          "unresolved_greek": [],
+          "note": "French supplies fishermen as the implied subject, and outside is not independently rendered.",
+          "unresolved_french": [
+            5,
+            6
+          ]
+        },
+        "49": {
+          "french_target": "Matt.13.49",
+          "manual_map": "1:4-5;2:3;2~1-2;3:6;4:7;5:8;6:9;7:10;8:13;9:11;10:12;12:14;13:15;14:16;15:17;16~17;17:18;18:19",
+          "unresolved_greek": [
+            11
+          ],
+          "unresolved_french": []
+        },
+        "50": {
+          "french_target": "Matt.13.50",
+          "manual_map": "1:1;2:4;2~2;3:3;4:5;5:6;6:7;7~8;8:8;9:9;10:12;10~10-11;12:14;12~13;13:15;15:17;15~16;16:18;17:19",
+          "unresolved_greek": [
+            11,
+            14
+          ],
+          "unresolved_french": []
+        },
+        "51": {
+          "french_target": "Matt.13.51",
+          "manual_map": "1:2;1~1;2:4-5;3:3;4:7;5~7;6:6",
+          "unresolved_greek": [],
+          "unresolved_french": []
+        },
+        "52": {
+          "french_target": "Matt.13.52",
+          "manual_map": "1:2;2:1;3:4;4:3;5-6:5-6;7:7;8:8;9:9;9~10-13;11:15;10:14;12:16;13:17;14:19;15:18;16:21;16~20;17:22-24;18:25;19:26;20:27;22:29;23:28;24:32;24~30-31;25:33;26:36;26~34-35",
+          "unresolved_greek": [
+            21
+          ],
+          "unresolved_french": []
+        },
+        "53": {
+          "french_target": "Matt.13.53",
+          "manual_map": "2~1;3:1;4:4;4~3;6:2;8:6;9:5;10:8;10~7;11:9-10",
+          "unresolved_greek": [
+            1,
+            5,
+            7
+          ],
+          "unresolved_french": []
+        },
+        "54": {
+          "french_target": "Matt.13.54",
+          "manual_map": "2:2;2~1;3:3;5:5;6:4;7:7;7~6;8~7;9:8;10:9;11:10;13:11-13;14:18;14~17;15:14-16;16:19;17:20;18:21;19:22;20:24;21:25;22:24;23:26;25:28;25~27",
+          "unresolved_greek": [
+            1,
+            4,
+            12,
+            24
+          ],
+          "unresolved_french": [
+            23
+          ]
+        },
+        "55": {
+          "french_target": "Matt.13.55",
+          "manual_map": "1:1;2:1;3:1;4:3;5:5;6:6;7:4;8:7-8;10:13;11:12;12~10-11;13:9;14:17;16:23;17:22;18:14;20:15;22:16;23:17;24:18",
+          "unresolved_greek": [
+            9,
+            15,
+            19,
+            21
+          ],
+          "note": "Greek and LSG order of name predicates differs; preserve Joseph and all name readings.",
+          "unresolved_french": [
+            2,
+            19,
+            20,
+            21
+          ]
+        },
+        "56": {
+          "french_target": "Matt.13.56",
+          "manual_map": "1:1;3:3;4:2;5:4,6;6:7;7:8;8:9;9:5;10:10;11:13;12:11;13:15-16;14:14",
+          "unresolved_greek": [
+            2
+          ],
+          "unresolved_french": [
+            12
+          ]
+        },
+        "57": {
+          "french_target": "Matt.13.57",
+          "manual_map": "1:1;2:6-9;3:4-5;4:3;6:10;7:11;8:13;9:12;10:16;11:16;12:15;13:17;14-15:18;16:19;18:21;19:22;20:23;22:25;23:24",
+          "unresolved_greek": [
+            5,
+            17,
+            21
+          ],
+          "unresolved_french": [
+            2,
+            14,
+            20
+          ]
+        },
+        "58": {
+          "french_target": "Matt.13.58",
+          "manual_map": "1:1;2:3,5;3:4;4:9-11;5:8;6:6;7:12-13;8:14-15;9:16;10:15",
+          "unresolved_greek": [],
+          "note": "Source unbelief and target incredulity remain aligned without altering source.",
+          "unresolved_french": [
+            2,
+            7
+          ]
+        }
+      }
+    }
+  ]
+}
