@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "language": "greek",
+  "status": "complete second editorial pass; cohort acceptance pending reconstruction",
+  "first_pass_freeze": {
+    "path": "work/macula-lsg-matthew-003-005-first-pass-freeze-01.json",
+    "commit": "48465f3d9a8492324a1f3ea983cd5b1bc99f83cf",
+    "blob": "e4646527be1d4f8b8efdb0c0dc8d37b306173744"
+  },
+  "canonical_chapters": 3,
+  "first_pass_complete": 3,
+  "second_pass_complete": 3,
+  "accepted": 0,
+  "reviews": [
+    {
+      "path": "work/macula-lsg-matthew-003-review-01.json",
+      "blob": "46030f632a752fde92f6ea94ec5601e5cbc16acd",
+      "scope": "Matt.3",
+      "totals": {
+        "native_verses": 17,
+        "lexical": 169,
+        "translated": 167,
+        "relations": 342,
+        "omissions": 39,
+        "additions": 2,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      }
+    },
+    {
+      "path": "work/macula-lsg-matthew-004-review-01.json",
+      "blob": "cb29d309fc2510bb1e5e8f84da6f5c18f8f4be67",
+      "scope": "Matt.4",
+      "totals": {
+        "native_verses": 25,
+        "lexical": 229,
+        "translated": 225,
+        "relations": 461,
+        "omissions": 48,
+        "additions": 2,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      }
+    },
+    {
+      "path": "work/macula-lsg-matthew-005-review-01.json",
+      "blob": "01270517a25d7081832f50d697c88ed8356177d2",
+      "scope": "Matt.5",
+      "totals": {
+        "native_verses": 48,
+        "lexical": 399,
+        "translated": 398,
+        "relations": 887,
+        "omissions": 47,
+        "additions": 17,
+        "unaccounted_native": 0,
+        "unaccounted_french": 0
+      }
+    }
+  ],
+  "totals": {
+    "native_verses": 90,
+    "lexical": 797,
+    "translated": 790,
+    "relations": 1690,
+    "omissions": 134,
+    "additions": 21,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  },
+  "next_action": "Reconstruct Greek ledgers, verify candidate blobs and source inventory, then integrate only if criteria hold.",
+  "limitations": [
+    "Same-editor review only; Python CLI and Greek raw-source publication validation not executed."
+  ]
+}
