@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "language": "greek",
+  "status": "connector fallback plan; not CLI-generated",
+  "chapters": [
+    "Matt.16",
+    "Matt.17",
+    "Matt.18",
+    "Matt.19",
+    "Matt.20",
+    "Matt.21",
+    "Matt.22",
+    "Matt.23",
+    "Matt.24",
+    "Matt.25"
+  ],
+  "source_pins": {
+    "greek_manifest_blob": "8a397324c7a7c3a1a3e18d38e98274172a2da4af",
+    "lsg_manifest_blob": "0e7b8faa225922d391446bb3ad5bcc44744ca971",
+    "chapters": [
+      {
+        "scope": "Matt.16",
+        "greek": "50481fcc854329b8c2937cbc2312125505404d60",
+        "lsg": "aa8704b5081b4e9de46c30eb817c7e49c7253128",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "1d2eb703b79435e608ca26b1274604b82811a7beebc01475ecedd4a98e2cd980"
+      },
+      {
+        "scope": "Matt.17",
+        "greek": "f79f5a5532ed22b1386cb8e80fe8cd873bd47d17",
+        "lsg": "ea8db7e37c684b2d10e3873ff5ab72ca73b0280a",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "36e7bb989532ac62c2cbaacba62dfe2f8aa4565667cb5e3caf83766e4452cfa2"
+      },
+      {
+        "scope": "Matt.18",
+        "greek": "0bfcca1841d70f922d828064bb287092dd0b71e9",
+        "lsg": "7f15412dcfc1bccf5aa0293ddabd00a5553f8822",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "980d84cd3673184ab35b8bdbe5624abb4a4b2356fa042d1d65818a2d5231bfa4"
+      },
+      {
+        "scope": "Matt.19",
+        "greek": "22677eaf171853e509d53126ab4d086312666929",
+        "lsg": "ad74959c0e9fbed323b3e8dbf5bea89e2891638d",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "636738e8fb2862cd1e16165b9cca27ec27c7c3144392082bb7bb1cd1b918ddde"
+      },
+      {
+        "scope": "Matt.20",
+        "greek": "fb7e71202e9cc3a29cb65fb088ad1438ec9387a7",
+        "lsg": "07fe9b378e8c35806d9ad0c4e2392823dd1e82a4",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "b5d6a746609b4eb2dc66e7cb5c582bb72750581a1be642233a2ab02252f64745"
+      },
+      {
+        "scope": "Matt.21",
+        "greek": "8c20883a654be2dd093ea7ff3247d33de1e0f3bd",
+        "lsg": "72e04b7d0b14fe76fd82cd6de55fe1089b8e04cb",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "9ae17ca04e8f83e9f2a3ea0b901a79dafe1cf439a28b9b9a3e40c56db53f5484"
+      },
+      {
+        "scope": "Matt.22",
+        "greek": "9f63f2213c5e1ec83a796707f39be75afddf245c",
+        "lsg": "961b4157bbd873212bda8037932a8a30864dc22b",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "963f328186b0bb0a054ffc6ffcd397a64a685196cff7796c33561713f18217e7"
+      },
+      {
+        "scope": "Matt.23",
+        "greek": "2ce05f9ddf4f57e8a7d45c2dd61d20012067dd66",
+        "lsg": "a9ee7d12e026187efe5caceecd75cd1c0c71b84d",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "77883399115f704ce9defcd02ba1d0d04a64bb9bd78c992e8424a3c352d6b74b"
+      },
+      {
+        "scope": "Matt.24",
+        "greek": "d65a01865d006af69e55d1a2d3b00129f0ab68e6",
+        "lsg": "77da98f9c939b6eaca2af6585655a1b715703e2a",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "bef16b98fa6daf15486cbe6eb383edc57e405d87ee999fa4e61a028db194778d"
+      },
+      {
+        "scope": "Matt.25",
+        "greek": "03ce5936ec077c2a1bd887146123142f4a160753",
+        "lsg": "9bfcdb8e14f890c836ee0abf5aafb31c83ec51db",
+        "upstream_greek": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+        "lsg_reading_text_sha256": "fbef99d7d26fd1bdfeccdd81369892662a61e18becc986ec2460b52b88a4996f"
+      }
+    ]
+  },
+  "routing": "Identity labels; explicit within-chapter cross-verse links. No synthetic source rows.",
+  "target_only": {
+    "Matt.17.21": "LSG contains a verse slot absent from pinned SBLGNT; preserve French slot without invented Greek identifiers.",
+    "Matt.18.11": "LSG contains a verse slot absent from the pinned SBLGNT; keep target-only with no synthetic Greek words.",
+    "Matt.23.14": "LSG contains a verse slot absent from pinned SBLGNT; keep target-only."
+  }
+}
