@@ -1,0 +1,809 @@
+{
+  "schema_version": 1,
+  "language": "greek",
+  "status": "connector-side second editorial pass; chapter decisions verified for inventory; CLI validation pending",
+  "scope": "Matt.26",
+  "frozen_checkpoint_commit": "87ae09b48da00584c50adce726fdd7cbc66deda8",
+  "frozen_draft_path": "work/macula-lsg-matthew-026-mark-007-first-pass-frozen.json",
+  "frozen_draft_blob": "6b698398acce72d4f3b2ac31e24d45b04f2c5124",
+  "source_pins": {
+    "macula_projection": "be8653d2900eb5f73aca3d1b50feccfaacb891e4",
+    "lsg_projection": "7285fc4392940ee7d34e77a6672ca3db9b2b2f68",
+    "macula_original": "92bdc9bc1cd7255e4df614dfc9c15124bf49aa93",
+    "lsg_reading_text_sha256": "c84553e4f47f930254a2f483aed5dcd348656051eb11d9cfff7992ed7e96c4fe"
+  },
+  "reviewed": [
+    "Matt.26.1",
+    "Matt.26.2",
+    "Matt.26.3",
+    "Matt.26.4",
+    "Matt.26.5",
+    "Matt.26.6",
+    "Matt.26.7",
+    "Matt.26.8",
+    "Matt.26.9",
+    "Matt.26.10",
+    "Matt.26.11",
+    "Matt.26.12",
+    "Matt.26.13",
+    "Matt.26.14",
+    "Matt.26.15",
+    "Matt.26.16",
+    "Matt.26.17",
+    "Matt.26.18",
+    "Matt.26.19",
+    "Matt.26.20",
+    "Matt.26.21",
+    "Matt.26.22",
+    "Matt.26.23",
+    "Matt.26.24",
+    "Matt.26.25",
+    "Matt.26.26",
+    "Matt.26.27",
+    "Matt.26.28",
+    "Matt.26.29",
+    "Matt.26.30",
+    "Matt.26.31",
+    "Matt.26.32",
+    "Matt.26.33",
+    "Matt.26.34",
+    "Matt.26.35",
+    "Matt.26.36",
+    "Matt.26.37",
+    "Matt.26.38",
+    "Matt.26.39",
+    "Matt.26.40",
+    "Matt.26.41",
+    "Matt.26.42",
+    "Matt.26.43",
+    "Matt.26.44",
+    "Matt.26.45",
+    "Matt.26.46",
+    "Matt.26.47",
+    "Matt.26.48",
+    "Matt.26.49",
+    "Matt.26.50",
+    "Matt.26.51",
+    "Matt.26.52",
+    "Matt.26.53",
+    "Matt.26.54",
+    "Matt.26.55",
+    "Matt.26.56",
+    "Matt.26.57",
+    "Matt.26.58",
+    "Matt.26.59",
+    "Matt.26.60",
+    "Matt.26.61",
+    "Matt.26.62",
+    "Matt.26.63",
+    "Matt.26.64",
+    "Matt.26.65",
+    "Matt.26.66",
+    "Matt.26.67",
+    "Matt.26.68",
+    "Matt.26.69",
+    "Matt.26.70",
+    "Matt.26.71",
+    "Matt.26.72",
+    "Matt.26.73",
+    "Matt.26.74",
+    "Matt.26.75"
+  ],
+  "corrections": {
+    "1": {
+      "omissions": [
+        {
+          "ordinals": "1,2",
+          "note": "Opening connective and narrative formula not separately rendered."
+        },
+        {
+          "ordinals": "5,8",
+          "note": "Articles omitted before proper name or replaced by demonstrative."
+        }
+      ]
+    },
+    "2": {
+      "omissions": [
+        {
+          "ordinals": "16",
+          "note": "Article in infinitive construction not separately rendered."
+        }
+      ]
+    },
+    "3": {
+      "omissions": [
+        {
+          "ordinals": "15",
+          "note": "Repeated article not separately expressed in apposition."
+        }
+      ]
+    },
+    "4": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Article omitted before proper name."
+        }
+      ]
+    },
+    "6": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Article in genitive absolute not separately rendered."
+        },
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        }
+      ]
+    },
+    "7": {
+      "omissions": [
+        {
+          "ordinals": "11",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "8": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        },
+        {
+          "ordinals": "9",
+          "note": "Article replaced by demonstrative."
+        }
+      ]
+    },
+    "9": {
+      "map": "1:3;1~1-2;3:5-6;4:4;5:7-8;5~12-13;6:9;7:11;7~10;8:15;8~14",
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Explanatory particle not separately expressed."
+        }
+      ]
+    },
+    "10": {
+      "omissions": [
+        {
+          "ordinals": "2,13",
+          "note": "Connective and explanatory particle not independently expressed."
+        },
+        {
+          "ordinals": "3",
+          "note": "Article omitted before proper name."
+        }
+      ]
+    },
+    "11": {
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Article replaced by French partitive."
+        }
+      ]
+    },
+    "12": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Explanatory particle not separately rendered."
+        },
+        {
+          "ordinals": "4,8,12",
+          "note": "Articles replaced by demonstrative or possessive, or not independently rendered in infinitive construction."
+        }
+      ]
+    },
+    "13": {
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Indefinite marker absorbed into partout où."
+        },
+        {
+          "ordinals": "7",
+          "note": "Article replaced by demonstrative."
+        }
+      ]
+    },
+    "14": {
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Article not independently rendered in apposition."
+        }
+      ]
+    },
+    "16": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "17": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately rendered."
+        },
+        {
+          "ordinals": "9",
+          "note": "Article omitted before proper name."
+        }
+      ]
+    },
+    "18": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        },
+        {
+          "ordinals": "17,28",
+          "note": "Articles replaced by possessives."
+        }
+      ]
+    },
+    "19": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "8",
+          "note": "Article omitted before proper name."
+        }
+      ]
+    },
+    "20": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        },
+        {
+          "ordinals": "8",
+          "note": "Greek disciples noun not separately present in French les douze."
+        }
+      ]
+    },
+    "21": {
+      "omissions": [
+        {
+          "ordinals": "1,8",
+          "note": "Connective and quotation marker not independently expressed."
+        }
+      ]
+    },
+    "23": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        }
+      ]
+    },
+    "24": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Contrast particle not independently expressed."
+        },
+        {
+          "ordinals": "15",
+          "note": "Demonstrative not independently expressed in French l’homme."
+        },
+        {
+          "ordinals": "29",
+          "note": "Article replaced by demonstrative."
+        }
+      ]
+    },
+    "25": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        }
+      ]
+    },
+    "26": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        },
+        {
+          "ordinals": "5,20",
+          "note": "Articles omitted before proper name or replaced by possessive."
+        }
+      ]
+    },
+    "28": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "29": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        },
+        {
+          "ordinals": "11,16",
+          "note": "Articles not independently expressed in French demonstrative or contracted temporal construction."
+        },
+        {
+          "ordinals": "18",
+          "note": "Demonstrative not separately rendered."
+        }
+      ]
+    },
+    "30": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "31": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Article omitted before proper name."
+        },
+        {
+          "ordinals": "11",
+          "note": "Temporal preposition not separately expressed in cette nuit."
+        }
+      ]
+    },
+    "32": {
+      "omissions": [
+        {
+          "ordinals": "3,9",
+          "note": "Articles not independently rendered in infinitive construction or before proper name."
+        }
+      ]
+    },
+    "33": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not independently expressed."
+        },
+        {
+          "ordinals": "3",
+          "note": "Article omitted before proper name."
+        }
+      ]
+    },
+    "34": {
+      "map": "1:3;2:2;4:1;5:8-9;6:7;6~4,6;7:5;9~10;10:10,12;12:11;13:13-14;14:16;14~15;15:17;16:21-22;17:20;17~18;18:19",
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Article omitted before proper name."
+        },
+        {
+          "ordinals": "8",
+          "note": "Quotation marker not independently expressed."
+        },
+        {
+          "ordinals": "11",
+          "note": "Article replaced by demonstrative."
+        }
+      ]
+    },
+    "35": {
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Article omitted before proper name."
+        }
+      ]
+    },
+    "36": {
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Article omitted before proper name."
+        },
+        {
+          "ordinals": "20",
+          "note": "Separate Greek there not explicitly rendered in m’éloignerai."
+        }
+      ]
+    },
+    "37": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Connective not separately expressed."
+        },
+        {
+          "ordinals": "3",
+          "note": "Article omitted before proper name."
+        }
+      ]
+    },
+    "38": {
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "39": {
+      "omissions": [
+        {
+          "ordinals": "19",
+          "note": "Article replaced by demonstrative."
+        }
+      ]
+    },
+    "40": {
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Connective absorbed in French relative construction."
+        }
+      ]
+    },
+    "41": {
+      "omissions": [
+        {
+          "ordinals": "9",
+          "note": "Article fused into French l’esprit."
+        },
+        {
+          "ordinals": "10",
+          "note": "Contrast particle not independently expressed."
+        }
+      ]
+    },
+    "42": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Repeated-action adverb absorbed into une seconde fois."
+        },
+        {
+          "ordinals": "19",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "43": {
+      "omissions": [
+        {
+          "ordinals": "10",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "44": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Repeated-action adverb not separately rendered."
+        }
+      ]
+    },
+    "45": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Article replaced by possessive."
+        },
+        {
+          "ordinals": "16",
+          "note": "Article fused into French l’heure."
+        }
+      ]
+    },
+    "47": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "48": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        }
+      ]
+    },
+    "49": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "50": {
+      "omissions": [
+        {
+          "ordinals": "1,16",
+          "note": "Articles omitted before proper name."
+        },
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "12",
+          "note": "French supplies an explicit imperative in the elliptical Greek question; no independent Greek imperative."
+        }
+      ]
+    },
+    "51": {
+      "omissions": [
+        {
+          "ordinals": "11,22",
+          "note": "Articles replaced by possessive or fused into l’oreille."
+        }
+      ]
+    },
+    "52": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Article omitted before proper name."
+        },
+        {
+          "ordinals": "7,11",
+          "note": "Articles replaced by possessives."
+        }
+      ]
+    },
+    "53": {
+      "map": "2:1;3:2;4:4,6;5:5;5~3;6:7;8:9;9:8;11:12;11~10;12:11;13:13-14;14:15-16;15:17;16:18;17:19",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial disjunctive particle not independently expressed."
+        },
+        {
+          "ordinals": "7",
+          "note": "Article replaced by possessive."
+        },
+        {
+          "ordinals": "10",
+          "note": "Coordination converted into French relative construction."
+        }
+      ]
+    },
+    "54": {
+      "map": "1:1;2:2;3:3;4:4;5:5;6:6-7;8:9;8~8;9:10-11;7:12"
+    },
+    "55": {
+      "omissions": [
+        {
+          "ordinals": "3,6",
+          "note": "Articles replaced by demonstrative or omitted before proper name."
+        }
+      ]
+    },
+    "57": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        },
+        {
+          "ordinals": "4",
+          "note": "Article omitted before proper name."
+        }
+      ]
+    },
+    "58": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Article omitted before proper name."
+        },
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        },
+        {
+          "ordinals": "21",
+          "note": "Article in noun phrase not separately rendered in French subordinate clause."
+        }
+      ]
+    },
+    "59": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not independently expressed."
+        },
+        {
+          "ordinals": "11",
+          "note": "Article omitted before proper name."
+        }
+      ]
+    },
+    "60": {
+      "map": "1:1;2:3,5;3:4;3~2;4:7;5:12;5~10-11,6;6:8-9;7:13;8:14-15;9:16;10:17"
+    },
+    "61": {
+      "map": "2:1;3:3;3~2;4:5;4~4;5:6;6:7;7:8;8:9;9:10;10:11;11:14;12:15;13:16;14:13;14~12;1:60.19;1~60.18"
+    },
+    "63": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Article omitted before proper name."
+        },
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        },
+        {
+          "ordinals": "15",
+          "note": "Repeated article not independently expressed in adjectival phrase."
+        }
+      ]
+    },
+    "64": {
+      "map": "1:3;2:2;4:1;5:4;6:6;6~5;7:7-8;8:12;8~9,11;9:10;10,11:15;12:14;12~13;13:16;14:17;15:18;16:19;17:20;18:21;19:23;19~22;20:24-25;21:26;22:29;23:30;24:31;25:32;26:33;27:34;28:35",
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Article omitted before proper name."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "27-28",
+          "note": "French makes the divine referent of power explicit; the Greek phrase does not contain a separate God noun."
+        }
+      ]
+    },
+    "65": {
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "66": {
+      "map": "1:65.23;2:65.24;3:65.26;3~65.25;4:1;6,7:2;8:4;9:6;10:3;10~5",
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Connective not separately expressed."
+        }
+      ]
+    },
+    "67": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Article fused into au."
+        }
+      ]
+    },
+    "68": {
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "Article in substantival participle construction absorbed into French relative clause."
+        }
+      ]
+    },
+    "69": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Article omitted before proper name."
+        },
+        {
+          "ordinals": "9",
+          "note": "Connective not separately expressed."
+        }
+      ]
+    },
+    "71": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "23",
+          "note": "French also has explicit aussi here, absent from the pinned Greek wording."
+        }
+      ]
+    },
+    "72": {
+      "omissions": [
+        {
+          "ordinals": "1,6",
+          "note": "Connective and quotation marker not separately expressed."
+        }
+      ]
+    },
+    "73": {
+      "omissions": [
+        {
+          "ordinals": "3,16",
+          "note": "Connectives not separately expressed."
+        },
+        {
+          "ordinals": "18",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "74": {
+      "omissions": [
+        {
+          "ordinals": "6,11",
+          "note": "Quotation marker and connective not independently expressed."
+        }
+      ]
+    },
+    "75": {
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Article omitted before proper name."
+        },
+        {
+          "ordinals": "9",
+          "note": "Quotation marker not separately expressed."
+        },
+        {
+          "ordinals": "18",
+          "note": "Directional adverb absorbed into sorti."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "20": "Greek μαθητῶν is absent as an independent noun in the French les douze.",
+    "50": "French resolves the elliptical address with an explicit imperative.",
+    "60": "Greek speech introduction occurs at the end of LSG 26:60.",
+    "64": "The expression for divine power is retained without inventing a Greek God noun.",
+    "65": "Greek 26:66 opening question is routed into LSG 26:65.",
+    "67": "Greek 26:68 speech introduction is routed into LSG 26:67."
+  },
+  "target_only": {},
+  "totals": {
+    "native_verses": 75,
+    "lexical": 652,
+    "translated": 643,
+    "relations": 1318,
+    "omissions": 119,
+    "additions": 4,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
