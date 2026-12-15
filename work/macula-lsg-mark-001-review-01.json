@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "language": "greek",
+  "status": "connector-side second editorial pass; chapter decisions verified for inventory; CLI validation pending",
+  "scope": "Mark.1",
+  "frozen_checkpoint_commit": "87ae09b48da00584c50adce726fdd7cbc66deda8",
+  "frozen_draft_path": "work/macula-lsg-matthew-026-mark-007-first-pass-frozen.json",
+  "frozen_draft_blob": "6b698398acce72d4f3b2ac31e24d45b04f2c5124",
+  "source_pins": {
+    "macula_projection": "208aead7c17fb977cd2f84ebaf6d9ee7e31e4a7e",
+    "lsg_projection": "00fc0b00ae2484a25d4dc3fde15965d2c5c3d6b8",
+    "macula_original": "23f81a72ab16e784cf5c3bcda45ea6b6df679727",
+    "lsg_reading_text_sha256": "ee376b36f08ab4479a1b2ef947ca944d50d5abda7df1a24d649950c9f7a6d00e"
+  },
+  "reviewed": [
+    "Mark.1.1",
+    "Mark.1.2",
+    "Mark.1.3",
+    "Mark.1.4",
+    "Mark.1.5",
+    "Mark.1.6",
+    "Mark.1.7",
+    "Mark.1.8",
+    "Mark.1.9",
+    "Mark.1.10",
+    "Mark.1.11",
+    "Mark.1.12",
+    "Mark.1.13",
+    "Mark.1.14",
+    "Mark.1.15",
+    "Mark.1.16",
+    "Mark.1.17",
+    "Mark.1.18",
+    "Mark.1.19",
+    "Mark.1.20",
+    "Mark.1.21",
+    "Mark.1.22",
+    "Mark.1.23",
+    "Mark.1.24",
+    "Mark.1.25",
+    "Mark.1.26",
+    "Mark.1.27",
+    "Mark.1.28",
+    "Mark.1.29",
+    "Mark.1.30",
+    "Mark.1.31",
+    "Mark.1.32",
+    "Mark.1.33",
+    "Mark.1.34",
+    "Mark.1.35",
+    "Mark.1.36",
+    "Mark.1.37",
+    "Mark.1.38",
+    "Mark.1.39",
+    "Mark.1.40",
+    "Mark.1.41",
+    "Mark.1.42",
+    "Mark.1.43",
+    "Mark.1.44",
+    "Mark.1.45"
+  ],
+  "corrections": {
+    "1": {
+      "map": "1:1;2:2;3:3;4,5:5;4~4",
+      "additions": [
+        {
+          "ordinals": "6-8",
+          "note": "LSG includes Fils de Dieu; absent from pinned Greek reading."
+        }
+      ]
+    },
+    "2": {
+      "omissions": [
+        {
+          "ordinals": "4",
+          "note": "Article not independently expressed before proper name."
+        },
+        {
+          "ordinals": "10,18",
+          "note": "Articles replaced by possessives."
+        }
+      ]
+    },
+    "3": {
+      "omissions": [
+        {
+          "ordinals": "12",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "4": {
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Article not independently expressed in French participial construction."
+        }
+      ]
+    },
+    "5": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately rendered."
+        },
+        {
+          "ordinals": "22",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "6": {
+      "omissions": [
+        {
+          "ordinals": "1,15",
+          "note": "Connectives not separately expressed."
+        },
+        {
+          "ordinals": "3",
+          "note": "Article not expressed before proper name."
+        },
+        {
+          "ordinals": "14",
+          "note": "Possessor of the waist implicit in French."
+        }
+      ]
+    },
+    "7": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "8": {
+      "omissions": [
+        {
+          "ordinals": "6",
+          "note": "Connective not separately expressed."
+        }
+      ]
+    },
+    "9": {
+      "map": "2~3;3:1;4:2;6:3;7:5;8:4;9:6;10:7;11~8;12:9;13:10;14:13;14~11-12;15:16;16:17;17:18;18:14;19:15",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "5",
+          "note": "Article replaced by demonstrative."
+        }
+      ]
+    },
+    "10": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not independently expressed."
+        },
+        {
+          "ordinals": "12",
+          "note": "Article fused into French l’Esprit."
+        }
+      ]
+    },
+    "11": {
+      "omissions": [
+        {
+          "ordinals": "5",
+          "note": "Article fused into des."
+        },
+        {
+          "ordinals": "9,12",
+          "note": "Articles replaced by possessive or not repeated before adjective."
+        }
+      ]
+    },
+    "12": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "3",
+          "note": "Article fused into French l’Esprit."
+        }
+      ]
+    },
+    "13": {
+      "map": "2:3;2~2;3-5~1;6:4;7:5;8:6;9:7;11:8;13:10;13~9;14:11;15:12;16:13-14;17:15;18:16;19:17;20:19;21:18",
+      "omissions": [
+        {
+          "ordinals": "1,12",
+          "note": "Connectives not separately expressed."
+        },
+        {
+          "ordinals": "10",
+          "note": "Article unexpressed before proper name."
+        }
+      ]
+    },
+    "14": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "3,5,8,14",
+          "note": "Articles not independently expressed in clause, proper names or l’Évangile."
+        }
+      ]
+    },
+    "15": {
+      "omissions": [
+        {
+          "ordinals": "1,3",
+          "note": "Connective and quotation introducer not separately expressed."
+        }
+      ]
+    },
+    "16": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "12",
+          "note": "Article not independently expressed in apposition."
+        }
+      ]
+    },
+    "17": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "4",
+          "note": "Article not expressed before proper name."
+        }
+      ]
+    },
+    "18": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "19": {
+      "map": "2:2,5-6;2~1;3:3-4;4:8;4~7;5:9;6:10;7:11;8:12;9:13;10:14;12:16;13:15;14:19;15:18;15~17,20;16:21;17:22;18:23;19:25;19~24;20:26;21:27",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "11",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "20": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "7",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "21": {
+      "map": "2:2-3;2~1;3:4;4:5;5:6,17;6:13;7:7-9;8:10;9:19;9~11,18;10:14;11:15;12:16",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "12",
+          "note": "LSG supplies a separate entry verb for the synagogue; Greek teaching phrase contains no separate entry verb."
+        }
+      ]
+    },
+    "22": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "4",
+          "note": "Article replaced by possessive."
+        },
+        {
+          "ordinals": "10",
+          "note": "Greek direct object of teaching not explicitly expressed."
+        }
+      ]
+    },
+    "23": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "2",
+          "note": "Greek immediacy not independently rendered."
+        },
+        {
+          "ordinals": "5",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "24": {
+      "map": "2:1-3;3:4;4:5;5:6;6:7;7:8-9;8:12;8~10-11;9:15;9~13;10:14;1~17;11:17;12~19;11~16;13:18;14:20;14~19;15:21;16:22;17:23;18:24"
+    },
+    "25": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "4",
+          "note": "Article not expressed before proper name."
+        }
+      ]
+    },
+    "26": {
+      "omissions": [
+        {
+          "ordinals": "4,6",
+          "note": "Articles not independently expressed in l’esprit impur."
+        }
+      ]
+    },
+    "27": {
+      "map": "2:3-5;2~2;3:1;4:6-8;5:10;8~10;6:13;7:9,11-12,14;9,10:15;11:17;12:20;12~18;13:19;14:23;15:24;16:25;17:26;18:27;20:28;21:22;21~21;22:29;23:32;23~30;24:31;10~16",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "19",
+          "note": "Repeated article not independently expressed."
+        }
+      ]
+    },
+    "28": {
+      "omissions": [
+        {
+          "ordinals": "3",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "29": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "2",
+          "note": "Immediacy not independently rendered."
+        }
+      ]
+    },
+    "30": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not separately expressed."
+        }
+      ]
+    },
+    "31": {
+      "map": "2:2;2~1;3:5-6;3~3;4:4;5:9;5~7-8;6~10;7:11;8:12;9:18;10:17;11:15;12:16;13:19;14:22;14~20;15:21",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "13-14",
+          "note": "LSG explicitly adds immediacy, absent in the pinned Greek wording."
+        }
+      ]
+    },
+    "32": {
+      "omissions": [
+        {
+          "ordinals": "2",
+          "note": "Connective not independently expressed."
+        }
+      ]
+    },
+    "34": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "35": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "36": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "37": {
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "Quotation introducer not separately expressed."
+        }
+      ]
+    },
+    "38": {
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "39": {
+      "omissions": [
+        {
+          "ordinals": "7",
+          "note": "Greek possessive not independently rendered."
+        }
+      ]
+    },
+    "40": {
+      "map": "2:3;3:4;4:5;5:2;5~1;6:16;6~14-15;7~12;8:6;9:7-10;10:13;10~11;11:12;13:17;14:20;14~18-19;15:22;15~21;16:23;17:24-25",
+      "omissions": [
+        {
+          "ordinals": "1,12",
+          "note": "Connective and quotation introducer not separately expressed."
+        }
+      ]
+    },
+    "41": {
+      "map": "3:5;3~1;4:6;5:7;7:9;7~8;6~6;8:10;9:11;10~11;11:14;11~12-13;12:15-16",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        },
+        {
+          "ordinals": "2",
+          "note": "Greek anger reading, distinct from compassion in LSG."
+        }
+      ],
+      "additions": [
+        {
+          "ordinals": "2-4",
+          "note": "LSG compassion reading differs from Greek anger reading."
+        }
+      ]
+    },
+    "42": {
+      "map": "2:1;3:5;4~4;5:4;6:2;7:3;8:6;9:9;9~7-8",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "43": {
+      "map": "2:7-8;3~2;2~5-6;4:4;5:3;5~1;6:2",
+      "omissions": [
+        {
+          "ordinals": "1",
+          "note": "Initial connective not separately expressed."
+        }
+      ]
+    },
+    "44": {
+      "omissions": [
+        {
+          "ordinals": "17",
+          "note": "Article replaced by possessive."
+        }
+      ]
+    },
+    "45": {
+      "map": "1:2-3;2:1;3:4-6;4:7-8;5:10;5~9;6:11;7:14;8:17;8~15,16;9:12;10:13;11:18-20;12:22,24;13:21;14:23;15:26;16:27;17:29;17~28;18:25;20:33;21:34;22:37;23:36;23~35;24:32;24~30-31;25:38;26:40;26~39;27:41;28:42;29:43-45",
+      "omissions": [
+        {
+          "ordinals": "19",
+          "note": "Adversative conjunction not independently expressed in French."
+        }
+      ]
+    }
+  },
+  "notes": {
+    "1": "The whole compound Jésus-Christ corresponds to the two Greek names.",
+    "21": "French explicitly supplies entry into the synagogue; do not identify it with the distinct arrival at Capernaum.",
+    "41": "Preserve anger and compassion as distinct textual readings without lexical equivalence."
+  },
+  "target_only": {},
+  "totals": {
+    "native_verses": 45,
+    "lexical": 362,
+    "translated": 352,
+    "relations": 740,
+    "omissions": 74,
+    "additions": 9,
+    "unaccounted_native": 0,
+    "unaccounted_french": 0
+  }
+}
